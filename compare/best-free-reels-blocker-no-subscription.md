@@ -17,6 +17,7 @@ We make StillTabs, so we are not neutral. That is why every fact about another a
 | In-app purchases | **None** | None | None | Optional tips in the app: $0.99, $4.99, $8.99 (they unlock nothing) | Optional tips: $5 to $40 |
 | How it works | Its own app shows Instagram and YouTube without Reels and Shorts | Its own app shows each site with feeds hidden, plus Screen Time blocking of the real apps | Its own app opens Instagram and YouTube in a web view; Safari extension included | Safari extension; can also open supported sites inside the app (iOS 18.4+); optional detection inside the real apps using screen recording | Delays, limits and blocks whole apps |
 | Networks | Instagram, YouTube; Facebook, X, Reddit in beta | Instagram, YouTube, X, Reddit, LinkedIn, Facebook, TikTok | Instagram, YouTube | YouTube, Instagram, Facebook, X; TikTok blocked as a whole site | Any app you pick |
+| Instagram feed | **Coming in 1.3.2 (days away): Home, or Latest (Following, newest first), remembered** | Not stated | Not stated (its website shows the Following feed) | Not stated | n/a |
 | Keeps DMs | Yes | Yes | Yes | Yes (the rest of each site stays, per its listing) | Not a feed filter by default |
 | Needs Screen Time permission | No | Only for blocking the real apps | No | Only for blocking inside the real apps | Yes |
 | App Store privacy label | Data Not Linked to You | Data Not Collected | **Data Linked to You** (Contact Info, User Content), plus Data Not Linked to You | Data Not Collected | Data Not Linked to You |
@@ -36,6 +37,8 @@ StillTabs opens Instagram and YouTube inside its own app with Reels, Shorts, Exp
 - **Home Screen icons named Instagram, YouTube and so on** open StillTabs, so the habit of tapping the old icon leads somewhere calm. No Screen Time permission needed ([how the icons work](../guides/instagram-icon-without-reels.md)).
 
 - **It feels like the app:** Instagram's toolbar is drawn natively, tabs stay loaded, and edge swipes work. Up to five accounts per platform.
+
+- **You choose the Instagram feed (coming in 1.3.2, days away).** StillTabs 1.3.2, now with Apple for review, adds a Home | Latest switcher: Latest is Instagram's Following feed, only people you follow, newest first, and StillTabs remembers it.
 
 - **Privacy:** analytics are off unless you turn them on. Pages load straight from each platform, so passwords and messages never pass through StillTabs.
 
@@ -97,7 +100,7 @@ These apps cost nothing to install, but their US in-app purchase lists include p
 
 - **No permissions to grant.** No Screen Time access, no screen recording, no device management and no Safari extension.
 
-- **Several accounts.** Up to five per platform.
+- **Several accounts.** Up to five per platform; from 1.3.2 (days away) each is kept separate, so adding one never signs you out of another.
 
 - **No trackers on our site.** stilltabs.com loads no third-party trackers ([we checked 17 sites](reels-blocker-website-trackers.md)).
 

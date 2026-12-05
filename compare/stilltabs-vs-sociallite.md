@@ -44,6 +44,8 @@ StillTabs has four modes, Off, Standard, Strict and Blackout, which you switch w
 
 ## How it feels to use
 
+**Coming in StillTabs 1.3.2, now with Apple for review and expected in the next few days: you choose your Instagram feed.** A Home | Latest switcher sits at the top of the feed; Latest opens Instagram's Following feed, only people you follow, newest first, and StillTabs remembers it.
+
 **StillTabs is built to feel like the Instagram app, not like a website in a frame.** It draws Instagram's bottom toolbar natively, in Instagram's own style, and keeps Home, Search, messages and your profile each loaded in the background, so switching tabs is instant instead of a page reload. The feed runs full-screen under the top bar, as it does in the app.
 
 **Getting around is a gesture, not a button.** In SocialLite, a floating button sits over the page and takes you back to its home screen (from our own use of the app, November 2026). StillTabs has nothing floating over the content: swipe in from the lower-left edge to go back to the launcher, or pull right from the left edge to go back a page.

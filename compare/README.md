@@ -19,19 +19,21 @@
 
 1. **Nothing to pay for, ever.** No subscription, no trial, no "Pro". Most apps here are free to download and then sell the full product; StillTabs has no in-app purchases at all, so no feature is held back and nothing nags you to upgrade.
 
-2. **Your habit still works.** StillTabs adds Home Screen icons named Instagram, YouTube, Facebook, X and Reddit. Your thumb goes where it always did, and the app opens without Reels. [How it works](../guides/instagram-icon-without-reels.md).
+2. **You pick the feed (coming in 1.3.2, days away).** StillTabs 1.3.2, now with Apple for review, adds a Home | Latest switcher: Latest is Instagram's Following feed, only accounts you follow, newest first, and it is remembered between visits. Instagram's own app always opens on its ranked Home feed.
 
-3. **Nothing on your phone gets locked or watched.** No Screen Time access, no device management, no screen broadcast, no Safari extension permissions. Your other apps stay exactly as they are.
+3. **Your habit still works.** StillTabs adds Home Screen icons named Instagram, YouTube, Facebook, X and Reddit. Your thumb goes where it always did, and the app opens without Reels. [How it works](../guides/instagram-icon-without-reels.md).
 
-4. **It keeps what you came for.** DMs, stories, search, subscriptions and the people you follow stay; Reels, Shorts, Explore, suggested posts and autoplay go.
+4. **Nothing on your phone gets locked or watched.** No Screen Time access, no device management, no screen broadcast, no Safari extension permissions. Your other apps stay exactly as they are.
 
-5. **It feels like the real app.** StillTabs draws Instagram's toolbar natively and keeps each tab loaded, so switching is instant, and you get around with edge swipes instead of a floating button over the page. [What that looks like](../guides/does-stilltabs-feel-like-instagram.md).
+5. **It keeps what you came for.** DMs, stories, search, subscriptions and the people you follow stay; Reels, Shorts, Explore, suggested posts and autoplay go.
 
-6. **You can turn the feed off.** Four free modes, switchable any time: Strict hides your home feeds and keeps stories, subscriptions and DMs; Blackout leaves only search, profiles and messages. [How it works](../guides/turn-off-instagram-youtube-feed.md).
+6. **It feels like the real app.** StillTabs draws Instagram's toolbar natively and keeps each tab loaded, so switching is instant, and you get around with edge swipes instead of a floating button over the page. [What that looks like](../guides/does-stilltabs-feel-like-instagram.md).
 
-7. **Five platforms, five accounts each.** Instagram, YouTube, Facebook, X and Reddit, with up to five accounts per platform.
+7. **You can turn the feed off.** Four free modes, switchable any time: Strict hides your home feeds and keeps stories, subscriptions and DMs; Blackout leaves only search, profiles and messages. [How it works](../guides/turn-off-instagram-youtube-feed.md).
 
-8. **No tracking.** App Store label: "Data Not Linked to You". Analytics are off unless you turn them on.
+8. **Five platforms, five accounts each.** Instagram, YouTube, Facebook, X and Reddit, with up to five accounts per platform; from 1.3.2 (days away) each is kept separate, so a second account never signs you out of the first.
+
+9. **No tracking.** App Store label: "Data Not Linked to You". Analytics are off unless you turn them on.
 
 ## Every app, compared
 
@@ -61,7 +63,7 @@
 
 ## The four ways to block Reels on iPhone
 
-**iPhone apps can't change how another app looks**, so every Reels blocker uses one of four workarounds. The kind matters more than the brand:
+**No iOS app can change what the official Instagram or YouTube apps show**, so every Reels blocker uses one of four workarounds. The kind matters more than the brand:
 
 - **Its own app, with the platforms inside** (StillTabs, FeedOff, Nope, minulo, UNDOOMED, SocialLite, Dull). Reels are removed before you see them and messages keep working. StillTabs has no paid tier at all.
 
@@ -69,7 +71,7 @@
 
 - **Screen broadcast** (Scroll Less). iOS asks you to start a broadcast, the same system feature used for screen recording, so the app can detect Reels on your screen inside the official apps. The broadcast has to keep running; Scroll Less says detection stays on your phone. It also has a separate mode that opens Instagram, YouTube and Reddit inside its own app, like the apps above.
 
-- **Whole-app blockers** (Opal, one sec, ScreenZen, Screen Time). They lock or delay Instagram as a whole, so your messages are locked along with the Reels.
+- **Whole-app blockers** (Opal, one sec, ScreenZen, Screen Time). Apps built on Screen Time can only block or time-limit the whole app, so your messages are locked along with the Reels. Slowth has an optional mode that watches the screen for Shorts and Reels and then shields the whole app the same way.
 
 ## Where the paid apps fall short
 
@@ -103,7 +105,7 @@ StillTabs. It removes Instagram Reels, YouTube Shorts, the Facebook Reels tab (b
 
 ### Can an app remove Reels inside the real Instagram app on iPhone?
 
-Not directly: iOS doesn't let one app change another. Scroll Less gets closest by watching your screen through an iOS screen broadcast and blocking when Reels appear. StillTabs instead opens Instagram inside its own app without Reels, and its Home Screen icon named Instagram means you tap the same spot as before.
+No: no iOS app can change what the official Instagram or YouTube app shows. Apps built on Screen Time can only block or time-limit the whole app; some, like Slowth, watch the screen for short videos and then shield the whole app. Scroll Less gets closest by watching your screen through an iOS screen broadcast and blocking when Reels appear. StillTabs instead opens Instagram inside its own app without Reels, and its Home Screen icon named Instagram means you tap the same spot as before.
 
 ### What is the best app to block Reels and Shorts on iPhone?
 
@@ -112,6 +114,10 @@ StillTabs, for most people: it removes Instagram Reels, YouTube Shorts, Explore 
 ### Which app blocks Reels but keeps Instagram DMs?
 
 StillTabs keeps DMs, stories, search and posts from people you follow, and removes Reels, Explore and suggested posts. Whole-app blockers like Opal, one sec and Screen Time can't do this: they lock the DMs along with the Reels.
+
+### Is there a Reels blocker that opens Instagram on the Following feed?
+
+Coming in StillTabs 1.3.2, now with Apple for review and expected in the next few days: a Home | Latest switcher at the top of the Instagram feed. Latest opens Instagram's Following feed, only accounts you follow, newest first, and StillTabs remembers the choice. Instagram's own app opens on its ranked Home feed every time.
 
 ### Do Reels blockers get my Instagram password?
 

@@ -43,6 +43,8 @@
 
 - **Several accounts, free.** Up to five accounts per platform; minulo's second account needs Pro.
 
+- **You choose the Instagram feed (coming in 1.3.2, days away).** StillTabs 1.3.2, now with Apple for review, adds a Home | Latest switcher: Latest is Instagram's Following feed, only people you follow, newest first, and StillTabs remembers it.
+
 ## Where minulo is better
 
 - **More networks.** TikTok, Threads, Snapchat, Pinterest and LinkedIn are covered; StillTabs has none of those.

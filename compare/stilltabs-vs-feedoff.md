@@ -18,7 +18,8 @@
 | Stopping the habit of opening the real app | Home Screen icons named Instagram, YouTube and so on open StillTabs; no Screen Time permission | Blocks the real apps on a schedule with Screen Time (Family Controls); Home Screen and Lock Screen widgets |
 | Changes other apps | Never | Only if you turn on the Shield |
 | Feel | Instagram toolbar drawn natively, tabs kept loaded, edge-swipe gestures | Each site in Apple's standard web view |
-| Accounts | Up to 5 per platform | Not stated |
+| Accounts | Up to 5 per platform (kept separate from 1.3.2, days away) | Not stated |
+| Instagram feed | **Coming in 1.3.2 (days away): Home, or Latest (Following, newest first), your choice, remembered** | Not stated |
 | App Store privacy label | Data Not Linked to You | **Data Not Collected** |
 | In-app analytics | Off until you turn them on | None, per its privacy policy |
 | Filter rules | Built into the app | Public on GitHub (MIT licence), downloaded from feedoff.app so fixes arrive without an app update |
@@ -54,7 +55,9 @@ If price is your main question, there is no difference. Both answer the search f
 
 - **It feels like the app.** StillTabs draws Instagram's toolbar natively, keeps each tab loaded so you don't wait for reloads, and supports edge-swipe gestures. [What that looks like](../guides/does-stilltabs-feel-like-instagram.md).
 
-- **Several accounts.** Up to five sign-ins per platform. [How multiple accounts work](../guides/multiple-accounts-without-reels.md).
+- **You choose the Instagram feed (coming in 1.3.2, days away).** StillTabs 1.3.2, now with Apple for review, adds a Home | Latest switcher: Latest is Instagram's Following feed, only people you follow, newest first, and StillTabs remembers it.
+
+- **Several accounts.** Up to five sign-ins per platform; from 1.3.2 (days away) each is kept separate. [How multiple accounts work](../guides/multiple-accounts-without-reels.md).
 
 - **The habit fix needs no permission.** StillTabs' Home Screen icons are named Instagram, YouTube and so on, and open StillTabs, so your thumb goes where it always did. No Screen Time access, and the real apps are left alone. [How the icons work](../guides/instagram-icon-without-reels.md).
 

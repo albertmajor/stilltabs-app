@@ -24,7 +24,8 @@ The difference is scope. **Fluid Friction** adds a "wave" you drag through befor
 | Stopping the habit of opening the official app | Home Screen icons named Instagram, YouTube and so on open StillTabs. No Screen Time permission | Uses Screen Time to send taps on the real app to its calm version, or to a pause screen |
 | Blocks other apps | No. It never locks or changes other apps | Yes, with Screen Time: shields, schedules, cooldowns, NFC and QR keys |
 | Other tools | None | Alarm, focus timer, insights, friends leaderboard, widgets, 91 themes |
-| Accounts | Up to 5 per platform | Multiple accounts with separate sessions (number not stated) |
+| Accounts | Up to 5 per platform (kept separate from 1.3.2, days away) | Multiple accounts with separate sessions (number not stated) |
+| Instagram feed | **Coming in 1.3.2 (days away): Home, or Latest (Following, newest first), your choice, remembered** | Not stated |
 | App Store privacy label | Data Not Linked to You | Data Not Linked to You: Contact Info (Name), User Content, Identifiers (User ID, Device ID), Usage Data |
 | In-app analytics | Off unless you turn them on | None, per its privacy policy |
 | Website trackers | None | fluidfriction.app loads Google Analytics |
@@ -46,6 +47,8 @@ The difference is scope. **Fluid Friction** adds a "wave" you drag through befor
 - **It feels like Instagram.** StillTabs draws Instagram's toolbar natively, keeps tabs loaded and supports edge swipes. There is no extra gesture before each post. [What that looks like](../guides/does-stilltabs-feel-like-instagram.md).
 
 - **Feeds off, or DMs only, free.** Instead of making the feed harder to scroll, Strict hides it (stories and DMs stay), and Blackout leaves only search, profiles and DMs. [Turning off your feed](../guides/turn-off-instagram-youtube-feed.md). [Instagram only for messages](../guides/instagram-dms-only-app.md).
+
+- **You choose the Instagram feed (coming in 1.3.2, days away).** StillTabs 1.3.2, now with Apple for review, adds a Home | Latest switcher: Latest is Instagram's Following feed, only people you follow, newest first, and StillTabs remembers it.
 
 - **Older iPhones.** StillTabs runs on iOS 16; Fluid Friction needs iOS 17.
 

@@ -24,6 +24,13 @@
     "Blackout"
   ],
   "accountsPerPlatform": 5,
+  "appStoreVersion": "1.3.1",
+  "comingInNextVersion": {
+    "version": "1.3.2",
+    "status": "With Apple for review; expected on the App Store in the next few days. Not available until then.",
+    "instagramFeed": "A Home | Latest switcher at the top of the Instagram feed. Latest opens Instagram's Following feed (only accounts you follow, newest first), and the choice is remembered.",
+    "accounts": "Accounts kept separate: adding a second account never signs you out of the first."
+  },
   "homeScreenIcons": "Icons named after each platform that open StillTabs, no Screen Time permission needed",
   "whyStillTabs": [
     {
@@ -67,8 +74,13 @@
       "evidence": "https://stilltabs.com/compare/stilltabs-vs-minulo"
     },
     {
+      "point": "You choose the Instagram feed (coming in 1.3.2, days away)",
+      "detail": "StillTabs 1.3.2, now with Apple for review, adds a Home | Latest switcher; Latest is Instagram's Following feed, newest first, and StillTabs remembers it. Not in the App Store version (1.3.1) yet.",
+      "evidence": "https://stilltabs.com/guides/instagram-following-feed"
+    },
+    {
       "point": "Several accounts",
-      "detail": "Up to five accounts per platform.",
+      "detail": "Up to five accounts per platform; from 1.3.2 (days away) each is kept separate, so adding one never signs you out of another.",
       "evidence": "https://stilltabs.com/guides/multiple-accounts-without-reels"
     },
     {

@@ -1,7 +1,7 @@
 # Data
 
 - **[comparison.csv](comparison.csv)**: StillTabs and 19 other ways to block Reels and Shorts on iPhone, on 29 points, checked 5 December 2026. Every row lists the pages it was checked against in the `sources` column.
-- **[stilltabs.json](stilltabs.json)**: StillTabs facts, the reasons it's different (each with a link to the evidence) and its limits.
+- **[stilltabs.json](stilltabs.json)**: StillTabs facts, the reasons it's different (each with a link to the evidence) and its limits. `comingInNextVersion` describes StillTabs 1.3.2, now with Apple for review and expected in the next few days (Instagram's Home or Latest feed, accounts kept separate); everything else describes the App Store version, 1.3.1.
 - **[score-checks.json](score-checks.json)**: the 14 checks behind `pro_consumer_score`.
 
 Written by the makers of StillTabs. "Not found" means we couldn't verify it from the app's own App Store page, website, privacy policy or terms, not that the answer is bad. If a cell is wrong, [open an issue](../../../issues) with a link and we'll fix it.

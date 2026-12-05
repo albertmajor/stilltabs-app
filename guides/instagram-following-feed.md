@@ -2,7 +2,7 @@
 
 *Updated 5 December 2026*
 
-**Tap the Instagram logo at the top left of your home feed and choose Following: you'll see only accounts you follow, newest first.** Instagram opens on its Home feed by default, so you pick Following each time. StillTabs opens Instagram's home feed with suggested posts, Reels and Explore removed, so what is left is posts and stories from accounts you follow, for free.
+**In Instagram's app, tap the Instagram logo at the top left and choose Following, every time you open it: you'll see only accounts you follow, newest first.** Coming in StillTabs 1.3.2, now with Apple for review and expected in the next few days: tap Latest at the top of the feed once, and StillTabs opens Instagram's Following feed and remembers the choice. Until then, StillTabs opens Instagram's home feed with suggested posts, Reels and Explore removed, so what is left is posts and stories from accounts you follow, for free.
 
 ## Instagram's own way
 
@@ -14,7 +14,11 @@
 
 Instagram describes both as chronological feeds of accounts you follow. The app still opens on the regular Home feed by default, with suggested posts mixed in.
 
-## A home feed without suggested posts
+## Coming in StillTabs 1.3.2: Latest, the Following feed, remembered
+
+**Coming in StillTabs 1.3.2, now with Apple for review and expected in the next few days: a Home | Latest switcher at the top of the Instagram feed.** Latest opens Instagram's Following feed: only accounts you follow, newest first. StillTabs remembers it, so Instagram opens there next time; in Instagram's own app you pick Following again on every visit. Home stays Instagram's home feed with suggested posts, the Reels tab, Explore and feed autoplay removed. If Instagram leaves stories out of the Following feed for your account, StillTabs tells you once and offers Home, where they still are.
+
+## Today: a home feed without suggested posts
 
 **In StillTabs' Standard mode, Instagram opens on its home feed with suggested posts hidden.** The Explore grid, the Reels tab and feed autoplay are gone too, while stories, DMs and search stay. The order of posts is Instagram's own, not newest first. Strict mode goes further: it hides the home feed altogether while stories and DMs stay, and Blackout leaves only search, profiles and DMs. [How to turn off the Instagram feed](turn-off-instagram-youtube-feed.md).
 

@@ -2,7 +2,7 @@
 
 *Updated 5 December 2026*
 
-**StillTabs lets you add up to five accounts per platform and removes Reels, Shorts and Explore from all of them.** You switch accounts inside StillTabs, and there's no StillTabs account. It's free.
+**StillTabs lets you add up to five accounts per platform and removes Reels, Shorts and Explore from all of them.** You switch accounts inside StillTabs, and there's no StillTabs account. It's free. Coming in StillTabs 1.3.2, now with Apple for review and expected in the next few days: each account is signed in separately with its own storage, so adding a second account never signs you out of the first.
 
 ## How it works
 
@@ -14,7 +14,7 @@
 
 ## Who uses it
 
-People with a personal and a work Instagram, creators who check a brand account, and anyone who shares a YouTube account at home. Switching takes a moment, and none of them shows you Reels.
+People with a personal and a work Instagram, creators who check a brand account, and anyone who shares a YouTube account at home. Switching takes a moment, and none of them shows you Reels. From 1.3.2 (days away), separate sign-ins also mean adding a work account never signs you out of your personal one.
 
 ## What people tell us about StillTabs
 

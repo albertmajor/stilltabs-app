@@ -13,7 +13,8 @@
 | Keeps DMs | Yes | Yes |
 | DMs-only view | Blackout mode, free (leaves only search, profiles and DMs) | Messages Only mode for Instagram and LinkedIn, Pro only |
 | Strictness | Four modes, all free: Off, Standard, Strict, Blackout | Core filters free; 52 advanced filters (such as Hide Stories, Hide Sponsored Posts) need Pro |
-| Accounts per network | Up to 5, free | 1 free, 2 with Plus, 5 with Pro |
+| Accounts per network | Up to 5, free (kept separate from 1.3.2, days away) | 1 free, 2 with Plus, 5 with Pro |
+| Instagram feed | **Coming in 1.3.2 (days away): Home, or Latest (Following, newest first), your choice, remembered** | Not stated for Instagram |
 | Time limits and PIN lock | Not a feature: StillTabs removes the feeds instead of timing you | Hourly or daily limits and a 4-digit Parent Lock, free |
 | Usage stats | None | 7-day overview free; 24-hour, 7-day and 30-day graphs, hourly and per-network breakdowns and Clarity score trends with Plus |
 | Networks | Instagram, YouTube; Facebook, X, Reddit in beta | Instagram, Threads, Reddit, Facebook, X, YouTube, LinkedIn |
@@ -40,6 +41,8 @@ StillTabs has no paid tier. Its four modes and up to five accounts per platform 
 - **Nothing to unlock.** Every StillTabs feature is free. In UNDOOMED, a DMs-only view, hiding Stories and more than one account per network need a paid plan.
 
 - **A DMs-only mode for free.** StillTabs' Blackout mode leaves only search, profiles and messages, and Strict turns off the home feeds while stories stay ([how](../guides/turn-off-instagram-youtube-feed.md)). [How to use Instagram only for messages](../guides/instagram-dms-only-app.md).
+
+- **You choose the Instagram feed (coming in 1.3.2, days away).** StillTabs 1.3.2, now with Apple for review, adds a Home | Latest switcher: Latest is Instagram's Following feed, only people you follow, newest first, and StillTabs remembers it.
 
 - **Five accounts at no cost.** StillTabs lets you sign in to up to five accounts per platform. UNDOOMED allows one free, five with Pro. [Multiple accounts without Reels](../guides/multiple-accounts-without-reels.md).
 

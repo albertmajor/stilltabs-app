@@ -65,7 +65,7 @@ From the terms: subscriptions renew automatically unless you cancel, and cancell
 | Price | **Free. No subscription, no in-app purchases** | Subscription required for new users: $6.99 to $9.99 a month or $19.99 to $47.90 a year on the US App Store |
 | Removes Reels and Shorts for free | **Yes** | No, not for new users |
 | Change what is blocked | Four modes, all free: Off, Standard, Strict, Blackout | Reels, Shorts and Explore blocks "cannot be disabled on any plan" |
-| Several accounts | Up to 5 per platform, free | Up to 10 Instagram accounts for subscribers |
+| Several accounts | Up to 5 per platform, free (kept separate from 1.3.2, days away) | Up to 10 Instagram accounts for subscribers |
 | Account needed | No | Its privacy policy describes signing in with Apple, Google, or a phone number and email |
 | Networks | Instagram, YouTube, Facebook, X, Reddit | Instagram, YouTube, X, TikTok, Facebook, LinkedIn, Snapchat, Reddit |
 | The official apps | Never locked or changed; Home Screen icons named Instagram, YouTube and so on open StillTabs | Blocks the native apps on iPhone; Post Mode unlocks them for a length of time you choose |

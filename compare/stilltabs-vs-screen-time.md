@@ -6,6 +6,8 @@
 
 ## What Screen Time does
 
+**No iOS app can change what the official Instagram or YouTube apps show.** Apps built on Screen Time can only block or time-limit the whole app; some, like Slowth, watch the screen for short videos and then shield the whole app. That is why StillTabs opens the platforms inside its own app instead.
+
 **Screen Time works on whole apps and categories.** On iOS 26 that means Downtime and App Limits; iOS 27 replaces them with Screen Time Schedules and Time Allowances. Either way, the smallest thing it can limit is an app (or, in Safari, a whole website). It can't see inside Instagram to tell Reels from your messages, so limiting Instagram limits all of it.
 
 Limits can also be ignored with a tap unless you set a Screen Time passcode and turn on blocking, which is why many people find them easy to wave away.

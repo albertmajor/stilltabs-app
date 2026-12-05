@@ -24,7 +24,7 @@
 
 - **No TikTok or Snapchat.** Instagram and YouTube are fully supported; Facebook, X and Reddit are in beta.
 
-- **It doesn't work inside the official apps.** Instagram and YouTube open inside StillTabs. iOS doesn't let one app change another, so every app that claims to work "inside Instagram" is either watching your screen through a broadcast or locking the app with Screen Time.
+- **It doesn't work inside the official apps.** Instagram and YouTube open inside StillTabs. No iOS app can change what the official Instagram or YouTube apps show, so every app that claims to work "inside Instagram" is either watching your screen through a broadcast or locking the app with Screen Time. Apps built on Screen Time can only block or time-limit the whole app; some, like Slowth, watch the screen for short videos and then shield the whole app.
 
 - **No time limits or schedules.** StillTabs removes the parts built to keep you scrolling. It doesn't count your minutes or lock you out.
 
@@ -33,6 +33,8 @@
 ## What StillTabs does that most alternatives charge for
 
 - **Everything is free.** No subscription, no trial, no in-app purchases, no ads. That includes the strictest mode, Blackout, which leaves only search, profiles and DMs.
+
+- **You choose the Instagram feed (coming in 1.3.2, days away).** StillTabs 1.3.2, now with Apple for review, adds a Home | Latest switcher: Latest is Instagram's Following feed, only people you follow, newest first, and StillTabs remembers it.
 
 - **Reels and Shorts are taken out, not covered.** There is no Reels tab to tap and no block screen to run into.
 

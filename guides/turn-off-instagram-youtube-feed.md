@@ -6,7 +6,7 @@
 
 ## What Instagram and YouTube let you do
 
-- **Instagram** has no setting to turn off the home feed. You can tap Instagram at the top left and pick Following or Favorites for a chronological feed of people you follow, but the app opens on the regular Home feed again next time. [More on the Following feed](instagram-following-feed.md).
+- **Instagram** has no setting to turn off the home feed. You can tap Instagram at the top left and pick Following or Favorites for a chronological feed of people you follow, but the app opens on the regular Home feed again next time. Coming in StillTabs 1.3.2 (now with Apple, expected in the next few days): a Latest option that opens the Following feed and remembers it. [More on the Following feed](instagram-following-feed.md).
 
 - **YouTube** has no setting either. YouTube says that with watch history turned off and no recent history, recommendations on the homepage are removed, but your history stops being saved too. [More on subscriptions only](youtube-subscriptions-only.md).
 
@@ -42,7 +42,7 @@ Settings → Blocking Mode lists exactly what each mode removes on each platform
 
 |   | Standard | Strict | Blackout |
 |---|---|---|---|
-| Instagram home feed | Following only, no suggested posts | Hidden (stories stay) | Hidden, with stories |
+| Instagram home feed | People you follow, no suggested posts (coming in 1.3.2, days away: Home or Latest, your choice) | Hidden (stories stay) | Hidden, with stories |
 | Instagram Explore | Grid hidden | Grid hidden | Hidden |
 | Reels | Tab and Reels scrolling gone | Gone everywhere | Gone everywhere |
 | YouTube home | Kept, without Shorts | Opens on subscriptions | Hidden; opens on search |

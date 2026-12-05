@@ -14,7 +14,7 @@ It doesn't block the apps you enjoy or set another screen-time limit. It changes
 
 | Platform | What goes | What stays |
 |---|---|---|
-| Instagram | Reels, the Explore grid, suggested posts | Your friends' posts, stories, DMs |
+| Instagram | Reels, the Explore grid, suggested posts | Your friends' posts, stories, DMs. Coming in 1.3.2 (days away): your choice of Home or Latest feed |
 | YouTube | Shorts everywhere, autoplaying previews, the endless homepage | Search, subscriptions, the video you came for |
 | Facebook (beta) | The Reels tab | Friends, groups, messages |
 | X (beta) | The "For you" tab, suggested accounts, trends | Following, search, the news |
@@ -48,7 +48,8 @@ You can switch modes whenever you like, and each mode is listed per platform in 
 | Device | iPhone, iOS 16 or later |
 | Platforms | Instagram, YouTube, Facebook (beta), X (beta), Reddit (beta) |
 | Account needed | No StillTabs account. You sign in to each platform on its own page |
-| Multiple accounts | Up to five per platform |
+| Multiple accounts | Up to five per platform; kept separate from 1.3.2 (days away) |
+| Instagram feed | Coming in 1.3.2 (days away): your choice of Home, or Latest (only people you follow, newest first), remembered |
 | Other apps on your phone | Untouched. StillTabs never locks or changes your other apps |
 | App Store privacy label | Data Not Linked to You (no tracking) |
 | Analytics | Off by default; opt in or out any time in Settings → Privacy |
@@ -57,6 +58,8 @@ You can switch modes whenever you like, and each mode is listed per platform in 
 ## How it works, and what it never sees
 
 **Every filter runs on your phone.** StillTabs loads each platform's own website and changes only what is drawn on your screen, the same way a content blocker does in Safari. Pages come straight from Instagram, YouTube and the rest; StillTabs runs no server in between, so your passwords, messages and browsing never pass through us.
+
+**Why inside its own app?** No iOS app can change what the official Instagram or YouTube apps show. Apps built on Screen Time can only block or time-limit the whole app; some, like Slowth, watch the screen for short videos and then shield the whole app. Opening the platforms inside StillTabs is what lets it remove Reels and Shorts and keep your messages.
 
 **StillTabs does not track you.** Its App Store privacy label is "Data Not Linked to You", with nothing under "Data Used to Track You" or "Data Linked to You". Usage analytics are off by default and only start if you switch them on; even then they are tied to a random ID on your phone, never to your name or accounts, and never include what you watch, search or write. There are no ads and nothing is sold. Pages load straight from each platform: StillTabs runs no proxy, so it never sees your passwords, messages or what you browse. The [privacy policy](https://stilltabs.com/privacy) lists every event in full.
 
@@ -115,6 +118,14 @@ No. StillTabs is an iPhone app. A browser extension for desktop is planned but n
 ### Which platforms does StillTabs support?
 
 Instagram and YouTube, plus Facebook, X and Reddit in beta. It does not support TikTok, Snapchat or Threads.
+
+### What is in the next StillTabs update?
+
+StillTabs 1.3.2 is with Apple for review and expected in the next few days. It adds a Home | Latest switcher at the top of the Instagram feed: Latest opens Instagram's Following feed, only accounts you follow, newest first, and StillTabs remembers the choice. It also keeps accounts separate, so adding a second account never signs you out of the first. The App Store has 1.3.1 until then.
+
+### Can StillTabs change the official Instagram or YouTube app?
+
+No. No iOS app can change what another app shows. Apps built on Screen Time can only block or time-limit the whole app, and some, like Slowth, watch the screen for short videos and then shield the whole app. StillTabs opens Instagram, YouTube and the others inside its own app instead, and never locks or changes the official apps.
 
 ## Related
 

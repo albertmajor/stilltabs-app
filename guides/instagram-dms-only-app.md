@@ -10,7 +10,7 @@
 
 2. **Open the Instagram tile and sign in** on Instagram's own login page. StillTabs never sees your password.
 
-3. **Pick a mode** in Settings → Blocking Mode. **Standard** hides Reels, Explore and suggested posts and keeps DMs, stories and your home feed of people you follow.
+3. **Pick a mode** in Settings → Blocking Mode. **Standard** hides Reels, Explore and suggested posts and keeps DMs, stories and your home feed of people you follow. Coming in StillTabs 1.3.2, now with Apple for review and expected in the next few days: a Home | Latest switcher, where Latest is Instagram's Following feed, newest first, remembered.
 
 4. **For messages only, choose Blackout.** You will see search, profiles and DMs, and nothing else. Switch back any time.
 
@@ -56,7 +56,9 @@ StillTabs shows Instagram inside its own app with Reels, Explore, suggested post
 
 - **Keeps the habit.** You can add a Home Screen icon named Instagram that opens StillTabs, set up from stilltabs.com/go/instagram in Safari. No Screen Time permission is needed. [How the icon works](instagram-icon-without-reels.md).
 
-- **Up to five accounts** per platform.
+- **Up to five accounts** per platform; from 1.3.2 (days away) each is kept separate.
+
+- **You choose the Instagram feed (coming in 1.3.2, days away).** StillTabs 1.3.2, now with Apple for review, adds a Home | Latest switcher: Latest is Instagram's Following feed, only people you follow, newest first, and StillTabs remembers it.
 
 - **Private by design.** Pages load straight from Instagram, so your password and messages never pass through StillTabs. Analytics stay off unless you turn them on.
 

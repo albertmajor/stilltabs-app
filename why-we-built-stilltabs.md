@@ -32,7 +32,9 @@
 
 - **A launcher that tells the truth.** Each platform's tile grows with the time you spend there, so you see your screen time without being lectured about it.
 
-- **Room for real life.** Up to five accounts per platform, and four modes, from Off to Blackout, where only search, profiles and DMs remain.
+- **You choose the Instagram feed (coming in 1.3.2, days away).** StillTabs 1.3.2, now with Apple for review, adds a Home | Latest switcher: Latest is Instagram's Following feed, only people you follow, newest first, and StillTabs remembers it.
+
+- **Room for real life.** Up to five accounts per platform (kept separate from 1.3.2, days away), and four modes, from Off to Blackout, where only search, profiles and DMs remain.
 
 See it for yourself: [does StillTabs feel like the real Instagram app?](guides/does-stilltabs-feel-like-instagram.md)
 

@@ -2,7 +2,7 @@
 
 *Updated 5 December 2026*
 
-**Of 17 Reels blocker websites we opened on 5 December 2026 from the Netherlands, without accepting any cookies, four loaded advertising trackers before any choice: SocialLite (Meta, Google Ads and Snapchat pixels) and Opal (Meta, Google Ads, TikTok and OpenAI pixels) with no cookie banner at all, and Freedom and Clearspace while their cookie banners were still waiting for an answer.** Nine more loaded third-party scripts, mostly analytics, four of them cookieless. stilltabs.com loaded no third-party requests at all: no trackers, no analytics, nothing.
+**Of 17 Reels blocker websites we opened on 5 December 2026 from the Netherlands, without accepting any cookies, four loaded advertising trackers before any choice: SocialLite (Meta, Google Ads and Snapchat pixels) and Opal (Meta, Google Ads, TikTok and OpenAI pixels) with no cookie banner at all, and Freedom and Clearspace while their cookie banners were still waiting for an answer.** Eleven more made third-party requests, mostly analytics (five of them cookieless). Only stilltabs.com and nope-app.com loaded nothing from other companies: no trackers, no analytics, nothing.
 
 ## The results
 

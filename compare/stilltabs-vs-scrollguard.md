@@ -11,7 +11,7 @@
 | Where it works | Its own app | Safari, on the websites; its website also describes web app versions of seven networks on iPhone |
 | Price | Free, everything included | Free version with "a limited number of filters"; Pro $3.99 to $59.99 |
 | Strictest settings | Free: Strict hides home feeds, Blackout leaves only DMs and search | Free version has "a limited number of filters" |
-| Separate accounts per platform | Up to five | Whatever Safari is signed in to |
+| Separate accounts per platform | Up to five (kept separate from 1.3.2, days away) | Whatever Safari is signed in to |
 | Launcher, screen-time tiles, widget | Yes | No |
 
 ## What to check before you subscribe

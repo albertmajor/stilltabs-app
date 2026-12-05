@@ -18,7 +18,7 @@
 
 - **Your Algorithm**, an icon at the top of Reels, lets you add topics or ask for more or less of them.
 
-- **Following and Favorites**: tap the Instagram logo to switch your feed to accounts you follow, in time order. The app still opens on the ranked feed.
+- **Following and Favorites**: tap the Instagram logo to switch your feed to accounts you follow, in time order. The app still opens on the ranked feed. (Coming in StillTabs 1.3.2, days away: a Latest choice that opens the Following feed and is remembered.)
 
 - **Daily limit**: for adults it's a reminder, not a block.
 
@@ -32,7 +32,9 @@ All of these leave the Reels tab in the middle of the screen, one tap away.
 
 3. Sign in on Instagram's own login page, as you would in Safari.
 
-4. Leave the mode on **Standard**: the Reels tab, Explore and suggested posts are gone, videos in your feed stop playing by themselves, and your feed shows only people you follow, newest first.
+4. Leave the mode on **Standard**: the Reels tab, Explore and suggested posts are gone, videos in your feed stop playing by themselves, and your feed shows only people you follow.
+
+**Coming in StillTabs 1.3.2, now with Apple for review and expected in the next few days:** tap Latest at the top of the feed to open Instagram's Following feed, only accounts you follow, newest first. StillTabs remembers it.
 
 **Your DMs, stories and friends' posts stay exactly where they were.** Want no Reels at all, not even from friends? **Strict** removes every Reel in your feed and Explore and swaps the home feed for search while keeping stories. **Blackout** leaves only search, profiles and messages.
 
@@ -41,7 +43,7 @@ All of these leave the Reels tab in the middle of the screen, one tap away.
 |   | Instagram app | StillTabs Standard | StillTabs Strict | StillTabs Blackout |
 |---|---|---|---|---|
 | Reels tab | Always there | Gone | Gone | Gone |
-| Home feed | Ranked by the algorithm; can't be made to default to Following | Home feed with suggested posts hidden; stories stay | Hidden; stories stay | Hidden |
+| Home feed | Ranked by the algorithm; can't be made to default to Following | Home feed with suggested posts hidden; stories stay. Coming in 1.3.2 (days away): choose Latest (only people you follow, newest first), remembered | Hidden; stories stay | Hidden |
 | Reels in your feed | From anyone | Only from people you follow, and they don't autoplay | Gone | Gone |
 | Explore grid | Yes | Gone | Gone | Gone |
 | Suggested posts after you're caught up | Yes | Gone | Gone | Gone |

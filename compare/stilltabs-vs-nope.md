@@ -16,7 +16,8 @@
 | Keeps DMs, search, subscriptions | Yes | Yes |
 | How strict it gets | Four modes, all free: Off, Standard, Strict, Blackout (only search, profiles and DMs) | 17 separate toggles (its website also lists "Messages only" for Instagram), plus grayscale, a five-second "mindful pause" and a daily limit |
 | Home Screen icons named Instagram, YouTube… | **Yes, no Screen Time permission needed** | Its listing says it can take over the tap on your Instagram or YouTube icon; it doesn't say how |
-| Accounts | **Up to 5 per platform** | Not stated |
+| Accounts | **Up to 5 per platform** (kept separate from 1.3.2, days away) | Not stated |
+| Instagram feed | **Coming in 1.3.2 (days away): Home, or Latest (Following, newest first), your choice, remembered** | Not stated (its website shows Instagram's Following feed in Nope) |
 | Feel | Instagram toolbar drawn natively, every tab kept loaded, edge-swipe gestures | The Instagram and YouTube mobile websites with parts hidden |
 | Data Linked to You (App Store label) | **None** | Contact Info, User Content |
 | Data Not Linked to You (App Store label) | User Content, Usage Data, Diagnostics | Coarse Location, Usage Data, Diagnostics |
@@ -42,7 +43,9 @@ On our [pro-consumer checklist](https://github.com/albertmajor/iphone-reels-shor
 
 - **It feels like an app, not a website.** StillTabs draws Instagram's bottom toolbar natively, keeps every tab loaded so switching is instant, and uses edge swipes to get around. Nope shows the mobile websites with parts hidden. [What StillTabs looks like](../guides/does-stilltabs-feel-like-instagram.md).
 
-- **Several accounts.** Up to five accounts per platform. [How multiple accounts work](../guides/multiple-accounts-without-reels.md).
+- **You choose the Instagram feed (coming in 1.3.2, days away).** StillTabs 1.3.2, now with Apple for review, adds a Home | Latest switcher: Latest is Instagram's Following feed, only people you follow, newest first, and StillTabs remembers it.
+
+- **Several accounts.** Up to five accounts per platform; from 1.3.2 (days away) each is kept separate, so adding one never signs you out of another. [How multiple accounts work](../guides/multiple-accounts-without-reels.md).
 
 - **One tap instead of 17 toggles.** Pick Standard, Strict or Blackout and everything is set. Strict turns off the home feeds on Instagram, YouTube and X at once. Blackout leaves only search, profiles and DMs, for [Instagram only for messages](../guides/instagram-dms-only-app.md). Nope's toggles are more granular, but you set each one yourself.
 
@@ -68,7 +71,7 @@ Both are free, so you can try both. Our [comparison overview](README.md) covers 
 
 ## What neither can do
 
-Neither can change the official Instagram or YouTube app: iOS doesn't let one app alter another. Both work with the platforms' websites, so a few app-only features may be missing, and either can briefly miss something when a platform changes its site, until it's updated. Neither covers TikTok.
+Neither can change the official Instagram or YouTube app: no iOS app can change what another app shows. Apps built on Screen Time can only block or time-limit the whole app; some, like Slowth, watch the screen for short videos and then shield the whole app. Both work with the platforms' websites, so a few app-only features may be missing, and either can briefly miss something when a platform changes its site, until it's updated. Neither covers TikTok.
 
 ## What people tell us about StillTabs
 
