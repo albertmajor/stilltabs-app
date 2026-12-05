@@ -1,6 +1,6 @@
 # Can you turn off Instagram Reels?
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **No, Instagram has no setting to turn off Reels or remove the Reels tab.** Its own tools only change which Reels you see. To use Instagram on iPhone without Reels and Explore, but with your DMs, stories and friends' posts, use StillTabs: it's free and removes them in Standard mode.
 
@@ -38,16 +38,17 @@ All of these leave the Reels tab in the middle of the screen, one tap away.
 
 ## What stays and what goes
 
-|   | Instagram app | StillTabs Standard | StillTabs Strict |
-|---|---|---|---|
-| Reels tab | Always there | Gone | Gone |
-| Home feed | Ranked by the algorithm; can't be made to default to Following | Following only, newest first | Replaced by search; stories stay |
-| Reels in your feed | From anyone | Only from people you follow, and they don't autoplay | Gone |
-| Explore grid | Yes | Gone | Gone |
-| Suggested posts after you're caught up | Yes | Gone | Gone |
-| Videos autoplay as you scroll | Yes | No | No |
-| DMs | Yes | Yes | Yes |
-| Stories | Yes | Yes | Yes |
+|   | Instagram app | StillTabs Standard | StillTabs Strict | StillTabs Blackout |
+|---|---|---|---|---|
+| Reels tab | Always there | Gone | Gone | Gone |
+| Home feed | Ranked by the algorithm; can't be made to default to Following | Home feed with suggested posts hidden; stories stay | Hidden; stories stay | Hidden |
+| Reels in your feed | From anyone | Only from people you follow, and they don't autoplay | Gone | Gone |
+| Explore grid | Yes | Gone | Gone | Gone |
+| Suggested posts after you're caught up | Yes | Gone | Gone | Gone |
+| Videos autoplay as you scroll | Yes | No | No | No |
+| DMs | Yes | Yes | Yes | Yes |
+| Stories | Yes | Yes | Yes | No |
+| Price | Free | Free | Free | Free |
 
 ## Does it break Instagram or my account?
 
@@ -73,13 +74,13 @@ No. StillTabs loads Instagram's own website and only changes what is drawn on yo
 
 ## Related
 
-- [How to use Instagram only for messages](instagram-only-for-messages.md)
+- [Instagram without Reels, keep your DMs: the free iPhone app](instagram-dms-only-app.md)
 - [Can you turn off YouTube Shorts?](turn-off-youtube-shorts.md)
-- [The best apps to block Reels and Shorts on iPhone in 2026](../compare/README.md)
+- [Best apps to block Reels and Shorts on iPhone (2026)](../compare/README.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. Instagram Help: hide suggested posts: https://help.instagram.com/423267105807548/
 2. Instagram Help: reset suggested content: https://help.instagram.com/556617736965724/

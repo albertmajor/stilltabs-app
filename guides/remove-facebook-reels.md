@@ -1,6 +1,6 @@
 # How to remove Reels from Facebook
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **Facebook has no setting to turn off Reels; hiding a reel or choosing "show less" only lowers similar ones for a while.** StillTabs, which is free, hides Facebook's Reels tab and keeps friends, groups and messages. Facebook support is in beta.
 
@@ -49,7 +49,7 @@
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. Meta: personalize Facebook Reels: https://about.fb.com/news/2023/05/discover-and-personalize-facebook-reels/
 2. Meta: Your Algorithm on Facebook, October 2026: https://about.fb.com/news/2026/10/introducing-your-algorithm-facebook/

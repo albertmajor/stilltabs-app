@@ -1,8 +1,8 @@
-# How to block Reels and Shorts on iPhone, for free
+# How to block Reels and Shorts on iPhone (free, and you keep your DMs)
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
-**To block Reels and Shorts on iPhone for free, install StillTabs and open Instagram, YouTube or Facebook from it.** Standard mode removes Reels, Shorts, Explore and autoplay inside each platform and keeps your messages, search and the people you follow. No subscription, no account.
+**To block Reels and Shorts on iPhone for free, install StillTabs and open Instagram, YouTube or Facebook from it.** Standard mode removes Reels, Shorts, Explore and autoplay inside each platform and keeps your DMs, search and the people you follow. No subscription, no account, no tracking.
 
 ## Step by step
 
@@ -12,9 +12,21 @@
 
 3. **Sign in** on each platform's own login page. StillTabs has no account of its own and never sees your password.
 
-4. **Choose a mode** in Settings → Blocking Mode. Standard removes the Reels and Shorts tabs, Explore, "For you" tabs, suggested posts and autoplay. Strict removes short-form video everywhere.
+4. **Choose a mode** in Settings → Blocking Mode. Standard removes the Reels and Shorts tabs, Explore, "For you" tabs, suggested posts and autoplay. Strict also turns off your home feeds (stories, subscriptions and DMs stay), and Blackout leaves only search, profiles and DMs. [More on Strict and Blackout](turn-off-instagram-youtube-feed.md).
 
 5. **Add the widget** to your Home Screen if you like, so StillTabs is what you reach for instead of the native apps.
+
+## Other ways to block Reels on iPhone
+
+- **Nope** opens Instagram and YouTube in its own web view and includes a Safari extension; it is free, with analytics on. **ScrollGuard** is a Safari extension with a Pro plan.
+
+- **Scroll Less** blocks inside the official apps by watching your screen through an iOS screen broadcast. Premium from $4.99.
+
+- **minulo and Fluid Friction** open the platforms in their own app, like StillTabs, with paid plans for extra features.
+
+- **Opal, one sec, ScreenZen and Screen Time** limit whole apps, so your DMs get locked along with the Reels.
+
+All 19, with prices and privacy labels: [best apps to block Reels and Shorts on iPhone](../compare/README.md).
 
 ## Why not just block the apps?
 
@@ -53,15 +65,30 @@ Blocking Instagram also blocks your messages, and blocking YouTube blocks the tu
 
 *Messages people sent us through the feedback form inside the StillTabs app, October and November 2026, quoted word for word. They are anonymous. We chose these; nobody was paid or asked to write them.*
 
+## Common questions
+
+### How do I block Reels on iPhone but keep Instagram DMs?
+
+Open Instagram from StillTabs instead of the Instagram app. It hides Reels, Explore and suggested posts and keeps DMs, stories and posts from people you follow. It is free.
+
+### Can I block YouTube Shorts on iPhone without deleting YouTube?
+
+Yes. StillTabs shows YouTube without the Shorts tab, Shorts shelves and autoplaying previews, and keeps search, subscriptions and normal videos. The YouTube app stays installed and untouched.
+
+### Can Screen Time block only Reels?
+
+No. Screen Time limits whole apps and websites. Blocking Instagram with it also blocks your messages.
+
 ## Related
 
+- [Best apps to block Reels and Shorts on iPhone (2026)](../compare/README.md)
+- [Instagram without Reels, keep your DMs: the free iPhone app](instagram-dms-only-app.md)
 - [Can you turn off Instagram Reels?](turn-off-instagram-reels.md)
 - [Can you turn off YouTube Shorts?](turn-off-youtube-shorts.md)
-- [The best apps to block Reels and Shorts on iPhone in 2026](../compare/README.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy

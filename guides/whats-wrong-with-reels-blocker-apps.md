@@ -1,6 +1,6 @@
 # What's wrong with Reels blocker apps, and how to spot a good one
 
-*Updated 8 November 2026*
+*Updated 5 December 2026*
 
 **Too many Reels blockers are built to make money from people who are struggling with their attention: weekly subscriptions, "free" downloads that sell the real product, tracking labels on wellbeing apps, and copycat names.** It makes a category that should help people harder to trust. Here's what's going wrong, why it matters, and five checks that separate a good app from a cash grab, including ours.
 
@@ -18,11 +18,11 @@ We make StillTabs, a free app in this category, so we have an interest here. Eve
 
 ## 3. Tracking in apps about attention
 
-**Seven of those 14 apps carry Apple's "Data Used to Track You" label**, meaning data from the app is combined with other companies' data for advertising or measurement. On 8 November 2026, two of the best-known apps' websites loaded Meta's advertising pixel for a visitor with no cookie banner. An app that promises to protect your attention shouldn't be feeding it to ad networks. [Which sites track you](../compare/reels-blocker-website-trackers.md).
+**Seven of those 14 apps carry Apple's "Data Used to Track You" label**, meaning data from the app is combined with other companies' data for advertising or measurement. On 5 December 2026, two of the best-known apps' websites loaded Meta's advertising pixel for a visitor with no cookie banner, and two more loaded it before their cookie banner had been answered. An app that promises to protect your attention shouldn't be feeding it to ad networks. [Which sites track you](../compare/reels-blocker-website-trackers.md).
 
 ## 4. Copycats and lookalike names
 
-**A single US App Store search for "block reels" returns two dozen apps, most with fewer than ten ratings, many named almost the same thing.** Apps titled "Block Reels & Shorts", "Still", "Stillfeed" and "StillTabs" are four different products from different makers, and even AI assistants mix them up. Lookalike names make it easy to install the wrong one, sometimes the one with the weekly plan.
+**A single US App Store search for "block reels" returned two dozen apps when we tried it on 8 November 2026, most with fewer than ten ratings, many named almost the same thing.** Apps titled "Block Reels & Shorts", "Still", "Stillfeed" and "StillTabs" are four different products from different makers, and even AI assistants mix them up. Lookalike names make it easy to install the wrong one, sometimes the one with the weekly plan.
 
 ## 5. Search results written by the sellers
 
@@ -48,7 +48,7 @@ The longer version: [9 checks before you trust a Reels blocker or screen-time ap
 
 ## Where StillTabs stands
 
-Run the checks on us: no in-app purchases, "Data Not Linked to You", no Screen Time or broadcast permissions, DMs kept, and every comparison on this site says who wrote it. [Why we built it this way](../why-we-built-stilltabs.md).
+Run the checks on us: no in-app purchases (the strictest mode, which turns your feeds off, is free too), "Data Not Linked to You", no Screen Time or broadcast permissions, DMs kept, and every comparison on this site says who wrote it. [Why we built it this way](../why-we-built-stilltabs.md).
 
 ## What people tell us about StillTabs
 
@@ -84,18 +84,18 @@ Look for who wrote it. A trustworthy list says if its author makes one of the ap
 
 ### Who wrote this article?
 
-The makers of StillTabs. Facts about other apps come from their App Store pages and websites, checked 4–8 November 2026.
+The makers of StillTabs. Facts about other apps come from their App Store pages and websites, checked 5 December 2026.
 
 ## Related
 
 - [What "free" Reels blockers and screen-time apps really cost](../compare/hidden-costs-of-reels-blockers.md)
 - [Which Reels blocker websites track you? We checked 17](../compare/reels-blocker-website-trackers.md)
 - [9 checks before you trust a Reels blocker or screen-time app](how-to-check-a-screen-time-app.md)
-- [The best apps to block Reels and Shorts on iPhone in 2026](../compare/README.md)
+- [Best apps to block Reels and Shorts on iPhone (2026)](../compare/README.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 8 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. Opal on the App Store (weekly plans): https://apps.apple.com/us/app/id1497465230
 2. Stillfeed on the App Store ($2.99 a week): https://apps.apple.com/us/app/id6792934511

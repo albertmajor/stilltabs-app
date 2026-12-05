@@ -1,6 +1,6 @@
 # Is there an Unhook for iPhone?
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **Unhook has no iPhone app; it's a desktop browser extension. StillTabs is the free iPhone app that does the same job:** YouTube without Shorts, autoplaying previews and the endless homepage, plus Instagram without Reels, Facebook without the Reels tab (beta), and X without "For you".
 
@@ -10,7 +10,7 @@ Unhook is a free extension for Chrome and Firefox on a computer. It hides YouTub
 
 ## YouTube on iPhone the Unhook way
 
-**StillTabs brings the same idea to iPhone.** In Standard mode, YouTube loses the Shorts tab, the Shorts shelves on Home and autoplaying previews. Strict mode removes Shorts everywhere, in search and on channels too, and opens YouTube straight on your subscriptions; Blackout hides the homepage feed entirely. Search and the video you came for always stay.
+**StillTabs brings the same idea to iPhone.** In Standard mode, YouTube loses the Shorts tab, the Shorts shelves on Home and autoplaying previews. Strict mode removes Shorts everywhere, in search and on channels too, and opens YouTube straight on your subscriptions; Blackout hides the homepage feed entirely and opens on search, which is the whole point of Unhook's hidden homepage. Search and the video you came for always stay, and every mode is free. [Turning off the YouTube feed](../guides/turn-off-instagram-youtube-feed.md).
 
 And it doesn't stop at YouTube: the same modes apply to Instagram, Facebook, X and Reddit.
 
@@ -39,11 +39,11 @@ On a computer, Unhook is a good choice for YouTube. A StillTabs browser extensio
 ## Related
 
 - [Can you turn off YouTube Shorts?](../guides/turn-off-youtube-shorts.md)
-- [The best apps to block Reels and Shorts on iPhone in 2026](README.md)
+- [Best apps to block Reels and Shorts on iPhone (2026)](README.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. Unhook in the Chrome Web Store: https://chromewebstore.google.com/detail/khncfooichmfjbepaaaebmommgaepoid

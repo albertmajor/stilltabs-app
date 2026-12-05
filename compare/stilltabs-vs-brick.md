@@ -1,6 +1,6 @@
 # StillTabs vs Brick
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **Brick locks whole apps until you tap a $59 device (or the $129 Brick Night); StillTabs removes just Reels and Shorts, for free, with nothing to carry or lose.** Locked Instagram means locked DMs; with StillTabs your messages stay.
 
@@ -10,6 +10,7 @@
 |---|---|---|
 | Cost | Free | $59 device; Brick Night $129 |
 | Instagram DMs while focused | Yes | Only by unbricking, Reels included |
+| How much of the feed you see | Your choice, free: no Reels, no home feed (Strict) or DMs only (Blackout) | All or nothing: apps are bricked or open |
 | If you lose it | Nothing to lose | 5 Emergency Unbricks, then a form and up to 2 business days |
 | Needs | iOS 16 | iOS 18 |
 
@@ -46,7 +47,7 @@
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. Brick: https://getbrick.com/

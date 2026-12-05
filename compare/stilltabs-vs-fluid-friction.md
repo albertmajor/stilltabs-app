@@ -1,6 +1,6 @@
 # StillTabs vs Fluid Friction: which one fits you?
 
-*Updated 8 November 2026*
+*Updated 5 December 2026*
 
 **If you want a free Fluid Friction alternative that only removes Reels, Shorts and suggested feeds and keeps your DMs, StillTabs does that with no in-app purchases and no Screen Time permission.** Both apps hide those feeds for free. Fluid Friction is a bigger toolkit: scroll friction, app blocking, alarms, NFC keys and eight networks, with an optional Pro subscription for themes and extras. StillTabs does one job: it shows Instagram and YouTube without the endless parts.
 
@@ -30,10 +30,10 @@ The difference is scope. **Fluid Friction** adds a "wave" you drag through befor
 | Website trackers | None | fluidfriction.app loads Google Analytics |
 | Devices | iPhone only | iPhone, iPad, Apple Watch, Apple silicon Macs (the iPad version), plus a separate Android app |
 | Requires | iOS 16.0 | iOS 17.0 |
-| Age rating | 17+ | 16+ |
-| App Store ratings (US) | New, out since September 2026 | 4.6 from 22 ratings |
+| Age rating | 16+ | 16+ |
+| App Store ratings (US) | 5.0 from 3 ratings (31 in 16 country stores) | 4.6 from 77 ratings |
 
-*From each app's US App Store page, Fluid Friction's privacy policy, terms and website, checked 8 November 2026.*
+*From each app's US App Store page, Fluid Friction's privacy policy, terms and website, checked 5 December 2026.*
 
 ## Where StillTabs is better
 
@@ -45,7 +45,7 @@ The difference is scope. **Fluid Friction** adds a "wave" you drag through befor
 
 - **It feels like Instagram.** StillTabs draws Instagram's toolbar natively, keeps tabs loaded and supports edge swipes. There is no extra gesture before each post. [What that looks like](../guides/does-stilltabs-feel-like-instagram.md).
 
-- **A DMs-only mode.** Blackout leaves only search, profiles and DMs, free. [Instagram only for messages](../guides/instagram-only-for-messages.md).
+- **Feeds off, or DMs only, free.** Instead of making the feed harder to scroll, Strict hides it (stories and DMs stay), and Blackout leaves only search, profiles and DMs. [Turning off your feed](../guides/turn-off-instagram-youtube-feed.md). [Instagram only for messages](../guides/instagram-dms-only-app.md).
 
 - **Older iPhones.** StillTabs runs on iOS 16; Fluid Friction needs iOS 17.
 
@@ -65,7 +65,7 @@ The difference is scope. **Fluid Friction** adds a "wave" you drag through befor
 
 - **No analytics in the app at all**, according to its privacy policy, and no account.
 
-- **Ratings already.** 4.6 from 22 US ratings, and frequent updates since its July 2026 launch.
+- **Ratings already.** 4.6 from 77 US ratings, and frequent updates since its July 2026 launch (version 2.3 on 4 December 2026).
 
 ## Which one should you pick?
 
@@ -109,7 +109,7 @@ Mostly. Its feed blocking, friction, shields, alarm and insights are free. Fluid
 
 ### Is there a free app to use Instagram for DMs only?
 
-Yes. StillTabs' Blackout mode, which is free, leaves only search, profiles and DMs. Fluid Friction can also hide Reels, Stories, Explore and For You while messages keep working. See [how to use Instagram only for messages](../guides/instagram-only-for-messages.md).
+Yes. StillTabs' Blackout mode, which is free, leaves only search, profiles and DMs. Fluid Friction can also hide Reels, Stories, Explore and For You while messages keep working. See [how to use Instagram only for messages](../guides/instagram-dms-only-app.md).
 
 ### Does StillTabs work with TikTok or Snapchat like Fluid Friction?
 
@@ -121,18 +121,18 @@ StillTabs does not. Fluid Friction asks for Screen Time access to block other ap
 
 ### Who wrote this comparison?
 
-The makers of StillTabs. Every fact about Fluid Friction comes from its [US App Store page](https://apps.apple.com/us/app/id6782510849), [privacy policy](https://fluidfriction.app/ios/privacy), [terms](https://fluidfriction.app/ios/terms) and [website](https://fluidfriction.app/), checked 8 November 2026. If something has changed, tell us and we will fix it.
+The makers of StillTabs. Every fact about Fluid Friction comes from its [US App Store page](https://apps.apple.com/us/app/id6782510849), [privacy policy](https://fluidfriction.app/ios/privacy), [terms](https://fluidfriction.app/ios/terms) and [website](https://fluidfriction.app/), checked 5 December 2026. If something has changed, tell us and we will fix it.
 
 ## Related
 
-- [The best apps to block Reels and Shorts on iPhone in 2026](README.md)
-- [How to use Instagram only for messages](../guides/instagram-only-for-messages.md)
+- [Best apps to block Reels and Shorts on iPhone (2026)](README.md)
+- [Instagram without Reels, keep your DMs: the free iPhone app](../guides/instagram-dms-only-app.md)
 - [What "free" Reels blockers and screen-time apps really cost](hidden-costs-of-reels-blockers.md)
 - [Which Reels blocker websites track you? We checked 17](reels-blocker-website-trackers.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 8 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the US App Store: https://apps.apple.com/us/app/id6761367777
 2. StillTabs website: https://stilltabs.com/

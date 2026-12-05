@@ -1,6 +1,6 @@
 # How to get rid of the "For you" tab on X
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **X doesn't let you remove the "For you" tab or make Following the default.** To use X on iPhone without "For you", suggested accounts and trends, use StillTabs (free); X support is in beta.
 
@@ -15,6 +15,8 @@ X lets you switch between "For you" and "Following", and pin Lists. That's it: t
 2. Sign in on X's own page.
 
 3. In **Standard** mode, the "For you" tab, suggested accounts and trends are gone. Following, search and the news stay.
+
+4. Want no timeline at all? **Strict** hides the home timeline, and **Blackout** hides Explore too; search, profiles and messages stay. Both free. [Turning off your feeds](turn-off-instagram-youtube-feed.md).
 
 X support is in beta: X changes its pages often, and when something slips through we fix it in an update. Tell us at [support@stilltabs.com](mailto:support@stilltabs.com).
 
@@ -43,7 +45,7 @@ X support is in beta: X changes its pages often, and when something slips throug
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. X Help: about your timeline: https://help.x.com/en/using-x/x-timeline
 2. Axios: X Following feed defaults to Popular, 31 March 2026: https://www.axios.com/2026/03/31/twitter-feed-algorithim-lists-for-you-following

@@ -1,6 +1,6 @@
 # Is StillTabs safe?
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **Yes. StillTabs is a free App Store app that never sees your passwords or messages: you sign in on each platform's own page, and pages load straight from Instagram, YouTube and the rest, with no StillTabs server in between.** Its App Store label shows no tracking, analytics are off unless you switch them on, and there is nothing to buy.
 
@@ -32,11 +32,11 @@ StillTabs is made by a small independent team, with no ads and no data to sell. 
 |   | Price | App Privacy label | What it does |
 |---|---|---|---|
 | **StillTabs** | Free. No subscription, no in-app purchases | Data Not Linked to You (no tracking) | Removes Reels, Shorts and feeds inside the platform; keeps DMs and search |
-| SocialLite | Up to $17.99 a month | **Data Used to Track You**: Identifiers | In-app filter; needs a phone number; locks native apps |
+| SocialLite | Subscription required for new users, up to $9.99 a month | **Data Used to Track You**: Identifiers | In-app filter; needs a phone number; locks native apps |
 | Opal | Up to $99.99 a year | **Data Used to Track You**: Identifiers | Blocks whole apps via Screen Time |
 | SHIFT | $149 to $399 | Data Not Collected | Supervises your iPhone from a computer |
 
-*From each US App Store listing and website, checked 4 November 2026.*
+*From each US App Store listing and website, checked 5 December 2026.*
 
 ## What people tell us about StillTabs
 
@@ -64,7 +64,7 @@ StillTabs is made by a small independent team, with no ads and no data to sell. 
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy

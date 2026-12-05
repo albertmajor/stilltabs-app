@@ -1,6 +1,6 @@
 # How to stop doomscrolling without deleting your apps
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **The most reliable way to stop doomscrolling without deleting your apps is to remove the parts built for it: short-form video, endless feeds and autoplay.** Limits and blockers ask for willpower each time; removing Reels and Shorts means there's nothing to scroll. StillTabs does this for free on iPhone.
 
@@ -12,7 +12,7 @@ Deleting Instagram also deletes your messages and friends, so it usually comes b
 
 1. **Remove short-form video.** Reels and Shorts are the fastest loop; take them out and most of the pull goes with them.
 
-2. **End the infinite feed.** StillTabs' Strict mode replaces home feeds with search, so you go looking for something instead of being shown everything.
+2. **End the infinite feed.** StillTabs' Strict mode turns off your home feeds, so you go looking for something instead of being shown everything. Blackout goes further and leaves only search, profiles and DMs. [How to turn off your feed](turn-off-instagram-youtube-feed.md).
 
 3. **Turn off autoplay.** Videos that start by themselves decide what you watch next.
 
@@ -45,12 +45,12 @@ Install [StillTabs](https://apps.apple.com/app/id6761367777), open Instagram or 
 ## Related
 
 - [StillTabs vs Opal: removing Reels vs blocking the whole app](../compare/stilltabs-vs-opal.md)
-- [How to use Instagram only for messages](instagram-only-for-messages.md)
+- [Instagram without Reels, keep your DMs: the free iPhone app](instagram-dms-only-app.md)
 - [Is there a way to turn off short-form video?](turn-off-short-form-video.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. Apple: Screen Time on iPhone (current iOS): https://support.apple.com/guide/iphone/set-schedules-with-screen-time-iphb0c7313c9/ios

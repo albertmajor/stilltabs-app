@@ -1,8 +1,8 @@
 # How to see only people you follow on Instagram
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
-**Tap the Instagram logo at the top left of your home feed and choose Following: you'll see only accounts you follow, newest first.** Instagram opens on its Home feed by default, so you pick Following each time. StillTabs always opens Instagram on the Following feed and removes Reels, Explore and suggested posts, for free.
+**Tap the Instagram logo at the top left of your home feed and choose Following: you'll see only accounts you follow, newest first.** Instagram opens on its Home feed by default, so you pick Following each time. StillTabs opens Instagram's home feed with suggested posts, Reels and Explore removed, so what is left is posts and stories from accounts you follow, for free.
 
 ## Instagram's own way
 
@@ -14,9 +14,9 @@
 
 Instagram describes both as chronological feeds of accounts you follow. The app still opens on the regular Home feed by default, with suggested posts mixed in.
 
-## Always open on Following
+## A home feed without suggested posts
 
-**In StillTabs' Standard mode, Instagram always opens on the Following feed.** Suggested posts, the Explore grid, the Reels tab and feed autoplay are gone, while stories, DMs and search stay. Strict mode goes further: it removes all Reels and replaces the feed with search.
+**In StillTabs' Standard mode, Instagram opens on its home feed with suggested posts hidden.** The Explore grid, the Reels tab and feed autoplay are gone too, while stories, DMs and search stay. The order of posts is Instagram's own, not newest first. Strict mode goes further: it hides the home feed altogether while stories and DMs stay, and Blackout leaves only search, profiles and DMs. [How to turn off the Instagram feed](turn-off-instagram-youtube-feed.md).
 
 ## What people tell us about StillTabs
 
@@ -40,11 +40,11 @@ Instagram describes both as chronological feeds of accounts you follow. The app 
 
 - [Can you turn off Instagram Reels?](turn-off-instagram-reels.md)
 - [Can you turn off Instagram Explore?](turn-off-instagram-explore.md)
-- [How to use Instagram only for messages](instagram-only-for-messages.md)
+- [Instagram without Reels, keep your DMs: the free iPhone app](instagram-dms-only-app.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. Instagram: Favorites and Following feeds: https://about.instagram.com/blog/announcements/favorites-and-following
 2. Instagram Help: hide suggested posts: https://help.instagram.com/423267105807548/

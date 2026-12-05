@@ -1,6 +1,6 @@
 # StillTabs vs Freedom
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **Freedom blocks whole apps and websites; StillTabs removes just Reels and Shorts, for free.** Freedom is $8.99 to $12.99 a month or $199 "Forever", its App Store label lists Identifiers as data used to track you, and its privacy policy says it uses the Meta Pixel.
 
@@ -9,10 +9,11 @@
 |   | StillTabs | Freedom |
 |---|---|---|
 | What it does | Removes Reels, Shorts and feeds | Blocks apps and websites across devices |
+| How much of the feed you see | Your choice, free: no Reels (Standard), no home feed (Strict), DMs only (Blackout) | All or nothing: the whole app is blocked or open |
 | Keep Instagram DMs, lose Reels | Yes | No |
 | Price | Free | $8.99–$12.99/month, $39.99–$59.99/year, $199 Forever |
 | Data Used to Track You | None | Identifiers |
-| Trustpilot | n/a | 2.7 from 31 reviews |
+| Trustpilot | n/a | 2.7 from 31 reviews (4 November 2026; not re-checked) |
 
 ## What to check before you subscribe
 
@@ -24,9 +25,9 @@
 
 - **Its privacy policy** says "We use the Meta Pixel to market our product through Meta platforms."
 
-- **Payment is the top complaint:** 67 of the 126 1–2 star reviews among its 500 most recent US reviews.
+- **Payment:** 28 of the 131 1–2 star reviews among its 500 most recent US reviews (October 2024 to December 2026) are mainly about payment.
 
-Review counts: the most recent written reviews in Apple's public US review feed (up to 500 per app), 1–2 star reviews sorted by topic on 4 November 2026. They are what users wrote, not verified facts.
+Review counts: the most recent written reviews in Apple's public US review feed (up to 500 per app), every 1–2 star review read and sorted by topic on 5 December 2026; a review counts as about payment when payment is one of its main complaints. They are what users wrote, not verified facts.
 
 ## What people tell us about StillTabs
 
@@ -49,11 +50,11 @@ Review counts: the most recent written reviews in Apple's public US review feed 
 ## Related
 
 - [What "free" Reels blockers and screen-time apps really cost](hidden-costs-of-reels-blockers.md)
-- [The best apps to block Reels and Shorts on iPhone in 2026](README.md)
+- [Best apps to block Reels and Shorts on iPhone (2026)](README.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. Freedom on the App Store: https://apps.apple.com/us/app/id1269788228

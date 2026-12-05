@@ -1,17 +1,18 @@
 # StillTabs vs Jomo
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
-**Jomo blocks whole apps on a schedule; StillTabs removes the Reels and keeps the rest of Instagram.** StillTabs is free with no tracking. Jomo Plus is $5.99 a month, $29.99 a year or up to $99.99 lifetime, and its App Store label lists User Content as data used to track you.
+**Jomo blocks whole apps on a schedule; StillTabs removes the Reels and keeps the rest of Instagram.** StillTabs is free with no tracking. Jomo Plus is $5.99 a month, $29.99 a year or up to $99.99 lifetime, and its App Store label lists Purchases, Contact Info, User Content, Identifiers, Usage Data and Diagnostics as data linked to you.
 
 ## Side by side
 
 |   | StillTabs | Jomo |
 |---|---|---|
 | What it does | Removes Reels, Shorts and feeds | Blocks whole apps and websites |
+| How much of the feed you see | Four free modes, up to feeds off (Strict) or DMs only (Blackout) | All or nothing: the whole app is blocked or open |
 | Keep Instagram DMs, lose Reels | Yes | No |
 | Price | Free | Plus $5.99/month, $29.99/year, $84.99–$99.99 lifetime |
-| Data Used to Track You | None | User Content |
+| Data Linked to You | None | Purchases, Contact Info, User Content, Identifiers, Usage Data, Diagnostics |
 | Third parties named in its policy | Our analytics provider, only if you opt in | Amplitude, Bugsnag, Crisp, Facebook, OpenAI |
 
 ## What to check before you subscribe
@@ -43,11 +44,11 @@
 ## Related
 
 - [What "free" Reels blockers and screen-time apps really cost](hidden-costs-of-reels-blockers.md)
-- [The best apps to block Reels and Shorts on iPhone in 2026](README.md)
+- [Best apps to block Reels and Shorts on iPhone (2026)](README.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. Jomo on the App Store: https://apps.apple.com/us/app/id1609960918

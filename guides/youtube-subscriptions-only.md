@@ -1,6 +1,6 @@
 # How to make YouTube show only your subscriptions
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **YouTube has no setting to open on your subscriptions; the closest is turning off watch history, which removes recommendations from the homepage once there's no recent history.** That also switches off history you might want. StillTabs' Strict mode opens YouTube on your subscriptions and removes Shorts everywhere, and keeps your history and search.
 
@@ -14,7 +14,7 @@
 
 ## Subscriptions first, with nothing switched off
 
-**StillTabs' Strict mode opens YouTube on your subscriptions**, removes Shorts from search and channels, and sends Shorts links back out of the Shorts player. Standard mode keeps Home but removes the Shorts tab, the Shorts shelves and autoplaying previews.
+**StillTabs' Strict mode opens YouTube on your subscriptions**, removes Shorts from search and channels, and sends Shorts links back out of the Shorts player. Standard mode keeps Home but removes the Shorts tab, the Shorts shelves and autoplaying previews. Blackout hides the home feed entirely and opens YouTube on search. [Turning off the YouTube feed](turn-off-instagram-youtube-feed.md).
 
 ## What people tell us about StillTabs
 
@@ -42,7 +42,7 @@
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. YouTube Help: watch history and Home recommendations: https://support.google.com/youtube/answer/95725?hl=en&co=GENIE.Platform%3DiOS
 2. YouTube Help: Shorts feed limit: https://support.google.com/youtube/answer/16671528?hl=en

@@ -1,6 +1,6 @@
 # What is StillTabs?
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **StillTabs is a free iPhone app that shows Instagram, YouTube, Facebook, X and Reddit without Reels, Shorts, Explore, "For you" feeds and autoplay.** Your messages, search, and posts from people you follow stay. There is no subscription, no in-app purchase and no account, and it does not track you.
 
@@ -14,7 +14,7 @@ It doesn't block the apps you enjoy or set another screen-time limit. It changes
 
 | Platform | What goes | What stays |
 |---|---|---|
-| Instagram | Reels, the Explore grid, suggested posts, the algorithmic feed (it opens on Following) | Your friends' posts, stories, DMs |
+| Instagram | Reels, the Explore grid, suggested posts | Your friends' posts, stories, DMs |
 | YouTube | Shorts everywhere, autoplaying previews, the endless homepage | Search, subscriptions, the video you came for |
 | Facebook (beta) | The Reels tab | Friends, groups, messages |
 | X (beta) | The "For you" tab, suggested accounts, trends | Following, search, the news |
@@ -32,9 +32,11 @@ Screenshots of the StillTabs iPhone app, the same ones as on its App Store page.
 
 - **Standard**: Shorts, the Reels tab, Explore, "For you" tabs, suggested posts and autoplay go. Your feeds stay.
 
-- **Strict**: short-form video is gone everywhere and home feeds give way to search. Instagram keeps your stories; YouTube opens on your subscriptions.
+- **Strict**: your home feeds are turned off. The Instagram feed is hidden while stories and DMs stay, YouTube opens on your subscriptions, X loses its timeline, and short-form video is gone everywhere.
 
-- **Blackout**: no feeds, no stories, no Explore. Just search, profiles and your messages.
+- **Blackout**: no feeds, no stories, no Explore. Just search, profiles and your messages: Instagram for DMs, YouTube for the video you searched for.
+
+All four modes are free. [What turning off your feed looks like](guides/turn-off-instagram-youtube-feed.md).
 
 You can switch modes whenever you like, and each mode is listed per platform in Settings → Blocking Mode, so you always know exactly what is hidden.
 
@@ -46,7 +48,7 @@ You can switch modes whenever you like, and each mode is listed per platform in 
 | Device | iPhone, iOS 16 or later |
 | Platforms | Instagram, YouTube, Facebook (beta), X (beta), Reddit (beta) |
 | Account needed | No StillTabs account. You sign in to each platform on its own page |
-| Multiple accounts | Up to five per platform, each kept separate |
+| Multiple accounts | Up to five per platform |
 | Other apps on your phone | Untouched. StillTabs never locks or changes your other apps |
 | App Store privacy label | Data Not Linked to You (no tracking) |
 | Analytics | Off by default; opt in or out any time in Settings → Privacy |
@@ -117,13 +119,13 @@ Instagram and YouTube, plus Facebook, X and Reddit in beta. It does not support 
 ## Related
 
 - [Why StillTabs is the best way to get rid of Reels and Shorts](why-stilltabs.md)
-- [The best apps to block Reels and Shorts on iPhone in 2026](compare/README.md)
+- [Best apps to block Reels and Shorts on iPhone (2026)](compare/README.md)
 - [Can you turn off Instagram Reels?](guides/turn-off-instagram-reels.md)
 - [Can you turn off YouTube Shorts?](guides/turn-off-youtube-shorts.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy

@@ -1,6 +1,6 @@
 # An Instagram icon on your Home Screen that opens without Reels
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **StillTabs puts icons named Instagram, YouTube, Facebook, X and Reddit on your iPhone Home Screen; tapping one opens that platform straight inside StillTabs, already signed in, with Reels and Shorts gone.** Your thumb goes to the same place it always did and lands in a calmer Instagram. Setting one up takes three taps, and it's free.
 
@@ -55,13 +55,13 @@ Whole-app blockers such as Opal and one sec work on the original app: they lock 
 
 ## Related
 
-- [How to use Instagram only for messages](instagram-only-for-messages.md)
+- [Instagram without Reels, keep your DMs: the free iPhone app](instagram-dms-only-app.md)
 - [How to stop doomscrolling without deleting your apps](stop-doomscrolling-without-deleting-apps.md)
 - [Why StillTabs is the best way to get rid of Reels and Shorts](../why-stilltabs.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. SocialLite for iPhone (blocks the native apps, Post Mode): https://sociallite.app/for-apple/

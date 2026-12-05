@@ -1,8 +1,8 @@
 # Several Instagram or YouTube accounts, without Reels or Shorts
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
-**StillTabs keeps up to five accounts per platform, each signed in separately, and removes Reels, Shorts and Explore from all of them.** You switch accounts from the platform's tile; nothing is shared between them, and there's no StillTabs account. It's free.
+**StillTabs lets you add up to five accounts per platform and removes Reels, Shorts and Explore from all of them.** You switch accounts inside StillTabs, and there's no StillTabs account. It's free.
 
 ## How it works
 
@@ -10,11 +10,11 @@
 
 2. Add another account for that platform, up to five.
 
-3. Each account keeps its own sign-in; the blocking mode you set applies to all of them.
+3. Switch between them whenever you like; the blocking mode you set applies to all of them.
 
 ## Who uses it
 
-People with a personal and a work Instagram, creators who check a brand account, and anyone who shares a YouTube account at home. Separate sign-ins mean you never post from the wrong account, and none of them shows you Reels.
+People with a personal and a work Instagram, creators who check a brand account, and anyone who shares a YouTube account at home. Switching takes a moment, and none of them shows you Reels.
 
 ## What people tell us about StillTabs
 
@@ -42,7 +42,7 @@ People with a personal and a work Instagram, creators who check a brand account,
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 

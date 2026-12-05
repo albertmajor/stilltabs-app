@@ -1,6 +1,6 @@
 # How to turn off Reddit recommendations and autoplay
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **Reddit is one platform whose own settings help: you can turn off home-feed recommendations and autoplay.** On iPhone, StillTabs adds what Reddit's settings don't: no "open in app" prompts, and videos that only play when you tap them, in Reddit's website without installing its app.
 
@@ -39,7 +39,7 @@ Reddit's mobile website pushes its app, and in 2026 it tested a prompt some freq
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. Reddit Help: home feed recommendations: https://support.reddithelp.com/hc/en-us/articles/4402284777364-What-are-home-feed-recommendations
 2. Reddit Help: reduce motion and autoplay: https://support.reddithelp.com/hc/en-us/articles/38312409545492-Accessibility-Guides-Reduce-Motion-Autoplay

@@ -1,6 +1,6 @@
 # Can you turn off Instagram Explore?
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **No setting turns off Instagram Explore: you can reset it, and you can snooze suggested posts for 30 days, but both come back.** StillTabs hides the Explore grid and suggested posts in Standard mode, permanently, and keeps search, so you can still look someone up.
 
@@ -14,7 +14,7 @@ We found no official way to turn Explore off.
 
 ## Explore gone for good
 
-In StillTabs, **Standard mode hides the Explore grid** and skips downloading its images at all, while the search box still works. Suggested posts after "You're all caught up" are gone too, and your feed shows only people you follow.
+In StillTabs, **Standard mode hides the Explore grid** and skips downloading its images at all, while the search box still works. Suggested posts after "You're all caught up" are gone too, and your feed shows only people you follow. Want less still? **Strict** hides the home feed and keeps stories and DMs, and **Blackout** hides Explore, the feed and stories, leaving search, profiles and DMs. All free. [How to turn off your feed](turn-off-instagram-youtube-feed.md).
 
 ## What people tell us about StillTabs
 
@@ -37,11 +37,11 @@ In StillTabs, **Standard mode hides the Explore grid** and skips downloading its
 ## Related
 
 - [Can you turn off Instagram Reels?](turn-off-instagram-reels.md)
-- [How to use Instagram only for messages](instagram-only-for-messages.md)
+- [Instagram without Reels, keep your DMs: the free iPhone app](instagram-dms-only-app.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. Meta: recommendations reset on Instagram: https://about.fb.com/news/2024/11/introducing-recommendations-reset-instagram/
 2. Meta: snooze suggested posts for 30 days: https://about.fb.com/news/2022/08/testing-ways-to-control-what-you-see-on-instagram/

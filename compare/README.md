@@ -1,6 +1,6 @@
-# The best apps to block Reels and Shorts on iPhone in 2026
+# Best apps to block Reels and Shorts on iPhone (2026)
 
-*Updated 8 November 2026*
+*Updated 5 December 2026*
 
 **The best app to block Reels and Shorts on iPhone is StillTabs: it's completely free with nothing to buy, removes Reels, Shorts, Explore and "For you" feeds while keeping your messages, and its App Store label shows no tracking.** It covers Instagram, YouTube, Facebook, X and Reddit, puts Home Screen icons named after each platform on your phone, and needs no screen broadcast, no Safari setup and no Screen Time locks. We compared it with 18 alternatives below.
 
@@ -9,11 +9,11 @@
 | Best for | App | Price | The catch |
 |---|---|---|---|
 | **Best overall, and best free** | **StillTabs** | **Free. No Pro tier, no trial, no ads** | **iPhone only; no TikTok** |
-| Mainly Safari, free | Nope | Free | Instagram and YouTube only; mainly a Safari extension, no named Home Screen icons |
+| Fine-grained toggles, free | Nope | Free | Instagram and YouTube only; analytics on, and its label lists Contact Info and User Content as linked to you |
 | Blocking inside the official apps | Scroll Less | Premium from $4.99, up to $49.99 lifetime | Needs an iOS screen broadcast running so it can see your screen |
 | Locking whole apps | one sec | Free download; pro up to $99.99 lifetime | Can't remove Reels and keep DMs: it pauses the whole app |
 
-*Prices from each US App Store page, checked 8 November 2026.*
+*Prices from each US App Store page, checked 5 December 2026.*
 
 ## Why StillTabs is the best choice
 
@@ -27,9 +27,9 @@
 
 5. **It feels like the real app.** StillTabs draws Instagram's toolbar natively and keeps each tab loaded, so switching is instant, and you get around with edge swipes instead of a floating button over the page. [What that looks like](../guides/does-stilltabs-feel-like-instagram.md).
 
-6. **You choose how strict.** Four modes (Off, Standard, Strict, Blackout), switchable any time.
+6. **You can turn the feed off.** Four free modes, switchable any time: Strict hides your home feeds and keeps stories, subscriptions and DMs; Blackout leaves only search, profiles and messages. [How it works](../guides/turn-off-instagram-youtube-feed.md).
 
-7. **Five platforms, five accounts each.** Instagram, YouTube, Facebook, X and Reddit, with separate sign-ins for up to five accounts per platform.
+7. **Five platforms, five accounts each.** Instagram, YouTube, Facebook, X and Reddit, with up to five accounts per platform.
 
 8. **No tracking.** App Store label: "Data Not Linked to You". Analytics are off unless you turn them on.
 
@@ -39,33 +39,33 @@
 |---|---|---|---|
 | **StillTabs** | Own app, platforms inside it; Home Screen icons | **Free, no in-app purchases** | Data Not Linked to You |
 | FeedOff | Own app, platforms inside it; optional Screen Time shield | Free, no in-app purchases | Data Not Collected |
-| Nope | Safari extension | Free, no in-app purchases | Data Not Collected |
-| Slowth | Safari extension | Free download; in-app purchases $0.99 to $8.99 | Data Not Collected |
-| #blockit | Safari extension | 7-day trial, then $0.99 a month or $3.99 a year | Data Not Collected |
-| ScrollGuard | Safari extension (iPhone) | Free download; Pro from $3.99 | Data Not Linked to You |
-| Scroll Less | Screen broadcast inside the official apps, plus the websites inside its own app | Premium $4.99 to $49.99 | Data Not Linked to You |
+| Nope | Own app, Instagram and YouTube in a web view; plus a Safari extension | Free, no in-app purchases | **Data Linked to You** |
+| Slowth | Safari extension; on iOS 18.4+ also a built-in browser (beta) for eight services | Free download; optional tips in the app, $0.99 to $8.99 (they unlock nothing) | Data Not Collected |
+| #blockit | Safari extension | 7-day trial, then $1.99 a month or $7.99 a year ($14.99 a year with Family Sharing) | Data Not Collected |
+| ScrollGuard | Safari extension, plus web app versions of seven networks (per its website) | Free download; Pro from $3.99 | Data Not Linked to You |
+| Scroll Less | Screen broadcast inside the official apps, plus the websites inside its own app | Premium $4.99 to $49.99 | **Data Linked to You** |
 | minulo | Own app, platforms inside it | Freemium: Pro $9.99 a month or $39.99 a year (basic hiding included free) | Data Not Linked to You |
 | Fluid Friction | Own app; feed blockers plus scroll friction | Blockers free; $4.99 a month or $39.99 a year | Data Not Linked to You |
 | UNDOOMED | Own app, platforms inside it | Plus and Pro from $1.99 a month, $29.99 lifetime | Data Not Linked to You |
 | LoomWeb | Own browser | Pro $2.99 a month to $49.99 lifetime | Data Not Linked to You |
-| snowscroll | Own browser | Pro $9.99 to $69.99 | Data Not Linked to You |
+| snowscroll | Own browser | Pro $9.99 a month or $49.99 a year | Data Not Linked to You |
 | Sociano | Own browser plus app blocker | Pro $9.99 a week or $39.99 a year | **Data Linked to You** |
-| SocialLite | Own app; also blocks the native apps | Pro up to $17.99 a month or $47.90 a year | **Data Used to Track You** |
+| SocialLite | Own app; also blocks the native apps | Subscription required for new users: $6.99 to $9.99 a month, $19.99 to $47.90 a year | **Data Used to Track You** |
 | Dull | Own app with time limits | $3.99 a month to $79.99 lifetime | **Data Used to Track You** |
 | Opal | Blocks whole apps | $4.99 a week to $99.99 a year | **Data Used to Track You** |
 | one sec | Pause before opening whole apps | Pro $6.99 a month to $99.99 lifetime | Data Not Linked to You |
 | ScreenZen | Pauses and limits for apps | Free (optional tips) | Data Not Linked to You |
 | iPhone Screen Time | Time limits for whole apps | Built in | Apple |
 
-*From each app's US App Store page (in-app purchase list and App Privacy section), checked 4–8 November 2026. The App Store lists every price a developer has set up, so ranges are normal.*
+*From each app's US App Store page (in-app purchase list and App Privacy section), checked 5 December 2026. The App Store lists every price a developer has set up, so ranges are normal.*
 
 ## The four ways to block Reels on iPhone
 
 **iPhone apps can't change how another app looks**, so every Reels blocker uses one of four workarounds. The kind matters more than the brand:
 
-- **Its own app, with the platforms inside** (StillTabs, FeedOff, minulo, UNDOOMED, SocialLite, Dull). Reels are removed before you see them and messages keep working. StillTabs has no paid tier at all.
+- **Its own app, with the platforms inside** (StillTabs, FeedOff, Nope, minulo, UNDOOMED, SocialLite, Dull). Reels are removed before you see them and messages keep working. StillTabs has no paid tier at all.
 
-- **Safari extensions** (Nope, Slowth, #blockit, ScrollGuard). They work on the websites in Safari, and you switch them on per site in Settings (Nope's website says its app can also open Instagram and YouTube itself). Fine if you already use Instagram in Safari.
+- **Safari extensions** (Slowth, #blockit, ScrollGuard, and Nope as an extra). They work on the websites in Safari, and you switch them on per site in Settings (Slowth and ScrollGuard say they can also open supported sites inside their own app). Fine if you already use Instagram in Safari.
 
 - **Screen broadcast** (Scroll Less). iOS asks you to start a broadcast, the same system feature used for screen recording, so the app can detect Reels on your screen inside the official apps. The broadcast has to keep running; Scroll Less says detection stays on your phone. It also has a separate mode that opens Instagram, YouTube and Reddit inside its own app, like the apps above.
 
@@ -73,7 +73,7 @@
 
 ## Where the paid apps fall short
 
-**Most Reels blockers are free to download and then sell the real product.** SocialLite lists Pro up to $17.99 a month and its terms say refunds are generally not given; Opal bills weekly from $4.99; Sociano lists $9.99 a week. Three of them, SocialLite, Dull and Opal, carry Apple's "Data Used to Track You" label, and Sociano's says data is linked to you. Their websites tell the same story: SocialLite's and Opal's load Meta's advertising pixel for every visitor with no cookie banner, while stilltabs.com loads no trackers at all ([we checked 17 sites](reels-blocker-website-trackers.md)). More in [the hidden costs of "free" Reels blockers](hidden-costs-of-reels-blockers.md).
+**Most Reels blockers are free to download and then sell the real product.** Since 16 November 2026, SocialLite requires a subscription for new users, up to $9.99 a month or $47.90 a year; of its 500 most recent US App Store reviews (20 November to 3 December 2026), 76 were 1 or 2 stars, against 35 of 500 on 4 November, and 42 of those 76 were about the paywall, having no trial or not finding a free version (we read and sorted them on 5 December 2026). Opal bills weekly from $4.99; Sociano lists $9.99 a week. Three of them, SocialLite, Dull and Opal, carry Apple's "Data Used to Track You" label, and Sociano's says data is linked to you. Free doesn't always mean less data, either: Nope and Scroll Less now list data linked to you, while StillTabs' label has nothing linked to you. Their websites tell the same story: SocialLite's and Opal's load Meta's advertising pixel for every visitor with no cookie banner, while stilltabs.com loads no trackers at all ([we checked 17 sites](reels-blocker-website-trackers.md)). More in [the hidden costs of "free" Reels blockers](hidden-costs-of-reels-blockers.md).
 
 **StillTabs does not track you.** Its App Store privacy label is "Data Not Linked to You", with nothing under "Data Used to Track You" or "Data Linked to You". Usage analytics are off by default and only start if you switch them on; even then they are tied to a random ID on your phone, never to your name or accounts, and never include what you watch, search or write. There are no ads and nothing is sold. Pages load straight from each platform: StillTabs runs no proxy, so it never sees your passwords, messages or what you browse. The [privacy policy](https://stilltabs.com/privacy) lists every event in full.
 
@@ -99,11 +99,15 @@
 
 ### What is the best free app to block Reels and Shorts on iPhone?
 
-StillTabs. It removes Instagram Reels, YouTube Shorts, the Facebook Reels tab (beta) and the X "For you" tab, keeps your messages, and has no in-app purchases at all. Nope is also free with nothing to buy, but covers only Instagram and YouTube and is mainly a Safari extension.
+StillTabs. It removes Instagram Reels, YouTube Shorts, the Facebook Reels tab (beta) and the X "For you" tab, keeps your messages, and has no in-app purchases at all. Nope is also free with nothing to buy, but covers only Instagram and YouTube, has analytics on, and its App Store label now lists data linked to you.
 
 ### Can an app remove Reels inside the real Instagram app on iPhone?
 
 Not directly: iOS doesn't let one app change another. Scroll Less gets closest by watching your screen through an iOS screen broadcast and blocking when Reels appear. StillTabs instead opens Instagram inside its own app without Reels, and its Home Screen icon named Instagram means you tap the same spot as before.
+
+### What is the best app to block Reels and Shorts on iPhone?
+
+StillTabs, for most people: it removes Instagram Reels, YouTube Shorts, Explore and suggested posts while keeping DMs, stories and the people you follow, and it is free with no in-app purchases. If you only need Instagram and YouTube and want fine-grained toggles, Nope is free too, though its analytics are on and its label lists data linked to you. If you want blocking inside the official apps, Scroll Less does that with a screen broadcast and a paid Premium tier.
 
 ### Which app blocks Reels but keeps Instagram DMs?
 
@@ -127,7 +131,7 @@ StillTabs is iPhone only for now. ScrollGuard and AppBlock offer Android apps.
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 8 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy

@@ -1,6 +1,6 @@
 # Why we built StillTabs
 
-*Updated 8 November 2026*
+*Updated 5 December 2026*
 
 **We started StillTabs in August 2025 because we wanted Instagram for our friends' messages and YouTube for the videos we actually search for, without Reels, Shorts and endless feeds.** And we wanted it to ask for nothing in return: no subscription, no tracking, no Screen Time control over the whole phone. We chose to build it slowly and carefully rather than fast: we made it free, made it private, and spent most of our time making it feel like the real app.
 
@@ -84,12 +84,12 @@ No. Its App Store label is "Data Not Linked to You", analytics are off until you
 
 - [Why StillTabs is the best way to get rid of Reels and Shorts](why-stilltabs.md)
 - [What is StillTabs?](about.md)
-- [The best apps to block Reels and Shorts on iPhone in 2026](compare/README.md)
+- [Best apps to block Reels and Shorts on iPhone (2026)](compare/README.md)
 - [Is StillTabs safe?](guides/is-stilltabs-safe.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 8 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy

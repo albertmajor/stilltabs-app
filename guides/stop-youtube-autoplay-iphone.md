@@ -1,6 +1,6 @@
 # How to stop YouTube autoplay on iPhone
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **Turn off autoplay in YouTube under your profile picture → Settings → Autoplay, and stop feed previews under Settings → General → Playback in feeds → Off.** That stops the next video starting by itself, but Shorts and the endless homepage stay. StillTabs removes those too, for free.
 
@@ -12,7 +12,7 @@
 
 ## What those settings leave
 
-Shorts still have their own tab and shelves, the Shorts player still scrolls endlessly, and Home is still an endless list of recommendations. **StillTabs' Standard mode stops previews and removes the Shorts tab and shelves; Strict also removes Shorts everywhere and opens YouTube on your subscriptions.**
+Shorts still have their own tab and shelves, the Shorts player still scrolls endlessly, and Home is still an endless list of recommendations. **StillTabs' Standard mode stops previews and removes the Shorts tab and shelves; Strict also removes Shorts everywhere and opens YouTube on your subscriptions, and Blackout hides that endless Home list altogether.** All free. [Turning off the YouTube feed](turn-off-instagram-youtube-feed.md).
 
 ## What people tell us about StillTabs
 
@@ -39,7 +39,7 @@ Shorts still have their own tab and shelves, the Shorts player still scrolls end
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. YouTube Help: autoplay: https://support.google.com/youtube/answer/6327615?hl=en&co=GENIE.Platform%3DiOS
 2. YouTube Help: playback in feeds: https://support.google.com/youtube/answer/7640367?hl=en&co=GENIE.Platform%3DiOS

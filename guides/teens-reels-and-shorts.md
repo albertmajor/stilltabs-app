@@ -1,6 +1,6 @@
 # How to limit Reels and Shorts for a teenager
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **Instagram Teen Accounts and YouTube's supervised accounts let parents limit time, and YouTube lets a parent set the Shorts feed to zero; neither removes Reels from Instagram.** StillTabs removes Reels and Shorts while keeping messages and friends, which many teens find easier to accept than a block. It's free, with no account and no ads.
 
@@ -20,7 +20,7 @@ A limit treats all of Instagram the same, so the messages from friends get locke
 
 1. Install [StillTabs](https://apps.apple.com/app/id6761367777) (free) on their iPhone and sign in to Instagram and YouTube on the platforms' own pages.
 
-2. Choose **Strict** for no short-form video anywhere, or **Standard** to keep friends' posts in a Following-only feed.
+2. Choose **Standard** to keep friends' posts and stories without suggested posts, **Strict** for no short-form video and no home feed, or **Blackout** if they only need messages and search. All free.
 
 3. Use Screen Time to limit the native Instagram and YouTube apps if you want StillTabs to be the main way in.
 
@@ -52,7 +52,7 @@ A limit treats all of Instagram the same, so the messages from friends get locke
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. Instagram Help: Teen Accounts: https://help.instagram.com/995996839195964
 2. YouTube, January 2026: supervised teen accounts and the Shorts timer: https://blog.youtube/news-and-events/updates-youtube-supervised-accounts-teens/

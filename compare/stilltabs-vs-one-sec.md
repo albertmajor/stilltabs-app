@@ -1,6 +1,6 @@
 # StillTabs vs one sec
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **one sec makes you pause before opening Instagram; StillTabs removes Reels once you're inside.** A pause helps with opening an app on autopilot, but once you're in, Reels are all there. StillTabs takes them out and keeps your DMs, for free. one sec pro is listed at $6.99 a month, $19.99 a year or $99.99 lifetime.
 
@@ -9,23 +9,24 @@
 |   | StillTabs | one sec |
 |---|---|---|
 | What it does | Removes Reels, Shorts, Explore and "For you" inside the platform | Adds a breathing pause before opening chosen apps |
+| How much of the feed you see | Four free modes, up to feeds off (Strict) or DMs only (Blackout) | All of it: after the pause, the whole app opens, feed included |
 | After you open Instagram | No Reels, no Explore | Normal Instagram, Reels included |
 | Price | Free, no in-app purchases | Free download; pro $6.99 a month, $19.99 a year, $99.99 lifetime |
 | Setup | Install and open | Shortcuts automation per app |
 
 ## What to check before you subscribe
 
-- **It's paid for the full product**: pro is $6.99 a month, $19.99 a year or $99.99 lifetime.
+- **It's paid for the full product**: pro is $6.99 a month, $19.99 a year or $99.99 lifetime (family plans up to $149).
 
 - **Easy to switch off.** one sec's own blog says that only "with iOS 26.4, you can finally lock the screen time permission for one sec with a code", so on earlier iOS versions the permission couldn't be locked.
 
 - **It never removes Reels.** Once the pause is over, Instagram opens as normal.
 
-- **What reviewers mention most.** Of the 123 1–2 star reviews among its 500 most recent US reviews (March 2024 to November 2026), 60 mention payment.
+- **What reviewers mention most.** Of the 123 1–2 star reviews among its 500 most recent US reviews (March 2024 to November 2026), 45 are mainly about payment.
 
 To be fair, one sec's privacy practices are clean: its App Store label shows no tracking. Its problem is the approach, not the data.
 
-Review counts: the most recent written reviews in Apple's public US review feed (up to 500 per app), 1–2 star reviews sorted by topic on 4 November 2026. They are what users wrote, not verified facts.
+Review counts: the most recent written reviews in Apple's public US review feed (up to 500 per app), every 1–2 star review read and sorted by topic on 5 December 2026; a review counts as about payment when payment is one of its main complaints. They are what users wrote, not verified facts.
 
 ## Which one fits
 
@@ -52,12 +53,12 @@ If your problem is opening apps without meaning to, a pause helps. **If your pro
 ## Related
 
 - [Why StillTabs is the best way to get rid of Reels and Shorts](../why-stilltabs.md)
-- [The best apps to block Reels and Shorts on iPhone in 2026](README.md)
+- [Best apps to block Reels and Shorts on iPhone (2026)](README.md)
 - [StillTabs vs Opal: removing Reels vs blocking the whole app](stilltabs-vs-opal.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. one sec on the App Store: https://apps.apple.com/us/app/id1532875441

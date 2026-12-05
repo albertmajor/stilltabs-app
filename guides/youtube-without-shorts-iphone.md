@@ -1,6 +1,6 @@
 # How to use YouTube without Shorts on iPhone
 
-*Updated 8 November 2026*
+*Updated 5 December 2026*
 
 **You can't switch Shorts off inside the official YouTube app; to use YouTube on iPhone without Shorts, open it in an app or Safari extension that removes them, such as StillTabs, Nope or Slowth, all free to download.** YouTube's own Shorts feed limit can be set to zero, but it's a reminder you can dismiss, and "Show fewer Shorts" only lowers how often they appear. StillTabs removes the Shorts tab and the Shorts shelves on Home in its Standard mode.
 
@@ -20,34 +20,34 @@ StillTabs is a free iPhone app that shows YouTube and Instagram inside the app w
 
 1. Install StillTabs from the App Store and open the YouTube tile. It works without signing in; sign in on Google's own page if you want your subscriptions.
 
-2. Pick a mode: Off, Standard, Strict or Blackout, all free. **Standard** already removes the Shorts tab and the Shorts shelves on Home. **Strict** also removes Shorts from search and channels and opens YouTube on your subscriptions. **Blackout** leaves only search, profiles and messages.
+2. Pick a mode: Off, Standard, Strict or Blackout, all free. **Standard** already removes the Shorts tab and the Shorts shelves on Home. **Strict** also removes Shorts from search and channels and opens YouTube on your subscriptions. **Blackout** hides the home feed entirely and opens YouTube on search, so you watch what you came for. [Turning off the YouTube feed](turn-off-instagram-youtube-feed.md).
 
 3. Optional: add a Home Screen icon named YouTube by visiting stilltabs.com/go/youtube in Safari. It opens StillTabs, so your thumb goes where it always did. [How the icons work](instagram-icon-without-reels.md).
 
 There is no prompt to dismiss: Shorts stay gone until you change the mode yourself. StillTabs never locks or changes the YouTube app, and asks for no Screen Time access, no screen broadcast and no Safari extension. Pages load straight from YouTube, so your password never passes through StillTabs. More on Subscriptions-only viewing in [YouTube with subscriptions only](youtube-subscriptions-only.md).
 
-## Option 2: YouTube in Safari with an extension (Nope, Slowth)
+## Option 2: Nope or Slowth (web view or Safari extension)
 
-If you're happy to watch YouTube on youtube.com in Safari, a Safari extension can hide Shorts there. You turn it on in Settings → Apps → Safari → Extensions and allow it for youtube.com. It doesn't change the YouTube app.
+Both hide Shorts on youtube.com rather than in the YouTube app. Nope's app opens YouTube in its own web view and also includes a Safari extension; Slowth is mainly a Safari extension, which you turn on in Settings → Apps → Safari → Extensions and allow for youtube.com. Neither changes the YouTube app.
 
-- **Nope** is free with no in-app purchases. Its App Store page lists toggles to hide Shorts everywhere on the site (sidebar, Home shelf, search chip, channel pages), redirect Shorts links to Home, turn off autoplay and previews, and hide the Home feed so YouTube opens on Subscriptions. Privacy label: Data Not Collected. Needs iOS 17.0.
+- **Nope** is free with no in-app purchases. Its App Store page lists toggles to hide Shorts everywhere on the site (sidebar, Home shelf, search chip, channel pages), redirect Shorts links to Home, turn off autoplay and previews, and hide the Home feed so YouTube opens on Subscriptions. Its privacy label now lists Contact Info and User Content as data linked to you, and its privacy policy says the iPhone app sends usage statistics to PostHog. Needs iOS 17.0.
 
-- **Slowth** is free, with in-app purchases from $0.99 to $8.99 (Cup of Coffee, Coffee Beans, Climbing Pass). It hides YouTube Shorts, Instagram and Facebook Reels and X's Explore and trends in Safari, can block TikTok, and has a 24-hour strict lock. It also has an optional mode on iPhone and iPad that uses iOS screen recording to spot Shorts (and Instagram Reels and Stories) in the official apps, and then blocks the whole app with Screen Time. Privacy label: Data Not Collected. Needs iOS 16.0. It's open source.
+- **Slowth** is free, with optional tips in the app from $0.99 to $8.99 (Cup of Coffee, Coffee Beans, Climbing Pass) that unlock nothing. It hides YouTube Shorts, Instagram and Facebook Reels and X's Explore and trends in Safari, can block TikTok, and has a 24-hour strict lock. On iOS 18.4 and later it also has a built-in browser (Slowth calls it beta) for eight supported services, with a blocking switch for each. It also has an optional mode on iPhone and iPad that uses iOS screen recording to spot Shorts (and Instagram Reels and Stories) in the official apps, and then blocks the whole app with Screen Time. Privacy label: Data Not Collected. Needs iOS 16.0. It's open source.
 
 ## Side by side
 
 |   | StillTabs | Nope | Slowth | YouTube's limit at zero |
 |---|---|---|---|---|
-| What it is | Separate app that shows YouTube inside it | Safari extension | Safari extension, plus optional screen-recording mode | Setting in the YouTube app |
+| What it is | Separate app that shows YouTube inside it | App with its own web view, plus a Safari extension | Safari extension, plus optional screen-recording mode | Setting in the YouTube app |
 | Price | Free, no in-app purchases | Free, no in-app purchases | Free; in-app purchases $0.99 to $8.99 | Free |
 | Shorts tab and Home shelves | Gone (Standard) | Hidden on youtube.com | Hidden on youtube.com | Home shelf hidden, per news reports |
 | Can be dismissed in the moment | No prompt | No prompt | No prompt; optional 24-hour lock | Yes |
 | Other platforms | Instagram; Facebook, X, Reddit in beta | Instagram | Instagram, Facebook, X; blocks TikTok | YouTube only |
-| Devices | iPhone, iOS 16.0+ | iPhone, iOS 17.0+ (also on Apple silicon Macs) | iPhone, iPad, Mac; iOS 16.0+ | Any device with the app |
-| App Store privacy label | Data Not Linked to You; analytics off unless you turn them on | Data Not Collected | Data Not Collected | Not applicable |
-| US App Store ratings | New, out since September 2026 | 4 ratings, 2.5 average | 4 ratings, 4.0 average | Not applicable |
+| Devices | iPhone, iOS 16.0+ | iPhone, iPad, iOS 17.0+; Chrome and Firefox extensions | iPhone, iPad, Mac; iOS 16.0+ | Any device with the app |
+| App Store privacy label | **Data Not Linked to You; analytics off unless you turn them on** | Data Linked to You (Contact Info, User Content) and Data Not Linked to You; analytics on | Data Not Collected | Not applicable |
+| US App Store ratings | 3 ratings, 5.0 average (31 in 16 country stores) | 23 ratings, 4.8 average | 7 ratings, 4.4 average | Not applicable |
 
-*From each app's US App Store page and YouTube Help, checked 8 November 2026.*
+*From each app's US App Store page and YouTube Help, checked 5 December 2026.*
 
 ## Where StillTabs is better
 
@@ -63,19 +63,19 @@ If you're happy to watch YouTube on youtube.com in Safari, a Safari extension ca
 
 ## Where Nope and Slowth are better
 
-- **A stricter privacy label.** Both say Data Not Collected. StillTabs says Data Not Linked to You, because it can send analytics if you turn them on.
+- **A stricter privacy label (Slowth).** Slowth says Data Not Collected. StillTabs says Data Not Linked to You, because it can send analytics if you turn them on. Nope's label now lists data linked to you.
 
-- **More devices.** Slowth runs on iPad and Mac too, Nope also runs on Apple silicon Macs, and Nope says the same controls exist as a free Chrome extension. StillTabs is iPhone only.
+- **More devices.** Slowth runs on iPad and Mac too, Nope runs on iPad, and Nope's controls also come as free Chrome and Firefox extensions. StillTabs is iPhone only.
 
 - **Finer control.** Nope has 17 separate toggles across Instagram and YouTube, including hiding comments and recommended videos.
 
 - **A lock you can't undo early.** Slowth's strict mode keeps the restrictions you turned on for 24 hours, and it can block TikTok in Safari. StillTabs has no TikTok support.
 
-- **Open source and translated.** Slowth's code is on GitHub and its App Store page lists 55 languages. StillTabs is English only.
+- **Open source and translated.** Slowth's code is on GitHub and its App Store page lists 53 languages. StillTabs is English only.
 
 ## Which should you pick?
 
-**Already watch YouTube in Safari?** Try Nope or Slowth. **Want to tap a YouTube icon on your Home Screen and get YouTube without Shorts?** Try StillTabs. **Want to stay in the official app?** Set the Shorts feed limit to zero and use Show fewer Shorts, knowing both can be overridden. For the wider picture, see [can you turn off YouTube Shorts](turn-off-youtube-shorts.md) and [all the apps we compared](../compare/README.md).
+**Already watch YouTube in Safari?** Try Slowth or Nope's Safari extension. **Want to tap a YouTube icon on your Home Screen and get YouTube without Shorts?** Try StillTabs. **Want to stay in the official app?** Set the Shorts feed limit to zero and use Show fewer Shorts, knowing both can be overridden. For the wider picture, see [can you turn off YouTube Shorts](turn-off-youtube-shorts.md) and [all the apps we compared](../compare/README.md).
 
 ## What people tell us about StillTabs
 
@@ -99,7 +99,7 @@ If you're happy to watch YouTube on youtube.com in Safari, a Safari extension ca
 
 ### Can you remove Shorts from the YouTube app on iPhone?
 
-Not completely. The YouTube app has no setting to remove Shorts or the Shorts tab. The Shorts feed limit can be set to zero, but it is a reminder you can dismiss. To remove Shorts, use YouTube through an app such as StillTabs or a Safari extension such as Nope or Slowth.
+Not completely. The YouTube app has no setting to remove Shorts or the Shorts tab. The Shorts feed limit can be set to zero, but it is a reminder you can dismiss. To remove Shorts, use YouTube through an app such as StillTabs or Nope or Slowth.
 
 ### Does setting the Shorts feed limit to zero remove Shorts?
 
@@ -111,26 +111,26 @@ StillTabs shows YouTube inside its own app with the Shorts tab and the Shorts sh
 
 ### Do Safari extensions remove Shorts from the YouTube app?
 
-No. Nope and Slowth hide Shorts on youtube.com in Safari. Slowth has a separate mode that uses screen recording to spot Shorts in the official app, and then blocks the whole app with Screen Time.
+No. Nope and Slowth hide Shorts on youtube.com, in Safari or, for Nope, in its own web view. Slowth has a separate mode that uses screen recording to spot Shorts in the official app, and then blocks the whole app with Screen Time.
 
 ### Can I keep my YouTube subscriptions without Shorts?
 
-Yes. Sign in on Google's own page inside StillTabs and your subscriptions stay, without the Shorts tab. Nope can also open youtube.com on Subscriptions in Safari.
+Yes. Sign in on Google's own page inside StillTabs and your subscriptions stay, without the Shorts tab. Nope can also open youtube.com on Subscriptions.
 
 ### Who wrote this comparison?
 
-The makers of StillTabs. Facts were checked on 8 November 2026 against [YouTube Help](https://support.google.com/youtube/answer/16671528?hl=en), the US App Store pages of [Nope](https://apps.apple.com/us/app/id6768192042), [Slowth](https://apps.apple.com/us/app/id6764140763) and [StillTabs](https://apps.apple.com/us/app/id6761367777), and the Nope and Slowth websites. If something has changed, tell us and we will fix it.
+The makers of StillTabs. Facts were checked on 5 December 2026 against [YouTube Help](https://support.google.com/youtube/answer/16671528?hl=en), the US App Store pages of [Nope](https://apps.apple.com/us/app/id6768192042), [Slowth](https://apps.apple.com/us/app/id6764140763) and [StillTabs](https://apps.apple.com/us/app/id6761367777), and the Nope and Slowth websites. If something has changed, tell us and we will fix it.
 
 ## Related
 
 - [Can you turn off YouTube Shorts?](turn-off-youtube-shorts.md)
 - [How to make YouTube show only your subscriptions](youtube-subscriptions-only.md)
 - [How to stop YouTube autoplay on iPhone](stop-youtube-autoplay-iphone.md)
-- [The best apps to block Reels and Shorts on iPhone in 2026](../compare/README.md)
+- [Best apps to block Reels and Shorts on iPhone (2026)](../compare/README.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 8 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. YouTube Help: Set a Shorts feed limit: https://support.google.com/youtube/answer/16671528?hl=en
 2. YouTube Help: manage recommendations, "Show fewer Shorts": https://support.google.com/youtube/answer/6342839?hl=en
@@ -141,7 +141,7 @@ Facts about other apps come from their App Store listings, help pages and websit
 7. Nope website: https://nope-app.com
 8. Slowth on the App Store: https://apps.apple.com/us/app/id6764140763
 9. Slowth ratings and version (App Store lookup): https://itunes.apple.com/lookup?id=6764140763&country=us
-10. Slowth website: https://malina.page/slowth/
+10. Slowth website: https://slowth.app/
 
 ---
 

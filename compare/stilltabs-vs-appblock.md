@@ -1,15 +1,16 @@
 # StillTabs vs AppBlock
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
-**AppBlock's own help page says it "cannot block specific features or sections within an app (like Reels, Shorts, or Stories)". StillTabs does exactly that, for free.** AppBlock Premium is up to $14.99 a month, and its App Store label lists Identifiers as data used to track you.
+**AppBlock's own help page says it "cannot block specific features or sections within an app (like Reels, Shorts, or Stories)". StillTabs does exactly that, for free.** AppBlock Premium is up to $11.99 a month in the App Store's list, and its App Store label lists Identifiers as data used to track you.
 
 ## Side by side
 
 |   | StillTabs | AppBlock |
 |---|---|---|
 | Block only Reels or Shorts | Yes | No, by its own help page |
-| Price | Free | $4.99–$14.99/month, $29.99–$59.99/year |
+| Turn off the feed but keep DMs | Yes, free: Strict hides home feeds, Blackout leaves only DMs and search | No; whole apps only |
+| Price | Free | $4.99–$11.99/month, $29.99–$59.99/year |
 | Data Used to Track You | None | Identifiers |
 | Ad and measurement SDKs in its policy | None | Meta SDK, Singular, RevenueCat, Superwall, Firebase |
 
@@ -21,9 +22,9 @@
 
 - **Trials convert automatically:** "unless you cancelled your Subscription, you will be automatically charged".
 
-- **Reviews:** 122 of its 350 available US reviews are 1–2 stars; 58 of those mention payment.
+- **Reviews:** 200 of its 500 most recent US reviews (August 2023 to December 2026) are 1–2 stars; 59 of those are mainly about payment.
 
-Review counts: the most recent written reviews in Apple's public US review feed (up to 500 per app), 1–2 star reviews sorted by topic on 4 November 2026. They are what users wrote, not verified facts.
+Review counts: the most recent written reviews in Apple's public US review feed (up to 500 per app), every 1–2 star review read and sorted by topic on 5 December 2026; a review counts as about payment when payment is one of its main complaints. They are what users wrote, not verified facts.
 
 ## What people tell us about StillTabs
 
@@ -50,7 +51,7 @@ Review counts: the most recent written reviews in Apple's public US review feed 
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. AppBlock on the App Store: https://apps.apple.com/us/app/id1515753232

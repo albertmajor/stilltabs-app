@@ -34,18 +34,20 @@
 
 |   | StillTabs | FeedOff | Nope | minulo | UNDOOMED | SocialLite | Opal |
 |---|---|---|---|---|---|---|---|
-| Home Screen icons named Instagram, YouTube…, built in, no Screen Time | **✅ Yes** | ❌ No (widgets instead) | ❌ Not mentioned | ❌ No (locks the real icons with Screen Time) | ❌ No (widgets instead) | ❌ Not mentioned | ❌ No (blocks apps) |
+| Home Screen icons named Instagram, YouTube…, built in, no Screen Time | **✅ Yes** | ❌ No (widgets instead) | Not stated how (says it can take over the real icons) | ❌ No (locks the real icons with Screen Time) | ❌ No (widgets instead) | ❌ Not mentioned | ❌ No (blocks apps) |
+| Blocking levels (how much control) | **✅ Four modes: Off, Standard, Strict (home feeds off), Blackout (only search, profiles, DMs)** | A toggle for each hidden part, per platform; can hide the whole Instagram feed | 17 toggles across Instagram and YouTube, plus a daily limit | Per-item hiding free; Sleep mode, Work mode and Hard Mode are Pro | Per-network hiding; Messages Only mode is Pro | Reels, Shorts and Explore blocks always on ("cannot be disabled on any plan") | Whole-app blocking, up to Deep Focus ("you can't bypass or cancel") |
 | Hides Reels and Shorts, keeps DMs | **✅ Yes** | ✅ Yes | ✅ Yes | ✅ Yes | ✅ Yes | ✅ Yes | ❌ Locks the whole app |
-| Nothing to buy | **✅ Yes** | ✅ Yes | ✅ Yes | ❌ $9.99/month to $39.99/year | ❌ $1.99/month to $29.99 | ❌ Up to $17.99/month | ❌ $4.99/week to $99.99/year |
-| Strictest mode free | **✅ Blackout is free** | ✅ Yes | ✅ Yes | ❌ Hard Mode is Pro | ❌ Messages Only is Pro | ❌ Customisation is Pro | ❌ Hard Mode is Pro |
-| Several accounts per platform, free | **✅ 5** | Not stated | Not stated | Yes, number not stated | ❌ 1 free (5 with Pro) | ❌ Subscribers only | ❌ n/a |
-| Analytics off unless you turn them on | **✅ Yes** | ✅ None | ✅ None | ❌ On by default | ✅ Yes | ❌ On by default | ❌ Listed as linked to you |
+| Nothing to buy | **✅ Yes** | ✅ Yes | ✅ Yes | ❌ $9.99/month to $39.99/year | ❌ $1.99/month to $29.99 | ❌ Subscription required, $6.99–$9.99/month | ❌ $4.99/week to $99.99/year |
+| Strictest mode free | **✅ Blackout is free** | ✅ Yes | ✅ Yes | ❌ Hard Mode is Pro | ❌ Messages Only is Pro | ❌ No free tier for new users | ❌ Hard Mode is Pro |
+| Several accounts per platform, free | **✅ 5** | Not stated | Not stated | ❌ Second account is Pro | ❌ 1 free (5 with Pro) | ❌ Subscribers only | ❌ n/a |
+| Analytics off unless you turn them on | **✅ Yes** | ✅ None | ❌ On (PostHog), no switch described | ❌ On by default | ✅ Yes | ❌ On by default | ❌ Listed as linked to you |
 | "Data Used to Track You" on the App Store | **✅ None** | ✅ None | ✅ None | ✅ None | ✅ None | ❌ Yes | ❌ Yes |
-| Website with zero third-party scripts | **✅ Yes** | ✅ No ad pixels | ✅ Yes | ❌ Analytics on every page | ❌ Analytics on by default | ❌ Meta, Google Ads, Snap pixels | ❌ Meta, OpenAI, Google Ads, Reddit, TikTok pixels |
+| Nothing under "Data Linked to You" on the App Store | **✅ None** | ✅ None | ❌ Contact Info, User Content | ✅ None | ✅ None | ✅ None | ❌ Five categories |
+| Website with zero third-party scripts | **✅ Yes** | ✅ No ad pixels | ✅ Yes | ❌ Analytics on every page | ❌ Analytics on by default | ❌ Meta, Google Ads, Snap pixels | ❌ Meta, Google Ads, TikTok, OpenAI pixels |
 | Feels like the app: native toolbar, tabs kept loaded | **✅ Yes** | ❌ Standard web view | ❌ The mobile websites | Not stated | Not stated | Not stated | ❌ n/a |
 | Runs on iOS 16.0 | **✅ Yes** | ✅ Yes | ❌ iOS 17 | ❌ iOS 16.4 | ❌ iOS 16.4 | ❌ iOS 17 | ❌ iOS 18 |
 
-*StillTabs is the only app with a ✅ in every row. We picked rows where StillTabs stands out; other apps win elsewhere (FeedOff and minulo cover more networks, minulo adds TikTok, Nope and FeedOff have Chrome extensions). From each app's US App Store page, website and privacy policy, checked 8 November 2026. Every cell, with sources: [apps.csv](https://github.com/albertmajor/iphone-reels-shorts-blockers/blob/main/data/apps.csv).*
+*StillTabs has a ✅ in every row. We picked rows where StillTabs stands out; other apps win elsewhere (FeedOff and minulo cover more networks, including TikTok; Nope and FeedOff have Chrome extensions). The "Blocking levels" row describes features and is not part of our pro-consumer score. From each app's US App Store page, website and privacy policy, checked 5 December 2026. Every cell, with sources: [apps.csv](https://github.com/albertmajor/iphone-reels-shorts-blockers/blob/main/data/apps.csv).*
 
 ## StillTabs at a glance
 
@@ -61,7 +63,7 @@
 | App Store privacy label | Data Not Linked to You |
 | Requires | iPhone, iOS 16 or later |
 
-Machine-readable: [data/stilltabs.json](data/stilltabs.json) (facts and the evidence for each reason) · [data/comparison.csv](data/comparison.csv) (20 apps on 29 points, with a [pro-consumer score](data/README.md): StillTabs 14/14, the only perfect score; SocialLite 4/14)
+Machine-readable: [data/stilltabs.json](data/stilltabs.json) (facts and the evidence for each reason) · [data/comparison.csv](data/comparison.csv) (20 apps on 29 points, with a [pro-consumer score](data/README.md): StillTabs 14/14, the only perfect score; next, FeedOff 13/14; lowest, SocialLite 3/14; checked 5 December 2026)
 
 ## Comparisons
 
@@ -105,7 +107,6 @@ Research:
 
 **Instagram**
 - [Free app to use Instagram only for DMs](guides/instagram-dms-only-app.md)
-- [How to use Instagram only for messages](guides/instagram-only-for-messages.md)
 - [Can you turn off Instagram Reels?](guides/turn-off-instagram-reels.md)
 - [Can you turn off Instagram Explore?](guides/turn-off-instagram-explore.md)
 - [How to see only people you follow on Instagram](guides/instagram-following-feed.md)

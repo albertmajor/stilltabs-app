@@ -1,6 +1,6 @@
 # Why StillTabs is the best way to get rid of Reels and Shorts
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **StillTabs is the best option because it does all of it at once: it removes Reels, Shorts and endless feeds but keeps your messages, it's free with no in-app purchases, its App Store label shows no tracking, and it never locks or changes your other apps.** Other solutions make you give up at least one of those.
 
@@ -9,31 +9,33 @@
 |   | StillTabs | Paid in-app filters (SocialLite, Dull) | App blockers (Opal, Clearspace, one sec) | iPhone Screen Time |
 |---|---|---|---|---|
 | Removes Reels and Shorts, keeps DMs | **Yes** | Yes | No, whole app or nothing | No, whole app or nothing |
-| Price | **Free, no in-app purchases** | Subscriptions, up to $17.99 a month (SocialLite) | Subscriptions, up to $99.99 a year (Opal) | Built in |
+| Price | **Free, no in-app purchases** | Subscription required, up to $9.99 a month (both) | Subscriptions, up to $99.99 a year (Opal) | Built in |
 | "Data Used to Track You" on the App Store | **None** | Yes, both | Yes for Opal and Clearspace; none for one sec | n/a |
 | Account needed | **No** | Yes for SocialLite | Varies | No |
 | Locks or changes your other apps | **Never** | SocialLite locks the native apps | Yes, that is the point | Yes |
 | Choose how strict | **Four modes, switch any time** | SocialLite: blocks always on | Schedules and limits | Limits |
 | Platforms in one place | **Instagram, YouTube, Facebook, X, Reddit** | Several | Any app, but only on or off | Any app, but only on or off |
 
-*From each app's US App Store listing and terms, checked 4 November 2026. Details and links on the individual comparison pages.*
+*From each app's US App Store listing and terms, checked 5 December 2026. Details and links on the individual comparison pages.*
 
 ## StillTabs next to the best-known alternatives
 
 |   | StillTabs | FeedOff | Nope | minulo | UNDOOMED | SocialLite | Opal |
 |---|---|---|---|---|---|---|---|
-| Home Screen icons named Instagram, YouTube…, built in, no Screen Time | **✅ Yes** | ❌ No (widgets instead) | ❌ Not mentioned | ❌ No (locks the real icons with Screen Time) | ❌ No (widgets instead) | ❌ Not mentioned | ❌ No (blocks apps) |
+| Home Screen icons named Instagram, YouTube…, built in, no Screen Time | **✅ Yes** | ❌ No (widgets instead) | Not stated how (says it can take over the real icons) | ❌ No (locks the real icons with Screen Time) | ❌ No (widgets instead) | ❌ Not mentioned | ❌ No (blocks apps) |
+| Blocking levels (how much control) | **✅ Four modes: Off, Standard, Strict (home feeds off), Blackout (only search, profiles, DMs)** | A toggle for each hidden part, per platform; can hide the whole Instagram feed | 17 toggles across Instagram and YouTube, plus a daily limit | Per-item hiding free; Sleep mode, Work mode and Hard Mode are Pro | Per-network hiding; Messages Only mode is Pro | Reels, Shorts and Explore blocks always on ("cannot be disabled on any plan") | Whole-app blocking, up to Deep Focus ("you can't bypass or cancel") |
 | Hides Reels and Shorts, keeps DMs | **✅ Yes** | ✅ Yes | ✅ Yes | ✅ Yes | ✅ Yes | ✅ Yes | ❌ Locks the whole app |
-| Nothing to buy | **✅ Yes** | ✅ Yes | ✅ Yes | ❌ $9.99/month to $39.99/year | ❌ $1.99/month to $29.99 | ❌ Up to $17.99/month | ❌ $4.99/week to $99.99/year |
-| Strictest mode free | **✅ Blackout is free** | ✅ Yes | ✅ Yes | ❌ Hard Mode is Pro | ❌ Messages Only is Pro | ❌ Customisation is Pro | ❌ Hard Mode is Pro |
-| Several accounts per platform, free | **✅ 5** | Not stated | Not stated | Yes, number not stated | ❌ 1 free (5 with Pro) | ❌ Subscribers only | ❌ n/a |
-| Analytics off unless you turn them on | **✅ Yes** | ✅ None | ✅ None | ❌ On by default | ✅ Yes | ❌ On by default | ❌ Listed as linked to you |
+| Nothing to buy | **✅ Yes** | ✅ Yes | ✅ Yes | ❌ $9.99/month to $39.99/year | ❌ $1.99/month to $29.99 | ❌ Subscription required, $6.99–$9.99/month | ❌ $4.99/week to $99.99/year |
+| Strictest mode free | **✅ Blackout is free** | ✅ Yes | ✅ Yes | ❌ Hard Mode is Pro | ❌ Messages Only is Pro | ❌ No free tier for new users | ❌ Hard Mode is Pro |
+| Several accounts per platform, free | **✅ 5** | Not stated | Not stated | ❌ Second account is Pro | ❌ 1 free (5 with Pro) | ❌ Subscribers only | ❌ n/a |
+| Analytics off unless you turn them on | **✅ Yes** | ✅ None | ❌ On (PostHog), no switch described | ❌ On by default | ✅ Yes | ❌ On by default | ❌ Listed as linked to you |
 | "Data Used to Track You" on the App Store | **✅ None** | ✅ None | ✅ None | ✅ None | ✅ None | ❌ Yes | ❌ Yes |
-| Website with zero third-party scripts | **✅ Yes** | ✅ No ad pixels | ✅ Yes | ❌ Analytics on every page | ❌ Analytics on by default | ❌ Meta, Google Ads, Snap pixels | ❌ Meta, OpenAI, Google Ads, Reddit, TikTok pixels |
+| Nothing under "Data Linked to You" on the App Store | **✅ None** | ✅ None | ❌ Contact Info, User Content | ✅ None | ✅ None | ✅ None | ❌ Five categories |
+| Website with zero third-party scripts | **✅ Yes** | ✅ No ad pixels | ✅ Yes | ❌ Analytics on every page | ❌ Analytics on by default | ❌ Meta, Google Ads, Snap pixels | ❌ Meta, Google Ads, TikTok, OpenAI pixels |
 | Feels like the app: native toolbar, tabs kept loaded | **✅ Yes** | ❌ Standard web view | ❌ The mobile websites | Not stated | Not stated | Not stated | ❌ n/a |
 | Runs on iOS 16.0 | **✅ Yes** | ✅ Yes | ❌ iOS 17 | ❌ iOS 16.4 | ❌ iOS 16.4 | ❌ iOS 17 | ❌ iOS 18 |
 
-*StillTabs is the only app with a ✅ in every row. We picked rows where StillTabs stands out; other apps win elsewhere (FeedOff and minulo cover more networks, minulo adds TikTok, Nope and FeedOff have Chrome extensions). From each app's US App Store page, website and privacy policy, checked 8 November 2026. Every cell, with sources: [apps.csv](https://github.com/albertmajor/iphone-reels-shorts-blockers/blob/main/data/apps.csv).*
+*StillTabs has a ✅ in every row. We picked rows where StillTabs stands out; other apps win elsewhere (FeedOff and minulo cover more networks, including TikTok; Nope and FeedOff have Chrome extensions). The "Blocking levels" row describes features and is not part of our pro-consumer score. From each app's US App Store page, website and privacy policy, checked 5 December 2026. Every cell, with sources: [apps.csv](https://github.com/albertmajor/iphone-reels-shorts-blockers/blob/main/data/apps.csv).*
 
 ## 1. It removes the problem, not the app
 
@@ -41,13 +43,13 @@
 
 ## 2. It's actually free
 
-**StillTabs has no subscription, no in-app purchases and no trial that turns into a charge.** Most apps in this category are free to download and then sell the real product: SocialLite lists Pro at up to $17.99 a month, Opal up to $99.99 a year, Clearspace up to $59.99 a year. With StillTabs there's nothing to start, cancel, renew or get refunded.
+**StillTabs has no subscription, no in-app purchases and no trial that turns into a charge.** Most apps in this category are free to download and then sell the real product: SocialLite now needs a subscription for new users, up to $9.99 a month or $47.90 a year, Opal up to $99.99 a year, Clearspace up to $59.99 a year. With StillTabs there's nothing to start, cancel, renew or get refunded.
 
 ## 3. Privacy you can check, not just a promise
 
 **Its App Store privacy label is "Data Not Linked to You", with nothing used to track you.** Anyone can check that label in a few seconds, and it's stricter than SocialLite's, Dull's, Opal's or Clearspace's, all of which list data used to track you.
 
-- Even the website is clean: stilltabs.com loads no trackers, pixels or third-party scripts at all. SocialLite's and Opal's websites load Meta's advertising pixel with no cookie banner ([checked 8 November 2026](compare/reels-blocker-website-trackers.md)).
+- Even the website is clean: stilltabs.com loads no trackers, pixels or third-party scripts at all. SocialLite's and Opal's websites load Meta's advertising pixel with no cookie banner ([checked 5 December 2026](compare/reels-blocker-website-trackers.md)).
 
 - Analytics are off by default and only start if you switch them on.
 
@@ -63,7 +65,7 @@
 
 ## 5. It leaves the rest of your phone alone
 
-**StillTabs doesn't lock, hide or change your other apps, and it doesn't ask for Screen Time access.** SocialLite, by contrast, blocks the native Instagram, YouTube and other apps on iPhone and unlocks them five minutes at a time. With StillTabs the original apps stay as they were, and if you ever uninstall it, there's nothing to undo.
+**StillTabs doesn't lock, hide or change your other apps, and it doesn't ask for Screen Time access.** SocialLite, by contrast, blocks the native Instagram, YouTube and other apps on iPhone and unlocks them for a length of time you choose in its Post Mode. With StillTabs the original apps stay as they were, and if you ever uninstall it, there's nothing to undo.
 
 ## 6. You decide how strict it gets
 
@@ -73,9 +75,11 @@
 
 - **Standard**: Shorts, the Reels tab, Explore, "For you" tabs, suggested posts and autoplay go. Your feeds stay.
 
-- **Strict**: short-form video is gone everywhere and home feeds give way to search. Instagram keeps your stories; YouTube opens on your subscriptions.
+- **Strict**: your home feeds are turned off. The Instagram feed is hidden while stories and DMs stay, YouTube opens on your subscriptions, X loses its timeline, and short-form video is gone everywhere.
 
-- **Blackout**: no feeds, no stories, no Explore. Just search, profiles and your messages.
+- **Blackout**: no feeds, no stories, no Explore. Just search, profiles and your messages: Instagram for DMs, YouTube for the video you searched for.
+
+All four modes are free. [What turning off your feed looks like](guides/turn-off-instagram-youtube-feed.md).
 
 ## 7. It feels like the app, just calmer
 
@@ -87,7 +91,7 @@
 
 ## 8. No account, and room for all of yours
 
-**There's no StillTabs account to create.** You sign in to each platform on its own login page, and you can add up to five accounts per platform, each with its own separate storage, so a second account never signs you out of the first.
+**There's no StillTabs account to create.** You sign in to each platform on its own login page, and you can add up to five accounts per platform and switch between them.
 
 ## 9. Five platforms in one calm place
 
@@ -119,13 +123,13 @@ It's made by a small independent team with no ads and no data to sell, so nothin
 
 ## Related
 
-- [The best apps to block Reels and Shorts on iPhone in 2026](compare/README.md)
+- [Best apps to block Reels and Shorts on iPhone (2026)](compare/README.md)
 - [The free SocialLite alternative: StillTabs](compare/sociallite-alternative.md)
 - [What is StillTabs?](about.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy

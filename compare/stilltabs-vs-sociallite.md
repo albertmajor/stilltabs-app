@@ -1,12 +1,12 @@
 # StillTabs vs SocialLite
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
-**StillTabs and SocialLite both remove Reels and Shorts on iPhone; StillTabs is free and SocialLite is a subscription.** StillTabs has no in-app purchases, no account and no "Data Used to Track You" label, and leaves your other apps alone. SocialLite lists Pro up to $17.99 a month, tracks Identifiers per its App Store label, and blocks the native apps.
+**StillTabs and SocialLite both remove Reels and Shorts on iPhone; StillTabs is free and SocialLite is a subscription.** StillTabs has no in-app purchases, no account and no "Data Used to Track You" label, and leaves your other apps alone. Since 16 November 2026, new SocialLite users need a subscription (up to $9.99 a month, per its terms and the App Store), its App Store label lists Identifiers as data used to track you, and it blocks the native apps.
 
 ## Price
 
-**StillTabs: free, no in-app purchases.** SocialLite: free to download, with Pro listed from $6.99 to $17.99 a month or $19.99 to $47.90 a year and a Family plan at $12.99 a month. SocialLite's terms say subscriptions renew automatically and refunds are generally not given.
+**StillTabs: free, no in-app purchases.** SocialLite: free to download, but new users need a subscription; the App Store lists $6.99 to $9.99 a month or $19.99 to $47.90 a year. SocialLite's terms say subscriptions renew automatically; App Store refunds go through Apple.
 
 ## Privacy
 
@@ -16,29 +16,31 @@
 
 ## What its website does when you visit
 
-**SocialLite's website loads the Meta Pixel, a Google Ads tag and the Snapchat Pixel for every visitor, with its cookie banner switched off since 7 October 2026, according to its own consent script.** The disabled banner says "Nothing is tracked unless you accept"; when it is on, the script records your page views before you choose and sends them to Meta and Google if you accept later. We checked on 8 November 2026 from the Netherlands. stilltabs.com loads no third-party requests at all. [What 17 Reels blocker websites load](reels-blocker-website-trackers.md).
+**SocialLite's website loads the Meta Pixel, a Google Ads tag and the Snapchat Pixel for every visitor, with its cookie banner switched off since 7 October 2026, according to its own consent script.** The disabled banner says "Nothing is tracked unless you accept"; when it is on, the script records your page views before you choose and sends them to Meta and Google if you accept later. We checked on 5 December 2026 from the Netherlands. stilltabs.com loads no third-party requests at all. [What 17 Reels blocker websites load](reels-blocker-website-trackers.md).
 
 ## How they work
 
-Both load each platform's mobile website inside the app and hide short-form video. **The difference is what happens outside the app.** SocialLite blocks the native Instagram, YouTube and other apps on iPhone and unlocks them for 5 minutes in Post Mode. StillTabs never locks or changes your other apps.
+Both load each platform's mobile website inside the app and hide short-form video. **The difference is what happens outside the app.** SocialLite blocks the native Instagram, YouTube and other apps on iPhone and unlocks them in Post Mode for a length of time you choose. StillTabs never locks or changes your other apps.
 
 ## What to check before you subscribe
 
+- **Since 16 November 2026, new users need a subscription**, per its terms; there is no free tier for new signups.
+
 - **Phone number required** to create an account; StillTabs has no account.
 
-- **"No ads. No data sales. Ever."** on its site, while its App Store age rating lists "Advertising" under "Contains" and its label lists Advertising Data and a User ID used to track you.
+- **"No data sales. Ever."** on its site, while its App Store label lists Identifiers as data used to track you, and Advertising Data for its own marketing.
 
 - **Binding arbitration, class actions waived**, liability capped at what you paid or $50.
 
 - **Accounts can be closed** for "Extended periods of inactivity".
 
-- **23 of the 35** 1–2 star reviews among its 500 most recent US reviews (28 October to 3 November 2026) were about the paywall or not finding a free version.
+- **42 of the 76** 1–2 star reviews among its 500 most recent US reviews (20 November to 3 December 2026, after the subscription became required) were about the paywall, having no trial or not finding a free version.
 
-Review counts: the most recent written reviews in Apple's public US review feed (up to 500 per app), 1–2 star reviews sorted by topic on 4 November 2026. They are what users wrote, not verified facts.
+Review counts: the most recent written reviews in Apple's public US review feed (up to 500 per app), every 1–2 star review read and sorted by topic on 5 December 2026; a review counts as about payment when payment is one of its main complaints. They are what users wrote, not verified facts.
 
 ## Control
 
-StillTabs has four modes, Off, Standard, Strict and Blackout, which you switch whenever you like. SocialLite's terms say its Reels, Shorts and Explore blocks "cannot be disabled on any plan".
+StillTabs has four modes, Off, Standard, Strict and Blackout, which you switch whenever you like, all free. Strict turns off the home feeds and keeps stories, subscriptions and DMs; Blackout leaves only search, profiles and messages ([how](../guides/turn-off-instagram-youtube-feed.md)). SocialLite's terms say its Reels, Shorts and Explore blocks "cannot be disabled on any plan".
 
 ## How it feels to use
 
@@ -50,8 +52,8 @@ StillTabs has four modes, Off, Standard, Strict and Blackout, which you switch w
 
 |   | StillTabs | SocialLite |
 |---|---|---|
-| Price | Free | Up to $17.99 a month (Pro) |
-| In-app purchases | None | Pro, Family |
+| Price | Free | Subscription required for new users, up to $9.99 a month |
+| In-app purchases | None | Monthly and yearly subscriptions |
 | Tracking label | None | Identifiers |
 | Account | Not needed | Apple, Google or phone sign-in |
 | Locks native apps | No | Yes, on iPhone |
@@ -81,12 +83,16 @@ StillTabs has four modes, Off, Standard, Strict and Blackout, which you switch w
 
 - [Why StillTabs is the best way to get rid of Reels and Shorts](../why-stilltabs.md)
 - [The free SocialLite alternative: StillTabs](sociallite-alternative.md)
-- [The best apps to block Reels and Shorts on iPhone in 2026](README.md)
+- [How much does SocialLite cost in 2026?](sociallite-pricing.md)
+- [Is SocialLite free? Not for new users any more](is-sociallite-free.md)
+- [Is SocialLite legit and safe?](is-sociallite-legit.md)
+- [How does SocialLite work?](how-does-sociallite-work.md)
+- [Best apps to block Reels and Shorts on iPhone (2026)](README.md)
 - [Which Reels blocker websites track you? We checked 17](reels-blocker-website-trackers.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy

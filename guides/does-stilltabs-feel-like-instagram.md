@@ -1,6 +1,6 @@
 # Does StillTabs feel like the real Instagram app?
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **Yes, as close as an app can get without Reels: StillTabs draws Instagram's bottom toolbar natively in Instagram's style, keeps Home, Search, messages and your profile loaded so switching tabs is instant, and uses edge swipes instead of buttons floating over the page.** You sign in on Instagram's own page, and your feed, stories and DMs look the way they do in the app, minus Reels, Explore and suggested posts.
 
@@ -62,7 +62,7 @@ Some other Reels blockers put a floating button over the page to get back to the
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 

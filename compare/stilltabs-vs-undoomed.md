@@ -1,6 +1,6 @@
 # StillTabs vs UNDOOMED: which Reels blocker should you use?
 
-*Updated 8 November 2026*
+*Updated 5 December 2026*
 
 **UNDOOMED is free to download and its free tier applies core filters (Reels, Shorts, Explore and similar) on seven networks, but Messages Only mode, Hide Stories, its 52 advanced filters and more than one account per network need a paid plan ($1.99 to $2.99 a month, or $29.99 for lifetime Pro); StillTabs has no paid plan at all.** Both open each network inside their own app and keep your DMs. Pick StillTabs if you want every mode free and up to five accounts per platform; pick UNDOOMED if you need Threads or LinkedIn, time limits, Android or a PIN lock.
 
@@ -23,9 +23,9 @@
 | In-app analytics | Off until you turn them on | Off until you consent (self-hosted OpenPanel); crash reports a separate opt-in |
 | Devices | iPhone only, iOS 16.0 or later | iPhone and iPad (iOS 16.4 or later), plus Android |
 | Languages | English | 20 |
-| App Store ratings (US) | New, out since September 2026 | 4.3 from 108 ratings |
+| App Store ratings (US) | 5.0 from 3 ratings (31 in 16 country stores) | 4.4 from 112 ratings |
 
-*From each app's US App Store page, the App Store lookup, and undoomed.app (pricing and privacy policy), checked 8 November 2026.*
+*From each app's US App Store page, the App Store lookup, and undoomed.app (pricing and privacy policy), checked 5 December 2026.*
 
 ## Is UNDOOMED free?
 
@@ -39,7 +39,7 @@ StillTabs has no paid tier. Its four modes and up to five accounts per platform 
 
 - **Nothing to unlock.** Every StillTabs feature is free. In UNDOOMED, a DMs-only view, hiding Stories and more than one account per network need a paid plan.
 
-- **A DMs-only mode for free.** StillTabs' Blackout mode leaves only search, profiles and messages. [How to use Instagram only for messages](../guides/instagram-only-for-messages.md).
+- **A DMs-only mode for free.** StillTabs' Blackout mode leaves only search, profiles and messages, and Strict turns off the home feeds while stories stay ([how](../guides/turn-off-instagram-youtube-feed.md)). [How to use Instagram only for messages](../guides/instagram-dms-only-app.md).
 
 - **Five accounts at no cost.** StillTabs lets you sign in to up to five accounts per platform. UNDOOMED allows one free, five with Pro. [Multiple accounts without Reels](../guides/multiple-accounts-without-reels.md).
 
@@ -59,7 +59,7 @@ StillTabs has no paid tier. Its four modes and up to five accounts per platform 
 
 - **Android, iPad and 20 languages.** StillTabs is iPhone only and in English for now.
 
-- **A track record.** UNDOOMED has been on the App Store since October 2025, has 108 US ratings averaging 4.3 and was last updated on 22 October 2026.
+- **A track record.** UNDOOMED has been on the App Store since October 2025, has 112 US ratings averaging 4.4 and was last updated on 3 December 2026 (version 1.5.5).
 
 ## What they have in common
 
@@ -99,7 +99,7 @@ Neither covers TikTok or Snapchat. UNDOOMED lists both but marks them unavailabl
 
 ### Is UNDOOMED free?
 
-It has a free tier with core filters (Reels, Shorts, Explore and similar) on seven networks and includes time limits and a PIN lock. Messages Only mode, Hide Stories, 52 advanced filters and extra accounts need Plus ($1.99 a month or $11.99 a year) or Pro ($2.99 a month, $17.99 a year or $29.99 lifetime) on the US App Store. StillTabs has no paid tier.
+It has a free tier with core filters (Reels, Shorts, Explore and similar) on seven networks and includes time limits and a PIN lock. Messages Only mode, Hide Stories and the 52 advanced filters need Pro ($2.99 a month, $17.99 a year or $29.99 lifetime); a second account per network comes with Plus ($1.99 a month or $11.99 a year) on the US App Store. StillTabs has no paid tier.
 
 ### What is a free alternative to UNDOOMED?
 
@@ -119,18 +119,18 @@ Both App Store labels say "Data Not Linked to You", and both keep analytics off 
 
 ### Who wrote this comparison?
 
-The makers of StillTabs. Every fact about UNDOOMED comes from its [US App Store page](https://apps.apple.com/us/app/id6751837079), the [App Store lookup](https://itunes.apple.com/lookup?id=6751837079&country=us), its [pricing page](https://undoomed.app/pricing) and [privacy policy](https://undoomed.app/privacy), checked 8 November 2026. If something has changed, tell us and we will fix it.
+The makers of StillTabs. Every fact about UNDOOMED comes from its [US App Store page](https://apps.apple.com/us/app/id6751837079), the [App Store lookup](https://itunes.apple.com/lookup?id=6751837079&country=us), its [pricing page](https://undoomed.app/pricing) and [privacy policy](https://undoomed.app/privacy), checked 5 December 2026. If something has changed, tell us and we will fix it.
 
 ## Related
 
-- [The best apps to block Reels and Shorts on iPhone in 2026](README.md)
-- [How to use Instagram only for messages](../guides/instagram-only-for-messages.md)
+- [Best apps to block Reels and Shorts on iPhone (2026)](README.md)
+- [Instagram without Reels, keep your DMs: the free iPhone app](../guides/instagram-dms-only-app.md)
 - [What "free" Reels blockers and screen-time apps really cost](hidden-costs-of-reels-blockers.md)
-- [Is there a free app to block Reels and Shorts?](../guides/free-app-to-block-reels.md)
+- [Free app to block Instagram Reels and YouTube Shorts on iPhone (and keep your DMs)](../guides/free-app-to-block-reels.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 8 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the US App Store: https://apps.apple.com/us/app/id6761367777
 2. StillTabs website: https://stilltabs.com/

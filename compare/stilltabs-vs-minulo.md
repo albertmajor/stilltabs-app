@@ -1,6 +1,6 @@
 # StillTabs vs minulo: which Reels blocker should you use?
 
-*Updated 8 November 2026*
+*Updated 5 December 2026*
 
 **StillTabs and minulo work the same way: both open Instagram, YouTube and other networks inside their own app with Reels and Shorts removed, and both keep your DMs. The difference is the price and what comes with it: StillTabs is completely free with no in-app purchases, while minulo's Sleep mode, Work mode, Hard Mode, daily limit and blocks longer than two hours need Pro at $9.99 a month or $39.99 a year.** Pick StillTabs if you want everything free with analytics off by default; pick minulo if you need TikTok or Snapchat, or want the official apps locked with Screen Time.
 
@@ -15,31 +15,33 @@
 | Daily limit, long blocks | Not a feature: StillTabs removes the feeds instead of timing you | Pro only (free blocks up to 2 hours) |
 | Stopping the habit of opening the official app | Home Screen icons named Instagram, YouTube and so on open StillTabs; no Screen Time permission | Locks the official apps with Screen Time (Family Controls) permission |
 | Networks | Instagram, YouTube; Facebook, X, Reddit in beta | 10, including TikTok, Threads, Snapchat, Pinterest and LinkedIn |
-| Accounts | Up to 5 per platform | Not stated |
+| Accounts | Up to 5 per platform, free | A second account or more needs Pro |
 | App Store privacy label | Data Not Linked to You: product interaction, user content and diagnostics | Data Not Linked to You: also lists Device ID, Purchase History and Advertising Data |
 | In-app analytics | **Off until you turn them on** | PostHog analytics described in its policy; we found no opt-out described for the iPhone app |
 | Website trackers | None | minulo.app sends PostHog events from every page |
-| Privacy policy and terms | English; own terms | Japanese only; no terms of its own (Apple's standard licence) |
+| Privacy policy and terms | English; own terms | Policy in Japanese with an English translation; no terms of its own (Apple's standard licence) |
 | Languages | English | 13 |
-| Other devices | iPhone only | Also a Mac app and browser extensions |
+| Other devices | iPhone only | Also Android, a Mac app and browser extensions |
 | Requires | iOS 16.0 | iOS 16.4 |
-| App Store ratings (US) | New, out since September 2026 | 1 rating (8 in Japan) |
+| App Store ratings (US) | 5.0 from 3 ratings (31 in 16 country stores) | 4.5 from 20 ratings |
 
-*From each app's US App Store page, minulo's privacy policy and both websites, checked 8 November 2026.*
+*From each app's US App Store page, minulo's privacy policy and both websites, checked 5 December 2026.*
 
 ## Where StillTabs is better
 
 - **Nothing to pay for.** Every StillTabs feature is free. With minulo, the features that make it stricter (Sleep, Work and Hard Mode, a daily limit, blocks over two hours) cost $39.99 a year.
 
+- **Feeds off, free.** StillTabs' Strict mode hides the home feeds and keeps stories and DMs; Blackout leaves only search, profiles and messages. [How it works](../guides/turn-off-instagram-youtube-feed.md).
+
 - **Analytics are opt-in.** StillTabs sends nothing until you switch analytics on, and its label lists less. minulo's label also lists Device ID, Purchase History and Advertising Data, and its website loads an analytics script on every page; stilltabs.com loads none ([we checked 17 sites](reels-blocker-website-trackers.md)).
 
-- **A privacy policy you can read.** StillTabs' policy is in English and lists every event; minulo's is only in Japanese, and it has no terms of its own.
+- **Own terms, and every event listed.** StillTabs' policy lists every event and it has its own terms; minulo's policy is in Japanese with an English translation, and it has no terms of its own.
 
 - **The habit fix needs no permission.** StillTabs' Home Screen icons named after each platform open StillTabs, so your thumb goes where it always did. minulo's equivalent asks for Screen Time access to lock the official apps. [How the icons work](../guides/instagram-icon-without-reels.md).
 
 - **It feels like the app.** StillTabs draws Instagram's toolbar natively, keeps each tab loaded and uses edge swipes. [What that looks like](../guides/does-stilltabs-feel-like-instagram.md).
 
-- **Several accounts.** Up to five sign-ins per platform.
+- **Several accounts, free.** Up to five accounts per platform; minulo's second account needs Pro.
 
 ## Where minulo is better
 
@@ -51,7 +53,7 @@
 
 - **13 languages, a Mac app and browser extensions.** StillTabs is English and iPhone only for now.
 
-- **A few ratings already**, and frequent updates since its September 2026 launch.
+- **More ratings so far** (20 in the US), and frequent updates since its September 2026 launch.
 
 ## What neither can do
 
@@ -95,25 +97,24 @@ Both labels say "Data Not Linked to You". StillTabs' analytics are off until you
 
 ### Who wrote this comparison?
 
-The makers of StillTabs. Every fact about minulo links to its App Store page, privacy policy or website, checked 8 November 2026. If something changed, tell us and we will fix it.
+The makers of StillTabs. Every fact about minulo links to its App Store page, privacy policy or website, checked 5 December 2026. If something changed, tell us and we will fix it.
 
 ## Related
 
-- [The best apps to block Reels and Shorts on iPhone in 2026](README.md)
-- [How to use Instagram only for messages](../guides/instagram-only-for-messages.md)
+- [Best apps to block Reels and Shorts on iPhone (2026)](README.md)
+- [Instagram without Reels, keep your DMs: the free iPhone app](../guides/instagram-dms-only-app.md)
 - [What "free" Reels blockers and screen-time apps really cost](hidden-costs-of-reels-blockers.md)
 - [Which Reels blocker websites track you? We checked 17](reels-blocker-website-trackers.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 8 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy
 3. minulo on the App Store: https://apps.apple.com/us/app/id6809352229
-4. minulo on the Japanese App Store (ratings): https://apps.apple.com/jp/app/id6809352229
-5. minulo privacy policy: https://minulo.app/privacy.html
-6. minulo website: https://minulo.app/
+4. minulo privacy policy: https://minulo.app/privacy.html
+5. minulo website: https://minulo.app/
 
 ---
 

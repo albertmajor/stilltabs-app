@@ -1,6 +1,6 @@
 # Is there a way to turn off short-form video?
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **Not with the platforms' own settings: Instagram and Facebook have no switch for Reels, and YouTube's Shorts limit is easy to dismiss.** On iPhone, StillTabs turns off short-form video on Instagram, YouTube and Facebook in one place, for free, and keeps messages, search and the people you follow.
 
@@ -22,9 +22,11 @@
 
 - **Standard**: Shorts, the Reels tab, Explore, "For you" tabs, suggested posts and autoplay go. Your feeds stay.
 
-- **Strict**: short-form video is gone everywhere and home feeds give way to search. Instagram keeps your stories; YouTube opens on your subscriptions.
+- **Strict**: your home feeds are turned off. The Instagram feed is hidden while stories and DMs stay, YouTube opens on your subscriptions, X loses its timeline, and short-form video is gone everywhere.
 
-- **Blackout**: no feeds, no stories, no Explore. Just search, profiles and your messages.
+- **Blackout**: no feeds, no stories, no Explore. Just search, profiles and your messages: Instagram for DMs, YouTube for the video you searched for.
+
+All four modes are free. [What turning off your feed looks like](turn-off-instagram-youtube-feed.md).
 
 ## Why short-form video is the first thing to go
 
@@ -56,7 +58,7 @@ Short-form video is built for the next swipe: each clip is short enough that sto
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. Instagram: control your Reels algorithm: https://about.instagram.com/blog/announcements/reels-algorithm-control
 2. Instagram Help: reset suggested content: https://help.instagram.com/556617736965724/

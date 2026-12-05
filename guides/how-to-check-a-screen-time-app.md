@@ -1,6 +1,6 @@
 # 9 checks before you trust a Reels blocker or screen-time app
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **Before you install a Reels blocker, check four things on its App Store page (the in-app purchase list, the privacy label, who makes it, the ratings) four in its terms (refunds, renewal, arbitration, what you must hand over), and one on its website: what loads before you agree to anything.** Each takes under a minute. StillTabs passes all nine: it's free, has no tracking label, needs no account, and its website loads no trackers.
 
@@ -12,21 +12,21 @@
 | 2. Tracking | App Store → App Privacy | "Data Used to Track You" | None; "Data Not Linked to You" |
 | 3. What is linked to you | App Store → App Privacy | Contacts, location, browsing history linked to you | Nothing linked to you |
 | 4. What you must hand over | Sign-up screen, privacy policy | Phone number, an account, Screen Time or device management | No account, no permissions over other apps |
-| 5. Refunds | Terms | "We generally do not provide refunds" | Nothing to refund |
+| 5. Refunds | Terms | "we are unable to provide refunds" | Nothing to refund |
 | 6. Renewal and price changes | Terms | Prices that differ per user; terms that change "without notice" | No subscription |
 | 7. Disputes | Terms | Binding arbitration, class-action waiver | Nothing to dispute |
 | 8. Does it do what you want | Listing, help pages | Blocks the whole app when you only wanted Reels gone | Removes Reels and Shorts, keeps DMs |
 | 9. What its website loads | Open its website (or use a tracker blocker that counts them) | Advertising pixels (Meta, Google Ads, Snapchat) before you agree to anything | None: no third-party requests at all |
 
-*Red-flag examples are quoted from apps' own terms and listings in the sources below, checked 4 November 2026.*
+*Red-flag examples are quoted from apps' own terms and listings in the sources below, checked 5 December 2026.*
 
 ## The red flags, from real terms
 
-- **No refunds:** SocialLite's terms say "We generally do not provide refunds"; Opal says it is "unable to provide refunds" for App Store purchases.
+- **No refunds:** Opal says it is "unable to provide refunds" for App Store purchases.
 
 - **Weekly billing:** Opal lists weekly plans from $4.99; Stillfeed's $2.99 a week adds up to about $155 a year.
 
-- **Different prices for different people:** Stillfeed "may show different subscription prices to different users".
+- **Different prices for different people:** Stillfeed's privacy policy says it "may show different subscription prices to different users".
 
 - **Terms that move:** Freedom's terms "may be updated by us from time to time without notice".
 
@@ -68,7 +68,7 @@
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy

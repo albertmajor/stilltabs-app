@@ -1,6 +1,6 @@
 # Short-form video by the numbers
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **Short-form video is the fastest-growing part of social media: YouTube Shorts averages over 200 billion daily views, Meta says Instagram video time rose more than 30% in a year, and 36% of US teens say they're on at least one major platform almost constantly.** StillTabs answers with 43 separate filter rules across five platforms.
 
@@ -34,12 +34,12 @@ These come from StillTabs' own filter rules, not from user data.
 | YouTube rules | 9, including the Shorts tab, Shorts shelves, endless Shorts, Shorts in search, and autoplaying previews |
 | X rules | 8, including the "For you" tab, suggested accounts, trends and autoplay |
 | Facebook rules | 6, including the Reels tab, suggested Reels and endless Reels scrolling |
-| Changes to the filters since March 2026 | 46, as the platforms changed their pages |
+| Changes to the filters, 18 March to 14 November 2026 | 50, as the platforms changed their pages (all in the current App Store version, 1.3.1) |
 | Modes | 4: Off, Standard, Strict, Blackout |
 
 ## Why the rule count matters
 
-Platforms redesign their pages constantly. A filter that isn't maintained quietly stops working, and the Reels come back. **StillTabs' filters were changed 46 times between 18 March and 22 October 2026**, which is what keeps them working. It also records, if you opt in to analytics, whether each filter still matches, so a platform redesign gets noticed and fixed quickly.
+Platforms redesign their pages constantly. A filter that isn't maintained quietly stops working, and the Reels come back. **StillTabs' filters were changed 50 times between 18 March and 14 November 2026, and all 50 changes are in the current App Store version (1.3.1)**, which is what keeps them working. It also records, if you opt in to analytics, whether each filter still matches, so a platform redesign gets noticed and fixed quickly.
 
 ## What people tell us about StillTabs
 
@@ -67,7 +67,7 @@ Platforms redesign their pages constantly. A filter that isn't maintained quietl
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. YouTube, 18 June 2025: Neal Mohan at Cannes (Shorts daily views): https://blog.youtube/news-and-events/neal-mohan-cannes-2025/
 2. Meta Q3 2025 earnings call transcript: https://s21.q4cdn.com/399680738/files/doc_financials/2025/q3/META-Q3-2025-Earnings-Call-Transcript.pdf

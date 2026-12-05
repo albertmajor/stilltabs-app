@@ -1,6 +1,6 @@
 # StillTabs vs SHIFT
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **SHIFT locks whole apps from a computer; StillTabs removes just Reels, Shorts and endless feeds, and keeps your messages.** StillTabs is free and installs like any app. SHIFT costs $149 once for one device (up to $399 for five), needs a Mac or PC and a USB cable, and puts your iPhone into supervised mode, the kind of management companies use for work phones.
 
@@ -9,12 +9,13 @@
 |   | StillTabs | SHIFT |
 |---|---|---|
 | What it does | Removes Reels, Shorts, Explore and "For you" inside the platform | Blocks whole apps during a "shift"; "We block ALL distractions - no selections required" |
+| How much of the feed you see | Four free modes, up to feeds off (Strict) or DMs only (Blackout) | Nothing during a shift, everything after |
 | Instagram DMs while focused | Yes, always | No: Instagram is blocked |
 | Price | Free | Solo $149 once, Duo $249, Family $399 |
 | Setup | Install from the App Store | A Mac or Windows computer and a USB cable; Find My off during setup |
 | Your iPhone | Untouched | Supervised (MDM); one management profile per phone, so it conflicts with work or school MDM |
 | Refunds | Nothing to refund | 7 days; "After 7 days, all sales are final" |
-| Ratings | New | 3.9 from 35 on the App Store (SHIFT Web); Trustpilot 3.0 from 8 |
+| Ratings | 5.0 from 3 (US) | 3.6 from 41 on the App Store (SHIFT Web); Trustpilot 3.0 from 8 (4 November 2026; not re-checked) |
 
 ## Two different ideas
 
@@ -60,7 +61,7 @@ If you want a phone where social apps simply can't be opened during set hours, a
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. Apple: about device supervision: https://support.apple.com/guide/deployment/about-device-supervision-dep1d89f0bff/web

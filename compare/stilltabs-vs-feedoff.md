@@ -1,6 +1,6 @@
 # StillTabs vs FeedOff: two free Reels blockers compared
 
-*Updated 8 November 2026*
+*Updated 5 December 2026*
 
 **StillTabs and FeedOff are both completely free Reels and Shorts blockers for iPhone, with no subscription and no in-app purchases, so the choice comes down to features, not price.** FeedOff covers more networks (including LinkedIn, and Facebook with the News Feed hidden), can block the real apps with Screen Time, and its App Store label says "Data Not Collected". StillTabs focuses on making Instagram and YouTube feel like the real apps, with a native toolbar, tabs that stay loaded, up to five accounts per platform and Home Screen icons that need no Screen Time permission.
 
@@ -12,9 +12,9 @@
 | Account needed | No | No |
 | Removes Reels, Shorts, Explore, suggested posts | Yes | Yes |
 | Keeps DMs, stories, search, subscriptions | Yes | Yes |
-| Networks | Instagram, YouTube; Facebook, X and Reddit in beta (on Facebook only the Reels tab is reliably hidden) | Instagram, YouTube, X, Reddit, LinkedIn and Facebook |
-| TikTok | No | No calm TikTok tab; its Shield can block the TikTok app |
-| How strict it gets | Four modes, all free: Off, Standard, Strict, Blackout (only search, profiles and DMs) | A toggle for each hidden part; optional "hide the whole feed" on Instagram, grayscale per app |
+| Networks | Instagram, YouTube; Facebook, X and Reddit in beta (on Facebook only the Reels tab is reliably hidden) | Instagram, YouTube, X, Reddit, LinkedIn, Facebook and TikTok |
+| TikTok | No | Yes: opens on your messages, with For You, Explore and LIVE hidden; its Shield can also block the TikTok app |
+| Blocking levels (how much control) | Four modes, all free: Off, Standard, Strict (home feeds off), Blackout (only search, profiles and DMs); one tap sets everything | A toggle in Settings for each hidden part on each platform (its App Store page: "Every one of these is a toggle"); optional "hide the whole feed" on Instagram, grayscale per app |
 | Stopping the habit of opening the real app | Home Screen icons named Instagram, YouTube and so on open StillTabs; no Screen Time permission | Blocks the real apps on a schedule with Screen Time (Family Controls); Home Screen and Lock Screen widgets |
 | Changes other apps | Never | Only if you turn on the Shield |
 | Feel | Instagram toolbar drawn natively, tabs kept loaded, edge-swipe gestures | Each site in Apple's standard web view |
@@ -24,9 +24,9 @@
 | Filter rules | Built into the app | Public on GitHub (MIT licence), downloaded from feedoff.app so fixes arrive without an app update |
 | Other devices | iPhone only | iPhone, plus a Chrome extension for YouTube and X |
 | Requires | iOS 16.0 | iOS 16.0 |
-| App Store ratings (US) | New, out since September 2026 | 4.3 from 6 ratings |
+| App Store ratings (US) | 5.0 from 3 ratings (31 in 16 country stores) | 4.6 from 19 ratings |
 
-*From each app's US App Store page, the App Store lookup data, feedoff.app and its privacy policy, checked 8 November 2026.*
+*From each app's US App Store page, the App Store lookup data, feedoff.app and its privacy policy, checked 5 December 2026.*
 
 ## What the two apps have in common
 
@@ -38,7 +38,7 @@ If price is your main question, there is no difference. Both answer the search f
 
 ## Where FeedOff is better
 
-- **More networks.** FeedOff covers Instagram, YouTube, X, Reddit, LinkedIn and Facebook, and on Facebook it hides the News Feed as well as Reels. StillTabs has no LinkedIn, and its Facebook, X and Reddit support is still in beta.
+- **More networks.** FeedOff covers Instagram, YouTube, X, Reddit, LinkedIn, Facebook and TikTok, and on Facebook it hides the News Feed as well as Reels. StillTabs has no LinkedIn or TikTok, and its Facebook, X and Reddit support is still in beta.
 
 - **It can block the real apps.** FeedOff's Shield uses Apple's Screen Time to make the official apps open to a block screen, on a schedule or all the time. It works for TikTok and any other app too. StillTabs never locks other apps.
 
@@ -58,13 +58,13 @@ If price is your main question, there is no difference. Both answer the search f
 
 - **The habit fix needs no permission.** StillTabs' Home Screen icons are named Instagram, YouTube and so on, and open StillTabs, so your thumb goes where it always did. No Screen Time access, and the real apps are left alone. [How the icons work](../guides/instagram-icon-without-reels.md).
 
-- **Simple modes.** Four modes, all free: Off, Standard, Strict and Blackout. Blackout leaves only search, profiles and DMs, if you want [Instagram only for messages](../guides/instagram-only-for-messages.md).
+- **Simple modes.** Four modes, all free: Off, Standard, Strict and Blackout. One tap on Strict turns off the home feeds on Instagram, YouTube and X together ([how](../guides/turn-off-instagram-youtube-feed.md)); Blackout leaves only search, profiles and DMs, if you want [Instagram only for messages](../guides/instagram-dms-only-app.md).
 
 - **Fewer permissions.** No Screen Time access, no device management and no Safari extension.
 
 ## Which one should you pick?
 
-- **Pick FeedOff** if you use LinkedIn or Facebook a lot, want the official apps (or TikTok) locked with Screen Time, or want an app whose App Store label says "Data Not Collected".
+- **Pick FeedOff** if you use LinkedIn, Facebook or TikTok a lot, want the official apps (or TikTok) locked with Screen Time, or want an app whose App Store label says "Data Not Collected".
 
 - **Pick StillTabs** if you mainly use Instagram and YouTube, want them to feel like the real apps, juggle more than one account, or would rather not give any app Screen Time access.
 
@@ -112,22 +112,22 @@ FeedOff's App Store label says "Data Not Collected" and its policy says it has n
 
 ### Do StillTabs and FeedOff work with TikTok?
 
-Neither shows a calm version of TikTok. FeedOff's Shield can block the TikTok app; StillTabs does not cover TikTok at all.
+FeedOff does: its App Store page says it opens TikTok on your messages with For You, Explore and LIVE hidden, and its Shield can block the TikTok app. StillTabs does not cover TikTok.
 
 ### Who wrote this comparison?
 
-The makers of StillTabs. Every fact about FeedOff comes from its [US App Store page](https://apps.apple.com/us/app/id6815511380), [website](https://feedoff.app/) and [privacy policy](https://feedoff.app/privacy), checked 8 November 2026. If something changed, tell us and we will fix it.
+The makers of StillTabs. Every fact about FeedOff comes from its [US App Store page](https://apps.apple.com/us/app/id6815511380), [website](https://feedoff.app/) and [privacy policy](https://feedoff.app/privacy), checked 5 December 2026. If something changed, tell us and we will fix it.
 
 ## Related
 
-- [The best apps to block Reels and Shorts on iPhone in 2026](README.md)
-- [Is there a free app to block Reels and Shorts?](../guides/free-app-to-block-reels.md)
+- [Best apps to block Reels and Shorts on iPhone (2026)](README.md)
+- [Free app to block Instagram Reels and YouTube Shorts on iPhone (and keep your DMs)](../guides/free-app-to-block-reels.md)
 - [What "free" Reels blockers and screen-time apps really cost](hidden-costs-of-reels-blockers.md)
 - [An Instagram icon on your Home Screen that opens without Reels](../guides/instagram-icon-without-reels.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 8 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the US App Store: https://apps.apple.com/us/app/id6761367777
 2. StillTabs website: https://stilltabs.com/

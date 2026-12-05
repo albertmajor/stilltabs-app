@@ -1,12 +1,12 @@
 # Reels blockers with no subscription: five free options for iPhone (2026)
 
-*Updated 8 November 2026*
+*Updated 5 December 2026*
 
-**We found five iPhone apps that limit Reels without selling a subscription: StillTabs, FeedOff and Nope have no in-app purchases at all, Slowth sells only optional donations, and ScreenZen sells only optional tips.** StillTabs and FeedOff show Instagram and YouTube inside their own app without Reels or Shorts, Nope and Slowth are described as Safari extensions on the App Store, and ScreenZen mainly delays or blocks whole apps. Apps like SocialLite, minulo, Opal and one sec are free to download but sell plans from $3.99 to $149.
+**We found five iPhone apps that limit Reels without selling a subscription: StillTabs, FeedOff and Nope have no in-app purchases at all, Slowth sells only optional tips that unlock nothing, and ScreenZen sells only optional tips.** StillTabs and FeedOff show Instagram and YouTube inside their own app without Reels or Shorts, Nope opens them in its own web view and includes a Safari extension, Slowth is mainly a Safari extension, and ScreenZen mainly delays or blocks whole apps. StillTabs combines nothing to buy with nothing linked to you on its App Store label and analytics off by default. Apps like SocialLite, minulo, Opal and one sec are free to download but sell plans from $4.99 to $149; SocialLite now needs a subscription for new users.
 
 ## How we picked
 
-On 8 November 2026 we opened the US App Store page of every Reels and Shorts blocker we know, and read its in-app purchase list. An app is on the "truly free" list only if that list is empty or holds only tips or donations. We then read each app's description, website and privacy policy. Prices are US prices.
+On 5 December 2026 we opened the US App Store page of every Reels and Shorts blocker we know, and read its in-app purchase list. An app is on the "truly free" list only if that list is empty or holds only tips or donations. We then read each app's description, website and privacy policy. Prices are US prices.
 
 We make StillTabs, so we are not neutral. That is why every fact about another app links to its source at the bottom of this page.
 
@@ -14,23 +14,24 @@ We make StillTabs, so we are not neutral. That is why every fact about another a
 
 |   | StillTabs | FeedOff | Nope | Slowth | ScreenZen |
 |---|---|---|---|---|---|
-| In-app purchases | **None** | None | None | Optional donations: $0.99, $4.99, $8.99 | Optional tips: $5 to $40 |
-| How it works | Its own app shows Instagram and YouTube without Reels and Shorts | Its own app shows each site with feeds hidden, plus Screen Time blocking of the real apps | Safari extension, per its App Store listing | Safari extension; optional detection inside the real apps using screen recording | Delays, limits and blocks whole apps |
-| Networks | Instagram, YouTube; Facebook, X, Reddit in beta | Instagram, YouTube, X, Reddit, LinkedIn, Facebook | Instagram, YouTube | YouTube, Instagram, Facebook, X; TikTok blocked as a whole site | Any app you pick |
+| In-app purchases | **None** | None | None | Optional tips in the app: $0.99, $4.99, $8.99 (they unlock nothing) | Optional tips: $5 to $40 |
+| How it works | Its own app shows Instagram and YouTube without Reels and Shorts | Its own app shows each site with feeds hidden, plus Screen Time blocking of the real apps | Its own app opens Instagram and YouTube in a web view; Safari extension included | Safari extension; can also open supported sites inside the app (iOS 18.4+); optional detection inside the real apps using screen recording | Delays, limits and blocks whole apps |
+| Networks | Instagram, YouTube; Facebook, X, Reddit in beta | Instagram, YouTube, X, Reddit, LinkedIn, Facebook, TikTok | Instagram, YouTube | YouTube, Instagram, Facebook, X; TikTok blocked as a whole site | Any app you pick |
 | Keeps DMs | Yes | Yes | Yes | Yes (the rest of each site stays, per its listing) | Not a feed filter by default |
 | Needs Screen Time permission | No | Only for blocking the real apps | No | Only for blocking inside the real apps | Yes |
-| App Store privacy label | Data Not Linked to You | Data Not Collected | Data Not Collected | Data Not Collected | Data Not Linked to You |
+| App Store privacy label | Data Not Linked to You | Data Not Collected | **Data Linked to You** (Contact Info, User Content), plus Data Not Linked to You | Data Not Collected | Data Not Linked to You |
+| In-app analytics | **Off until you turn them on** | None | On (PostHog), no switch described | None | Listed on its label (not linked to you) |
 | Requires | iOS 16.0 | iOS 16.0 | iOS 17.0 | iOS 16.0 | iOS 16.4 |
-| Other devices | iPhone only | Chrome extension | Chrome extension | iPad, Mac | iPad, Mac, Apple Vision |
-| US ratings | New, out since September 2026 | 4.3 from 6 | 2.5 from 4 | 4.0 from 4 | 4.9 from 53,459 |
+| Other devices | iPhone only | Chrome extension | iPad; Chrome and Firefox extensions | iPad, Mac | iPad, Mac, Apple Vision |
+| US ratings | 5.0 from 3 | 4.6 from 19 | 4.8 from 23 | 4.4 from 7 | 4.9 from 55,707 |
 
-*From each app's US App Store page and listing data, websites and privacy policies, checked 8 November 2026.*
+*From each app's US App Store page and listing data, websites and privacy policies, checked 5 December 2026.*
 
 ## StillTabs
 
 StillTabs opens Instagram and YouTube inside its own app with Reels, Shorts, Explore, suggested posts, "For you" feeds and autoplay removed. DMs, stories, search, subscriptions and posts from people you follow stay. Facebook, X and Reddit are in beta; on Facebook only the Reels tab is reliably hidden.
 
-- **Four modes, all free:** Off, Standard, Strict and Blackout. Blackout leaves only search, profiles and DMs ([Instagram only for messages](../guides/instagram-only-for-messages.md)).
+- **Four modes, all free:** Off, Standard, Strict and Blackout. Blackout leaves only search, profiles and DMs ([Instagram only for messages](../guides/instagram-dms-only-app.md)).
 
 - **Home Screen icons named Instagram, YouTube and so on** open StillTabs, so the habit of tapping the old icon leads somewhere calm. No Screen Time permission needed ([how the icons work](../guides/instagram-icon-without-reels.md)).
 
@@ -40,15 +41,15 @@ StillTabs opens Instagram and YouTube inside its own app with Reels, Shorts, Exp
 
 ## FeedOff
 
-FeedOff works much like StillTabs: it shows the real sites in its own app with Reels, Shorts, Explore, For You and suggested posts hidden. It covers six networks, including LinkedIn. Its "Shield" uses Screen Time to block the real apps on a schedule, and that also works for TikTok. Its policy says it has no analytics and no server, and its filter rules are public on GitHub.
+FeedOff works much like StillTabs: it shows the real sites in its own app with Reels, Shorts, Explore, For You and suggested posts hidden. It covers seven networks, including LinkedIn and TikTok (opened on your messages). Its "Shield" uses Screen Time to block the real apps on a schedule, and that works for any app. Its policy says it has no analytics and no server, and its filter rules are public on GitHub.
 
 ## Nope
 
-Nope is a Safari extension for Instagram and YouTube with 17 separate toggles, such as hiding Reels, Shorts, Explore, Stories or comments. Its App Store listing describes turning it on in Safari's settings and using Instagram and YouTube in Safari; its website says the app can also open them itself. Its privacy policy says it has no accounts, no analytics and no tracking. Its last App Store update was in May 2026.
+Nope (now "Nope: Reels & Shorts Blocker" on the App Store) opens Instagram and YouTube in its own web view, with 17 separate toggles, such as hiding Reels, Shorts, Explore, Stories or comments. A Safari extension is included too. It has no account. Its privacy policy, updated 26 November 2026, says the iPhone app sends anonymous usage statistics to PostHog and crash reports to Sentry, and its App Store label now lists Contact Info and User Content as data linked to you. It has had five App Store updates between 18 November and 1 December 2026.
 
 ## Slowth
 
-Slowth is a Safari extension whose code is open source (GPLv3) for YouTube, Instagram, Facebook and X, and it can block TikTok's website entirely. A Strict mode locks your settings for 24 hours. An optional feature watches the screen through iOS screen recording, analysed on the device, and blocks the official Instagram or YouTube app with Screen Time when it spots Shorts, Reels or Stories. Its in-app purchases are voluntary donations; its GitHub page says there is no mandatory subscription.
+Slowth is a Safari extension whose code is open source (GPLv3) for YouTube, Instagram, Facebook and X, and it can block TikTok's website entirely. On iOS and iPadOS 18.4 and later it also has a built-in browser for eight supported services, with a blocking switch for each site; Slowth calls it a beta and "a curated web-app launcher, not a full browser", and says some sign-ins, including Google and YouTube passkeys, may fail. A Strict mode locks your settings for 24 hours. An optional feature watches the screen through iOS screen recording, analysed on the device, and blocks the official Instagram or YouTube app with Screen Time when it spots Shorts, Reels or Stories. Its in-app purchases are optional tips that unlock nothing, and its GitHub page says there is no mandatory subscription. On 3 November 2026 it published a request for a one-time $10,000 open-source grant.
 
 ## ScreenZen
 
@@ -62,7 +63,7 @@ These apps cost nothing to install, but their US in-app purchase lists include p
 
 | App | Lowest to highest price listed | What the App Store description says you pay for |
 |---|---|---|
-| SocialLite | $3.99 to $47.90 (monthly plans $6.99 to $17.99; family plan $12.99 a month) | Not stated in the description |
+| SocialLite | $6.99 to $9.99 a month, $19.99 to $47.90 a year | Everything: "All of the above features mentioned require a subscription" |
 | minulo | $9.99 a month or $39.99 a year | Sleep mode, Hard Mode and a daily limit; hiding Reels and Shorts is free |
 | Fluid Friction | $4.99 a month or $39.99 a year | Themes and extras like dark mode; it says every feed blocker is free |
 | ScrollGuard | $3.99 to $59.99 | Unlimited custom filters |
@@ -70,27 +71,29 @@ These apps cost nothing to install, but their US in-app purchase lists include p
 | Opal | $4.99 a week to $99.99 a year | Not stated in the description |
 | one sec | $6.99 a month to $149.00 (family lifetime) | More than one app; one app is free |
 
-*From each app's US App Store in-app purchase list, checked 8 November 2026. Apple shows up to ten purchases per app.*
+*From each app's US App Store in-app purchase list, checked 5 December 2026. Apple shows up to ten purchases per app.*
 
 ## Where the other free apps are better than StillTabs
 
-- **Less data on the label.** FeedOff, Nope and Slowth all declare "Data Not Collected". StillTabs declares "Data Not Linked to You", even though its analytics stay off until you turn them on.
+- **Less data on the label.** FeedOff and Slowth declare "Data Not Collected". StillTabs declares "Data Not Linked to You", even though its analytics stay off until you turn them on.
 
-- **More networks.** FeedOff adds LinkedIn and can block TikTok. Slowth can block TikTok's site. StillTabs has no TikTok or Snapchat.
+- **More networks.** FeedOff adds LinkedIn and TikTok. Slowth can block TikTok's site. StillTabs has no TikTok or Snapchat.
 
 - **Blocking the real apps.** FeedOff, Slowth and ScreenZen can lock the official apps with Screen Time. StillTabs never locks or changes other apps.
 
 - **Open source.** Slowth's code is open source, and FeedOff's filter rules are public.
 
-- **Other devices.** Nope and FeedOff have Chrome extensions, and Slowth runs on Mac. StillTabs is iPhone only.
+- **Other devices.** Nope and FeedOff have Chrome extensions, Nope also has a Firefox add-on, and Slowth runs on Mac. StillTabs is iPhone only.
 
-- **Track record.** ScreenZen has over 53,000 ratings.
+- **Track record.** ScreenZen has more than 55,000 US ratings.
 
 ## Where StillTabs is better
 
-- **A real app feel without Safari.** Slowth works in Safari, and Nope's App Store listing describes a Safari extension. StillTabs gives each platform its own home, with a native Instagram toolbar and tabs that stay loaded.
+- **Nothing linked to you, analytics off by default.** Nope's label now lists Contact Info and User Content as linked to you, and its iPhone app sends usage statistics to PostHog. StillTabs' label has nothing linked to you, and its analytics stay off unless you turn them on.
 
-- **Strictness levels in one tap.** Blackout mode leaves only search, profiles and DMs.
+- **A real app feel.** Slowth works mainly in Safari, and Nope shows the mobile websites with parts hidden. StillTabs gives each platform its own home, with a native Instagram toolbar and tabs that stay loaded.
+
+- **Strictness levels in one tap, all free.** Strict turns off your home feeds and keeps stories and DMs; Blackout leaves only search, profiles and DMs. [How](../guides/turn-off-instagram-youtube-feed.md).
 
 - **No permissions to grant.** No Screen Time access, no screen recording, no device management and no Safari extension.
 
@@ -104,7 +107,7 @@ These apps cost nothing to install, but their US in-app purchase lists include p
 
 - **You also need LinkedIn, or want the real apps locked:** FeedOff.
 
-- **You are happy using Safari:** Nope or Slowth.
+- **You are happy using Safari:** Slowth, or Nope's Safari extension.
 
 - **You want to open fewer apps, not filter them:** ScreenZen.
 
@@ -132,11 +135,11 @@ More on the trade-offs: [the hidden costs of Reels blockers](hidden-costs-of-ree
 
 ### Is there a Reels blocker with no subscription?
 
-Yes. StillTabs, FeedOff and Nope have no in-app purchases on the US App Store. Slowth sells only optional donations and ScreenZen only optional tips. All five were checked on 8 November 2026.
+Yes. StillTabs, FeedOff and Nope have no in-app purchases on the US App Store. Slowth sells only optional tips that unlock nothing and ScreenZen only optional tips. All five were checked on 5 December 2026.
 
 ### What is a free SocialLite alternative?
 
-StillTabs and FeedOff both show Instagram and YouTube inside their own app without Reels or Shorts and have no in-app purchases. SocialLite is free to download, but its US in-app purchases range from $3.99 to $47.90. See [our SocialLite alternative page](sociallite-alternative.md).
+StillTabs and FeedOff both show Instagram and YouTube inside their own app without Reels or Shorts and have no in-app purchases. SocialLite is free to download, but new users need a subscription: $6.99 to $9.99 a month or $19.99 to $47.90 a year on the US App Store. See [our SocialLite alternative page](sociallite-alternative.md).
 
 ### Is ScreenZen completely free?
 
@@ -148,22 +151,22 @@ StillTabs, FeedOff, Nope and Slowth all hide Reels while keeping messages. Still
 
 ### Can a free app block Reels inside the official Instagram app?
 
-Slowth has an optional feature that watches the screen through iOS screen recording and blocks the whole Instagram app with Screen Time when it detects Reels. StillTabs, FeedOff and Nope instead show Instagram without Reels in their own app or in Safari.
+Slowth has an optional feature that watches the screen through iOS screen recording and blocks the whole Instagram app with Screen Time when it detects Reels. StillTabs, FeedOff and Nope instead show Instagram without Reels in their own app.
 
 ### Who wrote this comparison?
 
-The makers of StillTabs. Every fact about another app comes from its US App Store page, listing data, website or privacy policy, checked on 8 November 2026; every link is listed under Sources below, starting with [StillTabs on the App Store](https://apps.apple.com/us/app/id6761367777). More about us: [About StillTabs](../about.md). If something has changed, tell us and we will fix it.
+The makers of StillTabs. Every fact about another app comes from its US App Store page, listing data, website or privacy policy, checked on 5 December 2026; every link is listed under Sources below, starting with [StillTabs on the App Store](https://apps.apple.com/us/app/id6761367777). More about us: [About StillTabs](../about.md). If something has changed, tell us and we will fix it.
 
 ## Related
 
-- [The best apps to block Reels and Shorts on iPhone in 2026](README.md)
+- [Best apps to block Reels and Shorts on iPhone (2026)](README.md)
 - [The free SocialLite alternative: StillTabs](sociallite-alternative.md)
 - [What "free" Reels blockers and screen-time apps really cost](hidden-costs-of-reels-blockers.md)
-- [Is there a free app to block Reels and Shorts?](../guides/free-app-to-block-reels.md)
+- [Free app to block Instagram Reels and YouTube Shorts on iPhone (and keep your DMs)](../guides/free-app-to-block-reels.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 8 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the US App Store: https://apps.apple.com/us/app/id6761367777
 2. StillTabs website: https://stilltabs.com
@@ -177,20 +180,21 @@ Facts about other apps come from their App Store listings, help pages and websit
 10. Nope privacy policy: https://nope-app.com/privacy
 11. Slowth on the US App Store: https://apps.apple.com/us/app/id6764140763
 12. Slowth listing data: https://itunes.apple.com/lookup?id=6764140763&country=us
-13. Slowth website: https://malina.page/slowth/
-14. Slowth support page: https://malina.page/slowth/support.html
-15. Slowth privacy policy: https://malina.page/slowth/privacy.html
+13. Slowth website: https://slowth.app/
+14. Slowth support page: https://slowth.app/support.html
+15. Slowth privacy policy: https://slowth.app/privacy.html
 16. Slowth on GitHub: https://github.com/skar404/slowth
-17. ScreenZen on the US App Store: https://apps.apple.com/us/app/id1541027222
-18. ScreenZen listing data and release notes: https://itunes.apple.com/lookup?id=1541027222&country=us
-19. ScreenZen website: https://screenzen.co
-20. SocialLite on the US App Store: https://apps.apple.com/us/app/id6757661674
-21. minulo on the US App Store: https://apps.apple.com/us/app/id6809352229
-22. Fluid Friction on the US App Store: https://apps.apple.com/us/app/id6782510849
-23. ScrollGuard on the US App Store: https://apps.apple.com/us/app/id6754183872
-24. Scroll Less on the US App Store: https://apps.apple.com/us/app/id6741134096
-25. Opal on the US App Store: https://apps.apple.com/us/app/id1497465230
-26. one sec on the US App Store: https://apps.apple.com/us/app/id1532875441
+17. Slowth funding request (funding.json, 3 November 2026): https://raw.githubusercontent.com/skar404/slowth/main/funding.json
+18. ScreenZen on the US App Store: https://apps.apple.com/us/app/id1541027222
+19. ScreenZen listing data and release notes: https://itunes.apple.com/lookup?id=1541027222&country=us
+20. ScreenZen website: https://screenzen.co
+21. SocialLite on the US App Store: https://apps.apple.com/us/app/id6757661674
+22. minulo on the US App Store: https://apps.apple.com/us/app/id6809352229
+23. Fluid Friction on the US App Store: https://apps.apple.com/us/app/id6782510849
+24. ScrollGuard on the US App Store: https://apps.apple.com/us/app/id6754183872
+25. Scroll Less on the US App Store: https://apps.apple.com/us/app/id6741134096
+26. Opal on the US App Store: https://apps.apple.com/us/app/id1497465230
+27. one sec on the US App Store: https://apps.apple.com/us/app/id1532875441
 
 ---
 

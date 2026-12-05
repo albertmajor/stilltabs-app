@@ -1,6 +1,6 @@
 # Can iPhone Screen Time block Reels or Shorts?
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **No. iPhone Screen Time can limit or block whole apps, but it can't remove Reels from inside Instagram or Shorts from inside YouTube.** A Screen Time limit on Instagram also locks your messages. StillTabs removes just Reels and Shorts and keeps the rest, for free.
 
@@ -18,6 +18,7 @@ Limits can also be ignored with a tap unless you set a Screen Time passcode and 
 | Remove Reels but keep Instagram DMs | No | Yes |
 | Remove YouTube Shorts but keep search and subscriptions | No | Yes |
 | Hide the X "For you" tab | No | Yes (beta) |
+| Turn off the home feed but keep DMs | No | Yes: Strict hides it, Blackout leaves only search, profiles and DMs |
 | Price | Built in | Free |
 
 ## Using them together
@@ -45,13 +46,13 @@ They work well side by side. Set a Screen Time limit on the native Instagram and
 ## Related
 
 - [Why StillTabs is the best way to get rid of Reels and Shorts](../why-stilltabs.md)
-- [The best apps to block Reels and Shorts on iPhone in 2026](README.md)
+- [Best apps to block Reels and Shorts on iPhone (2026)](README.md)
 - [Can you turn off Instagram Reels?](../guides/turn-off-instagram-reels.md)
 - [How to stop doomscrolling without deleting your apps](../guides/stop-doomscrolling-without-deleting-apps.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. Apple: Screen Time schedules on iPhone (iOS 26): https://support.apple.com/guide/iphone/set-schedules-with-screen-time-iphb0c7313c9/26/ios/26

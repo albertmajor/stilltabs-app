@@ -1,6 +1,6 @@
 # Guides to using social media without the addictive parts
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **Short answer: Instagram, YouTube, Facebook and X don't let you switch off short-form video completely.** Each guide below shows what the platform's own settings can do, where they stop, and how StillTabs removes the rest for free on iPhone.
 

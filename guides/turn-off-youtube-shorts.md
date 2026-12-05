@@ -1,6 +1,6 @@
 # Can you turn off YouTube Shorts?
 
-*Updated 4 November 2026*
+*Updated 5 December 2026*
 
 **Partly. YouTube's Shorts feed limit can be set to zero, which hides the Shorts shelf on Home, but for adults it's a limit you can dismiss, and Shorts still play from links and elsewhere in the app.** To remove Shorts everywhere in YouTube on iPhone and keep search and subscriptions, use StillTabs, which is free.
 
@@ -30,16 +30,17 @@ It has two limits of its own. **For adults it's soft**: when you reach it, YouTu
 
 ## YouTube's limit vs StillTabs
 
-|   | Shorts feed limit at zero | StillTabs Standard | StillTabs Strict |
-|---|---|---|---|
-| Shorts shelf on Home | Hidden | Gone | Gone |
-| Shorts tab | Reports vary | Gone | Gone |
-| Endless Shorts scrolling | Stops at the limit, dismissable | Blocked | Blocked |
-| Shorts in search and on channels | Reportedly still there | Still there | Gone |
-| Shorts links | Play | Play | Open the homepage instead |
-| Can be dismissed in the moment | Yes, for adults | No prompt | No prompt |
-| Autoplaying previews | Still play | Gone | Gone |
-| Price | Free | Free | Free |
+|   | Shorts feed limit at zero | StillTabs Standard | StillTabs Strict | StillTabs Blackout |
+|---|---|---|---|---|
+| Home feed | Recommendations stay | Stays, without Shorts | Opens on your subscriptions | Hidden; opens on search |
+| Shorts shelf on Home | Hidden | Gone | Gone | Gone |
+| Shorts tab | Reports vary | Gone | Gone | Gone |
+| Endless Shorts scrolling | Stops at the limit, dismissable | Blocked | Blocked | Blocked |
+| Shorts in search and on channels | Reportedly still there | Still there | Gone | Gone |
+| Shorts links | Play | Play | Open the homepage instead | Open the homepage instead |
+| Can be dismissed in the moment | Yes, for adults | No prompt | No prompt | No prompt |
+| Autoplaying previews | Still play | Gone | Gone | Gone |
+| Price | Free | Free | Free | Free |
 
 ## What people tell us about StillTabs
 
@@ -67,7 +68,7 @@ It has two limits of its own. **For adults it's soft**: when you reach it, YouTu
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 4 November 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. YouTube Help: Shorts feed limit: https://support.google.com/youtube/answer/16671528?hl=en
 2. Tubefilter: the Shorts limit at zero, 16 April 2026: https://www.tubefilter.com/2026/04/16/youtube-take-a-break-shorts-feed-time-limit/amp/
