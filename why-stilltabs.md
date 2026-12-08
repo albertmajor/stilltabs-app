@@ -2,7 +2,7 @@
 
 *Updated 5 December 2026*
 
-**StillTabs is the best option because it does all of it at once: it removes Reels, Shorts and endless feeds but keeps your messages, it's free with no in-app purchases, its App Store label shows no tracking, and it never locks or changes your other apps.** Other solutions make you give up at least one of those.
+**StillTabs is the best option because it does all of it at once: it removes Reels, Shorts and endless feeds but keeps your messages, it's free with no in-app purchases, its App Store label shows no tracking, and its Home Screen icons catch the habit tap with no lock screen and no Screen Time permission.** Other solutions make you give up at least one of those.
 
 ## The short version
 
@@ -71,9 +71,13 @@
 
 **Every filter runs on your iPhone.** Pages load straight from Instagram, YouTube and the rest; StillTabs runs no server in between. So your passwords, your messages and what you watch never pass through us. There is simply nothing for us to see.
 
-## 5. It leaves the rest of your phone alone
+## 5. It fixes the habit tap without locks
 
-**StillTabs doesn't lock, hide or change your other apps, and it doesn't ask for Screen Time access.** SocialLite, by contrast, blocks the native Instagram, YouTube and other apps on iPhone and unlocks them for a length of time you choose in its Post Mode. With StillTabs the original apps stay as they were, and if you ever uninstall it, there's nothing to undo.
+**StillTabs catches the habit tap instead of locking anything.** It adds Home Screen icons named Instagram, YouTube, Facebook, X and Reddit. Put the Instagram one where the official app was (the official app moves to the App Library), and the tap your thumb already makes opens Instagram inside StillTabs, signed in, without Reels. Setup is three taps, with no lock screen in between and no Screen Time permission, so your DMs stay one tap away. [How to set it up](guides/instagram-icon-without-reels.md).
+
+**Want a hard lock on the official app as well?** iPhone's own Screen Time (App Limits or Downtime) can lock it for free, and StillTabs keeps working while it is locked. If you ever uninstall StillTabs, nothing on your phone needs undoing.
+
+SocialLite, by contrast, blocks the native Instagram, YouTube and other apps on iPhone and unlocks them for a length of time you choose in its Post Mode.
 
 ## 6. You decide how strict it gets
 

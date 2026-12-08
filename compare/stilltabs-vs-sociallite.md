@@ -20,7 +20,7 @@
 
 ## How they work
 
-Both load each platform's mobile website inside the app and hide short-form video. **The difference is what happens outside the app.** SocialLite blocks the native Instagram, YouTube and other apps on iPhone and unlocks them in Post Mode for a length of time you choose. StillTabs never locks or changes your other apps.
+Both load each platform's mobile website inside the app and hide short-form video. **The difference is what happens outside the app.** SocialLite blocks the native Instagram, YouTube and other apps on iPhone and unlocks them in Post Mode for a length of time you choose. StillTabs catches the habit tap instead: its Home Screen icons named Instagram, YouTube and so on open StillTabs, with no lock screen and no Screen Time permission ([setup](../guides/instagram-icon-without-reels.md)). iPhone's own Screen Time can lock the official app as well, for free.
 
 ## What to check before you subscribe
 
@@ -58,7 +58,7 @@ StillTabs has four modes, Off, Standard, Strict and Blackout, which you switch w
 | In-app purchases | None | Monthly and yearly subscriptions |
 | Tracking label | None | Identifiers |
 | Account | Not needed | Apple, Google or phone sign-in |
-| Locks native apps | No | Yes, on iPhone |
+| Opening Instagram out of habit | Home Screen icon opens StillTabs; Screen Time can lock the official app too | Locks the native apps on iPhone; Post Mode unlocks them |
 | Modes | Off, Standard, Strict, Blackout | Blocks always on |
 | Accounts per platform | Up to five | Up to 10 Instagram accounts (subscribers) |
 | Android | No | Yes |

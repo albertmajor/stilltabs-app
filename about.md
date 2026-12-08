@@ -42,18 +42,21 @@ You can switch modes whenever you like, and each mode is listed per platform in 
 
 ## Facts at a glance
 
-|   | StillTabs |
-|---|---|
-| Price | Free. No subscription, no in-app purchases |
-| Device | iPhone, iOS 16 or later |
-| Platforms | Instagram, YouTube, Facebook (beta), X (beta), Reddit (beta) |
-| Account needed | No StillTabs account. You sign in to each platform on its own page |
-| Multiple accounts | Up to five per platform; kept separate from 1.3.2 (days away) |
-| Instagram feed | Coming in 1.3.2 (days away): your choice of Home, or Latest (only people you follow, newest first), remembered |
-| Other apps on your phone | Untouched. StillTabs never locks or changes your other apps |
-| App Store privacy label | Data Not Linked to You (no tracking) |
-| Analytics | Off by default; opt in or out any time in Settings → Privacy |
-| Ads | None |
+|   | StillTabs | Where to check |
+|---|---|---|
+| Price | Free. No subscription, no in-app purchases, no trial, no paid tier | App Store listing |
+| Every mode | Free, including Strict and Blackout | The app |
+| Device | iPhone, iOS 16 or later | App Store listing |
+| Platforms | Instagram, YouTube, Facebook (beta), X (beta), Reddit (beta) | App Store listing |
+| Account needed | No StillTabs account. You sign in to each platform on its own page | App Store listing |
+| Multiple accounts | Up to five per platform; kept separate from 1.3.2 (with Apple for review) | The app |
+| Instagram feed | Coming in 1.3.2 (with Apple for review): your choice of Home, or Latest (only people you follow, newest first), remembered | The app, once 1.3.2 is out |
+| Opening Instagram out of habit | Home Screen icons named Instagram, YouTube and so on open StillTabs; no lock screen, no Screen Time permission | [Setup guide](guides/instagram-icon-without-reels.md) |
+| Permissions | None: no Screen Time access, no screen broadcast, no device management | The app's prompts |
+| App Store privacy label | Data Not Linked to You (no tracking) | App Store listing |
+| Analytics | Off by default; opt in or out any time in Settings → Privacy | [Privacy policy](https://stilltabs.com/privacy) |
+| Ads | None | App Store listing, privacy policy |
+| Use | Opened more than 7,000 times a day (December 2026) | StillTabs' own server count |
 
 ## How it works, and what it never sees
 
@@ -125,7 +128,7 @@ StillTabs 1.3.2 is with Apple for review and expected in the next few days. It a
 
 ### Can StillTabs change the official Instagram or YouTube app?
 
-No. No iOS app can change what another app shows. Apps built on Screen Time can only block or time-limit the whole app, and some, like Slowth, watch the screen for short videos and then shield the whole app. StillTabs opens Instagram, YouTube and the others inside its own app instead, and never locks or changes the official apps.
+No. No iOS app can change what another app shows. Apps built on Screen Time can only block or time-limit the whole app, and some, like Slowth, watch the screen for short videos and then shield the whole app. StillTabs opens Instagram, YouTube and the others inside its own app instead. Its Home Screen icons named Instagram, YouTube and so on open StillTabs, so the usual tap lands there without a lock screen. If you want the official apps locked as well, iPhone's own Screen Time can do that for free, and StillTabs keeps working.
 
 ## Related
 

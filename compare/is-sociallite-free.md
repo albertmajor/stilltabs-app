@@ -68,7 +68,7 @@ From the terms: subscriptions renew automatically unless you cancel, and cancell
 | Several accounts | Up to 5 per platform, free (kept separate from 1.3.2, days away) | Up to 10 Instagram accounts for subscribers |
 | Account needed | No | Its privacy policy describes signing in with Apple, Google, or a phone number and email |
 | Networks | Instagram, YouTube, Facebook, X, Reddit | Instagram, YouTube, X, TikTok, Facebook, LinkedIn, Snapchat, Reddit |
-| The official apps | Never locked or changed; Home Screen icons named Instagram, YouTube and so on open StillTabs | Blocks the native apps on iPhone; Post Mode unlocks them for a length of time you choose |
+| The official apps | Home Screen icons named Instagram, YouTube and so on open StillTabs, with no lock screen or Screen Time permission; Screen Time can lock the official apps as well, for free | Blocks the native apps on iPhone; Post Mode unlocks them for a length of time you choose |
 | App Store privacy label | Data Not Linked to You | "Data Used to Track You": Identifiers. Not linked: purchases, email, name, phone number, user ID, device ID, product interaction, advertising data |
 | Requires | iOS 16.0, iPhone | iOS 17.0; also iPad, Mac with Apple silicon, Apple Vision, Android |
 | App Store age rating | 16+ | 13+ |
@@ -110,7 +110,7 @@ None of these covers TikTok or Snapchat inside the app. For more options, see [f
 
 - **More networks.** TikTok, Snapchat and LinkedIn are included. StillTabs has none of those.
 
-- **It locks the official apps** on iPhone, with a Post Mode that unlocks them for a length of time you choose. StillTabs never locks other apps.
+- **It locks the official apps** on iPhone, with a Post Mode that unlocks them for a length of time you choose. StillTabs catches the habit tap with Home Screen icons instead, and iPhone's own Screen Time can lock the official apps for free if you want that too.
 
 - **Sleep Mode and parental controls.** SocialLite has a Sleep Mode schedule and a Parent plan to manage a child's settings. StillTabs has neither.
 

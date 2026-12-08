@@ -2,7 +2,7 @@
 
 *Updated 5 December 2026*
 
-**The closest free alternative to SocialLite is StillTabs.** Both show Instagram, YouTube and other platforms without Reels and Shorts. StillTabs is free with no in-app purchases, has no "Data Used to Track You" App Store label, and doesn't lock your native apps. Since 16 November 2026, new SocialLite users need a subscription (its terms), up to $9.99 a month or $47.90 a year, and its label lists Identifiers as data used to track you.
+**The closest free alternative to SocialLite is StillTabs.** Both show Instagram, YouTube and other platforms without Reels and Shorts. StillTabs is free with no in-app purchases, has no "Data Used to Track You" App Store label, and handles the habit tap without a lock: its Home Screen icon named Instagram opens Instagram inside StillTabs. Since 16 November 2026, new SocialLite users need a subscription (its terms), up to $9.99 a month or $47.90 a year, and its label lists Identifiers as data used to track you.
 
 ## StillTabs vs SocialLite at a glance
 
@@ -12,7 +12,7 @@
 | Refunds | Nothing to refund | App Store purchases through Apple; website purchases "reviewed individually" at its discretion |
 | App Store privacy label | Data Not Linked to You. Nothing used to track you | **Data Used to Track You: Identifiers**; plus Purchases, Contact Info, Identifiers, Usage Data not linked to you |
 | Account | None | Sign in with Apple, Google or phone number |
-| Your other apps | Untouched | Blocks the native Instagram, YouTube and other apps on iPhone; "Post Mode" unlocks them for a length of time you choose |
+| Opening Instagram out of habit | Home Screen icon named Instagram opens StillTabs, no lock screen, no Screen Time permission. Screen Time can lock the official app as well, for free | Blocks the native Instagram, YouTube and other apps on iPhone; "Post Mode" unlocks them for a length of time you choose |
 | Choose what is hidden | Four modes per platform, switch any time | Terms: Reels, Shorts and Explore blocks "cannot be disabled on any plan" |
 | Platforms | Instagram, YouTube; Facebook, X and Reddit in beta | Instagram, YouTube; its FAQ lists TikTok, Snapchat, LinkedIn, X and Facebook as "still in beta" |
 | Android | No | Yes |
@@ -59,9 +59,13 @@ SocialLite's own pages and its App Store listing don't say the same thing about 
 
 **SocialLite's website loads the Meta Pixel, a Google Ads tag and the Snapchat Pixel for every visitor, with its cookie banner switched off since 7 October 2026, according to its own consent script.** The disabled banner says "Nothing is tracked unless you accept"; when it is on, the script records your page views before you choose and sends them to Meta and Google if you accept later. We checked on 5 December 2026 from the Netherlands. stilltabs.com loads no third-party requests at all. [What 17 Reels blocker websites load](reels-blocker-website-trackers.md).
 
-## StillTabs leaves your other apps alone
+## Opening Instagram out of habit, without a lock
 
-On iPhone, SocialLite "blocks the original Instagram, YouTube, TikTok, and other apps on your phone" and lets you back in through Post Mode, for a length of time you choose. **StillTabs doesn't touch your other apps and doesn't ask for Screen Time access.** If you want to post a Reel or use a feature StillTabs doesn't cover, the platform's own app is still there, unchanged. If you uninstall StillTabs, nothing on your phone needs undoing.
+On iPhone, SocialLite "blocks the original Instagram, YouTube, TikTok, and other apps on your phone" and lets you back in through Post Mode, for a length of time you choose.
+
+**StillTabs catches the habit tap instead of locking anything.** It adds Home Screen icons named Instagram, YouTube, Facebook, X and Reddit. Put the Instagram one where the official app was (the official app moves to the App Library), and the tap your thumb already makes opens Instagram inside StillTabs, signed in, without Reels. Setup is three taps, with no lock screen in between and no Screen Time permission, so your DMs stay one tap away. [How to set it up](../guides/instagram-icon-without-reels.md).
+
+**Want a hard lock on the official app as well?** iPhone's own Screen Time (App Limits or Downtime) can lock it for free, and StillTabs keeps working while it is locked. If you ever uninstall StillTabs, nothing on your phone needs undoing.
 
 ## How it feels to use
 
