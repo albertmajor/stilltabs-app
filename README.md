@@ -6,6 +6,8 @@
 
 **[Download StillTabs on the App Store](https://apps.apple.com/app/id6761367777)** · [stilltabs.com](https://stilltabs.com) · [Compare 19 Reels blockers](compare/README.md) · [Why StillTabs](why-stilltabs.md)
 
+**On stilltabs.com:** [What is StillTabs?](https://stilltabs.com/about) · [19 Reels blockers compared](https://stilltabs.com/compare/) · [Free SocialLite alternative](https://stilltabs.com/compare/sociallite-alternative) · [Best free Reels blocker, no subscription](https://stilltabs.com/compare/best-free-reels-blocker-no-subscription) · [Turn off Instagram Reels](https://stilltabs.com/guides/turn-off-instagram-reels) · [Turn off YouTube Shorts](https://stilltabs.com/guides/turn-off-youtube-shorts) · [Instagram icon without Reels](https://stilltabs.com/guides/instagram-icon-without-reels)
+
 <p>
 <img src="https://stilltabs.com/img/screenshots/stilltabs-instagram-without-reels.jpg" width="200" alt="StillTabs showing Instagram without Reels: your feed, stories and DMs stay">
 <img src="https://stilltabs.com/img/screenshots/stilltabs-launcher.jpg" width="200" alt="The StillTabs launcher with a tile for Instagram, YouTube, Reddit, Facebook and X">
