@@ -1,6 +1,6 @@
 # The free Scroll Less alternative: StillTabs
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **The closest free alternative to Scroll Less is StillTabs.** Scroll Less leaves the Reels and Shorts tabs in the official apps and covers the app with a block screen when it spots one, which only works while an iOS screen broadcast is running, and it sells Premium from $4.99 to $49.99. StillTabs shows Instagram and YouTube with Reels, Shorts, Explore and suggested posts taken out, so there is nothing to tap and nothing to be thrown out of. It is free, with no in-app purchases and no broadcast.
 
@@ -48,9 +48,15 @@ StillTabs opens Instagram and YouTube inside its own app with the addictive part
 
 Scroll Less has a second mode, Hide, where you open Instagram, YouTube or Reddit inside Scroll Less and the feeds are hidden with no broadcast and no block screen. Its own blog describes this as the same approach StillTabs takes. If that is the mode you would end up using, StillTabs is built around it from the start, and all of it is free.
 
-## Is there any reason to stay with Scroll Less?
+## What StillTabs doesn't do (yet)
 
-One: you want to stay in the official Instagram and YouTube apps, and you accept the screen broadcast and the block screen that come with that. StillTabs doesn't work inside the official apps. The full comparison is in [StillTabs vs Scroll Less](stilltabs-vs-scroll-less.md).
+- It doesn't work inside the official Instagram and YouTube apps; it shows them inside its own app. A Home Screen icon named Instagram opens StillTabs, so you don't need to open the official app.
+
+- It doesn't lock the official apps itself. iPhone's own Screen Time can lock the official Instagram app, and StillTabs keeps working, so your messages stay reachable.
+
+- It is iPhone only, and it doesn't cover TikTok, Snapchat or Threads.
+
+The full comparison is in [StillTabs vs Scroll Less](stilltabs-vs-scroll-less.md).
 
 ## What people tell us about StillTabs
 
@@ -74,7 +80,7 @@ One: you want to stay in the official Instagram and YouTube apps, and you accept
 
 ### What is the best free alternative to Scroll Less?
 
-StillTabs. It shows Instagram and YouTube with Reels, Shorts, Explore and suggested posts taken out and keeps your DMs, with no screen broadcast and no in-app purchases. FeedOff and Nope are also free to download with no in-app purchases listed, and each works differently.
+StillTabs. It shows Instagram and YouTube with Reels, Shorts, Explore and suggested posts taken out and keeps your DMs, with no screen broadcast and no in-app purchases.
 
 ### Is there a Reels blocker without a screen broadcast?
 
@@ -95,21 +101,21 @@ The makers of StillTabs. The facts about Scroll Less come from its US App Store 
 ## Related
 
 - [StillTabs vs Scroll Less: blocking Reels inside the Instagram app, or around it](stilltabs-vs-scroll-less.md)
-- [StillTabs alternatives: when another app fits better](stilltabs-alternatives.md)
+- [Looking for a StillTabs alternative? What it does and doesn't do](stilltabs-alternatives.md)
 - [Best apps to block Reels and Shorts on iPhone (2026)](README.md)
 - [How to block Reels and Shorts on iPhone (free, and you keep your DMs)](../guides/block-reels-and-shorts-iphone.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
-2. Scroll Less on the US App Store (in-app purchases, iOS minimum, version history): https://apps.apple.com/us/app/id6741134096
-3. Scroll Less App Store lookup (price, ratings, version): https://itunes.apple.com/lookup?id=6741134096&country=us
-4. Scroll Less privacy policy: https://scroll-less.com/privacy/
-5. Scroll Less US App Store reviews, most recent first: https://itunes.apple.com/us/rss/customerreviews/id=6741134096/sortBy=mostRecent/json
-6. Scroll Less website (how the Blocker works, FAQ): https://scroll-less.com/
-7. Scroll Less blog: "StillTabs Alternative for iPhone" (23 November 2026): https://scroll-less.com/blog/stilltabs-alternative-iphone/
+2. Scroll Less on the US App Store (in-app purchases, iOS minimum, version history)
+3. Scroll Less App Store lookup (price, ratings, version)
+4. Scroll Less privacy policy
+5. Scroll Less US App Store reviews, most recent first (App Store review feed, read 5 December 2026)
+6. Scroll Less website (how the Blocker works, FAQ)
+7. Scroll Less blog: "StillTabs Alternative for iPhone" (23 November 2026)
 
 ---
 

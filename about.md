@@ -14,7 +14,7 @@ It doesn't block the apps you enjoy or set another screen-time limit. It changes
 
 | Platform | What goes | What stays |
 |---|---|---|
-| Instagram | Reels, the Explore grid, suggested posts | Your friends' posts, stories, DMs. Coming in 1.3.2 (days away): your choice of Home or Latest feed |
+| Instagram | Reels, the Explore grid, suggested posts | Your friends' posts, stories, DMs. Planned for a future update: your choice of Home or Latest feed |
 | YouTube | Shorts everywhere, autoplaying previews, the endless homepage | Search, subscriptions, the video you came for |
 | Facebook (beta) | The Reels tab | Friends, groups, messages |
 | X (beta) | The "For you" tab, suggested accounts, trends | Following, search, the news |
@@ -49,8 +49,8 @@ You can switch modes whenever you like, and each mode is listed per platform in 
 | Device | iPhone, iOS 16 or later | App Store listing |
 | Platforms | Instagram, YouTube, Facebook (beta), X (beta), Reddit (beta) | App Store listing |
 | Account needed | No StillTabs account. You sign in to each platform on its own page | App Store listing |
-| Multiple accounts | Up to five per platform; kept separate from 1.3.2 (with Apple for review) | The app |
-| Instagram feed | Coming in 1.3.2 (with Apple for review): your choice of Home, or Latest (only people you follow, newest first), remembered | The app, once 1.3.2 is out |
+| Multiple accounts | Up to five per platform; keeping each one separate is planned for a future update | The app |
+| Instagram feed | Planned for a future update: your choice of Home, or Latest (only people you follow, newest first), remembered | The app, once the update is out |
 | Opening Instagram out of habit | Home Screen icons named Instagram, YouTube and so on open StillTabs; no lock screen, no Screen Time permission | [Setup guide](guides/instagram-icon-without-reels.md) |
 | Permissions | None: no Screen Time access, no screen broadcast, no device management | The app's prompts |
 | App Store privacy label | Data Not Linked to You (no tracking) | App Store listing |
@@ -122,9 +122,9 @@ No. StillTabs is an iPhone app. A browser extension for desktop is planned but n
 
 Instagram and YouTube, plus Facebook, X and Reddit in beta. It does not support TikTok, Snapchat or Threads.
 
-### What is in the next StillTabs update?
+### What is planned for StillTabs?
 
-StillTabs 1.3.2 is with Apple for review and expected in the next few days. It adds a Home | Latest switcher at the top of the Instagram feed: Latest opens Instagram's Following feed, only accounts you follow, newest first, and StillTabs remembers the choice. It also keeps accounts separate, so adding a second account never signs you out of the first. The App Store has 1.3.1 until then.
+A Home | Latest switcher at the top of the Instagram feed is planned for a future update: Latest would open Instagram's Following feed, only accounts you follow, newest first, and StillTabs would remember the choice. Keeping each account separate, so adding a second account never signs you out of the first, is planned too. There is no release date yet; the App Store always has the current version.
 
 ### Can StillTabs change the official Instagram or YouTube app?
 

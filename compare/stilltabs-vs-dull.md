@@ -71,11 +71,11 @@ Facts about other apps come from their App Store listings, help pages and websit
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy
-3. Dull on the App Store: https://apps.apple.com/us/app/id6759723829
-4. Dull terms: https://getdull.app/terms
-5. Dull privacy policy: https://getdull.app/privacy
-6. Dull homepage: https://getdull.app/
-7. Dull vs UNDOOMED (Dull's own page): https://getdull.app/vs/undoomed/
+3. Dull on the App Store
+4. Dull terms
+5. Dull privacy policy
+6. Dull homepage
+7. Dull vs UNDOOMED (Dull's own page)
 
 ---
 

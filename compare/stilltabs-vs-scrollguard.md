@@ -1,6 +1,6 @@
 # StillTabs vs ScrollGuard
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **ScrollGuard is a Safari extension for social websites; StillTabs is a free app that gives Instagram, YouTube, Facebook, X and Reddit a calm home without Reels or Shorts.** ScrollGuard's free version is limited to "a limited number of filters", with Pro from $3.99 to $59.99.
 
@@ -11,7 +11,7 @@
 | Where it works | Its own app | Safari, on the websites; its website also describes web app versions of seven networks on iPhone |
 | Price | Free, everything included | Free version with "a limited number of filters"; Pro $3.99 to $59.99 |
 | Strictest settings | Free: Strict hides home feeds, Blackout leaves only DMs and search | Free version has "a limited number of filters" |
-| Separate accounts per platform | Up to five (kept separate from 1.3.2, days away) | Whatever Safari is signed in to |
+| Separate accounts per platform | Up to five | Whatever Safari is signed in to |
 | Launcher, screen-time tiles, widget | Yes | No |
 
 ## What to check before you subscribe
@@ -47,13 +47,13 @@
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
-2. ScrollGuard on the App Store: https://apps.apple.com/us/app/id6754183872
-3. ScrollGuard llms.txt: https://scrollguard.app/llms.txt
-4. ScrollGuard terms: https://scrollguard.app/terms
-5. ScrollGuard privacy policy: https://scrollguard.app/privacy-policy
+2. ScrollGuard on the App Store
+3. ScrollGuard llms.txt
+4. ScrollGuard terms
+5. ScrollGuard privacy policy
 
 ---
 

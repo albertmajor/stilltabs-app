@@ -1,6 +1,6 @@
 # StillTabs vs one sec
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **one sec makes you pause before opening Instagram; StillTabs removes Reels once you're inside.** A pause helps with opening an app on autopilot, but once you're in, Reels are all there. StillTabs takes them out and keeps your DMs, for free. one sec pro is listed at $6.99 a month, $19.99 a year or $99.99 lifetime.
 
@@ -28,9 +28,9 @@ To be fair, one sec's privacy practices are clean: its App Store label shows no 
 
 Review counts: the most recent written reviews in Apple's public US review feed (up to 500 per app), every 1–2 star review read and sorted by topic on 5 December 2026; a review counts as about payment when payment is one of its main complaints. They are what users wrote, not verified facts.
 
-## Which one fits
+## The difference in practice
 
-If your problem is opening apps without meaning to, a pause helps. **If your problem is what happens after you open them** (one message turns into forty minutes of Reels), you need the Reels gone, and that's what StillTabs does.
+A pause works on the moment you open an app; once you're in, the app is unchanged. **The usual problem is what happens after you open it** (one message turns into forty minutes of Reels), and that needs the Reels gone, which is what StillTabs does. For the tap itself, StillTabs' Home Screen icons named Instagram, YouTube and so on open StillTabs directly, with no pause and no Screen Time permission ([setup](../guides/instagram-icon-without-reels.md)).
 
 ## What people tell us about StillTabs
 
@@ -58,11 +58,11 @@ If your problem is opening apps without meaning to, a pause helps. **If your pro
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
-2. one sec on the App Store: https://apps.apple.com/us/app/id1532875441
-3. one sec blog: locking the Screen Time permission: https://one-sec.app/blog/lock-screen-time-permission/
+2. one sec on the App Store
+3. one sec blog: locking the Screen Time permission
 
 ---
 

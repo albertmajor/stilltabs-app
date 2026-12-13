@@ -51,9 +51,9 @@
 Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
-2. Jomo on the App Store: https://apps.apple.com/us/app/id1609960918
-3. Jomo terms of use: https://getjomo.notion.site/Terms-of-Use-fb74fe39233b468f937707aeb2020bc2
-4. Jomo privacy policy: https://getjomo.notion.site/Privacy-Policy-7265a825c9fe4b289229cec614a169fd
+2. Jomo on the App Store
+3. Jomo terms of use
+4. Jomo privacy policy
 
 ---
 

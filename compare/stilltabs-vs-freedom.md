@@ -57,10 +57,10 @@ Review counts: the most recent written reviews in Apple's public US review feed 
 Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
-2. Freedom on the App Store: https://apps.apple.com/us/app/id1269788228
-3. Freedom terms: https://freedom.to/terms
-4. Freedom privacy policy: https://freedom.to/privacy
-5. Freedom help: Screen Time permissions and blocks: https://support.freedom.to/en/articles/15949415
+2. Freedom on the App Store
+3. Freedom terms
+4. Freedom privacy policy
+5. Freedom help: Screen Time permissions and blocks
 6. Freedom on Trustpilot: https://www.trustpilot.com/review/freedom.to
 
 ---

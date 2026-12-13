@@ -96,35 +96,35 @@ Facts about other apps come from their App Store listings, help pages and websit
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy
-3. SHIFT pricing: https://shiftyourphone.com/pricing/
-4. SHIFT terms and conditions: https://shiftyourphone.com/terms-and-conditions/
-5. SocialLite on the App Store (in-app purchases, privacy label): https://apps.apple.com/us/app/id6757661674
-6. SocialLite terms (renewal, refunds): https://sociallite.app/terms/
-7. Dull on the App Store: https://apps.apple.com/us/app/id6759723829
-8. Dull terms: https://getdull.app/terms
-9. Dull privacy policy: https://getdull.app/privacy
-10. Opal on the App Store: https://apps.apple.com/us/app/id1497465230
-11. Opal terms, privacy and refund page: https://opalapp.com/terms
-12. Clearspace on the App Store: https://apps.apple.com/us/app/id1572515807
-13. Clearspace privacy policy: https://getclearspace.notion.site/Privacy-Policy-1d2959a3b6a14791aff5874704623820
-14. Jomo on the App Store: https://apps.apple.com/us/app/id1609960918
-15. Jomo terms of use: https://getjomo.notion.site/Terms-of-Use-fb74fe39233b468f937707aeb2020bc2
-16. Jomo privacy policy: https://getjomo.notion.site/Privacy-Policy-7265a825c9fe4b289229cec614a169fd
-17. Freedom on the App Store: https://apps.apple.com/us/app/id1269788228
-18. Freedom terms: https://freedom.to/terms
-19. Freedom privacy policy: https://freedom.to/privacy
-20. AppBlock on the App Store: https://apps.apple.com/us/app/id1515753232
-21. AppBlock privacy policy (App Store): https://appblock.app/privacy-policy-app-store/
-22. Stillfeed on the App Store: https://apps.apple.com/us/app/id6792934511
-23. Stillfeed privacy policy: https://stillfeed.pro/privacy/
-24. minulo on the App Store: https://apps.apple.com/us/app/id6809352229
-25. minulo privacy policy: https://minulo.app/privacy.html
-26. SocialFocus on the App Store: https://apps.apple.com/us/app/id1661093205
-27. SocialFocus terms: https://socialfocus.app/tos/
-28. one sec on the App Store: https://apps.apple.com/us/app/id1532875441
-29. Brick: https://getbrick.com/
-30. Brick terms of service: https://getbrick.com/policies/terms-of-service
-31. BlockSite terms: https://blocksite.co/terms/
+3. SHIFT pricing
+4. SHIFT terms and conditions
+5. SocialLite on the App Store (in-app purchases, privacy label)
+6. SocialLite terms (renewal, refunds)
+7. Dull on the App Store
+8. Dull terms
+9. Dull privacy policy
+10. Opal on the App Store
+11. Opal terms, privacy and refund page
+12. Clearspace on the App Store
+13. Clearspace privacy policy
+14. Jomo on the App Store
+15. Jomo terms of use
+16. Jomo privacy policy
+17. Freedom on the App Store
+18. Freedom terms
+19. Freedom privacy policy
+20. AppBlock on the App Store
+21. AppBlock privacy policy (App Store)
+22. Stillfeed on the App Store
+23. Stillfeed privacy policy
+24. minulo on the App Store
+25. minulo privacy policy
+26. SocialFocus on the App Store
+27. SocialFocus terms
+28. one sec on the App Store
+29. Brick
+30. Brick terms of service
+31. BlockSite terms
 
 ---
 

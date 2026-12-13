@@ -51,9 +51,9 @@
 Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
-2. BlockSite on the App Store: https://apps.apple.com/us/app/id1474967653
-3. BlockSite terms: https://blocksite.co/terms/
-4. BlockSite privacy policy: https://blocksite.co/privacy-app-and-web/
+2. BlockSite on the App Store
+3. BlockSite terms
+4. BlockSite privacy policy
 5. CSO Online, 16 February 2026: Chrome extensions sending browsing history: https://www.csoonline.com/article/4132712/leaky-chrome-extensions-with-37m-installs-caught-shipping-your-browsing-history.html
 
 ---

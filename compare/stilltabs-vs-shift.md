@@ -1,6 +1,6 @@
 # StillTabs vs SHIFT
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **SHIFT locks whole apps from a computer; StillTabs removes just Reels, Shorts and endless feeds, and keeps your messages.** StillTabs is free and installs like any app. SHIFT costs $149 once for one device (up to $399 for five), needs a Mac or PC and a USB cable, and puts your iPhone into supervised mode, the kind of management companies use for work phones.
 
@@ -31,9 +31,9 @@
 
 - **A "lifetime" licence** can be terminated "at any time, with or without cause", per its terms, which also send disputes to binding arbitration.
 
-## When SHIFT may suit you better
+## What StillTabs doesn't do (yet)
 
-If you want a phone where social apps simply can't be opened during set hours, and you have a computer to manage it from, SHIFT is built for that. If you want to keep using Instagram and YouTube without Reels and Shorts, StillTabs does it for free, in two minutes, with nothing to plug in.
+StillTabs doesn't lock whole apps or your phone on a schedule. It keeps Instagram and YouTube usable without Reels and Shorts, for free, with nothing to plug in. If you also want the official Instagram app locked at set hours, iPhone's own Screen Time can do that, and StillTabs keeps working, so your messages stay reachable. StillTabs is iPhone only, and it doesn't cover TikTok, Snapchat or Threads.
 
 ## What people tell us about StillTabs
 
@@ -61,17 +61,17 @@ If you want a phone where social apps simply can't be opened during set hours, a
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. Apple: about device supervision: https://support.apple.com/guide/deployment/about-device-supervision-dep1d89f0bff/web
-3. SHIFT homepage: https://shiftyourphone.com/
-4. SHIFT pricing: https://shiftyourphone.com/pricing/
-5. SHIFT support and setup: https://shiftyourphone.com/support/
-6. SHIFT terms and conditions: https://shiftyourphone.com/terms-and-conditions/
-7. SHIFT privacy policy: https://shiftyourphone.com/privacy-policy/
-8. SHIFT: how to block YouTube Shorts: https://shiftyourphone.com/blog/block-youtube-shorts/
-9. SHIFT: how to block Instagram: https://shiftyourphone.com/blog/block-instagram-iphone-android/
+3. SHIFT homepage
+4. SHIFT pricing
+5. SHIFT support and setup
+6. SHIFT terms and conditions
+7. SHIFT privacy policy
+8. SHIFT: how to block YouTube Shorts
+9. SHIFT: how to block Instagram
 
 ---
 

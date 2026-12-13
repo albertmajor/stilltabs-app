@@ -1,6 +1,6 @@
 # How much does SocialLite cost in 2026?
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **SocialLite gives $9.99 a month or $29.99 a year as its reference prices, and the US App Store lists plans from $6.99 to $9.99 a month and $19.99 to $47.90 a year. New users can't use it without a subscription.** StillTabs is free, with nothing to buy: no subscription, no trial and no in-app purchases. It removes Reels, Shorts and Explore from Instagram and YouTube on iPhone, and every mode is included, so it's the pick we recommend if you don't want to pay.
 
@@ -12,7 +12,7 @@ The same page says the actual price, currency, billing period and any offer "dep
 
 ## What the US App Store lists
 
-The US App Store page shows ten in-app purchases (Apple shows at most ten). The prices are:
+On 12 December 2026 the US App Store page showed ten in-app purchases (Apple shows at most ten). The prices are:
 
 - **Monthly:** $6.99 or $9.99 ("SocialLite Pro Monthly").
 
@@ -30,13 +30,13 @@ On trials, the pricing page, FAQ and terms all say: "A free trial is not guarant
 
 **Since 16 November 2026, new SocialLite users need a subscription, and its App Store reviews shifted with it.** Of SocialLite's 500 most recent US App Store reviews, all written between 20 November and 3 December 2026, 76 were 1 or 2 stars, against 35 of 500 in our 4 November sample. We read each of the 76: 42 were about the paywall, having no trial, or not finding a free version.
 
-Method: the 500 most recent written reviews in Apple's public US review feed, read and sorted by topic on 5 December 2026. Reviews are what users wrote, not verified facts. SocialLite's lifetime US average is still 4.7 from 19,790 ratings.
+Method: the 500 most recent written reviews in Apple's public US review feed, read and sorted by topic on 5 December 2026. Reviews are what users wrote, not verified facts. On 12 December 2026, SocialLite's lifetime US average was 4.7 from 20,172 ratings.
 
 ## Auto-renewal and refunds
 
 The terms say: "Subscriptions automatically renew unless cancelled." Cancelling stops the next renewal; it "does not itself request a refund", and your access continues until the end of the period you paid for. Refunds for App Store purchases go through Apple's process. Purchases on SocialLite's website are "reviewed individually" at its discretion, per its refund policy.
 
-## Side by side (checked 5 December 2026)
+## Side by side (checked 12 December 2026)
 
 |   | StillTabs | SocialLite |
 |---|---|---|
@@ -51,7 +51,7 @@ The terms say: "Subscriptions automatically renew unless cancelled." Cancelling 
 | Platforms | Instagram, YouTube, Facebook, X, Reddit | Instagram, YouTube, X, TikTok, Facebook, LinkedIn, Snapchat; TikTok, Snapchat, LinkedIn, X and Facebook in beta |
 | Requires | iOS 16.0 | iOS 17.0; also Android |
 
-*From each app's US App Store page and lookup data, plus SocialLite's pricing page, terms, FAQ and refund policy. Checked 5 December 2026.*
+*From each app's US App Store page and lookup data, plus SocialLite's pricing page, terms, FAQ and refund policy. Checked 12 December 2026.*
 
 ## How to cancel SocialLite on iPhone
 
@@ -81,9 +81,9 @@ There is no StillTabs account to create. SocialLite's own page says that if you 
 
 **Nothing.** StillTabs has no in-app purchases on the App Store, so there is no plan to pick, no trial that turns into a charge and nothing to renew or refund. All four modes, Off, Standard, Strict and Blackout, are free, as are up to five accounts per platform. StillTabs shows no ads of its own. It runs on your phone with no servers handling your feeds, which is how it stays free. [Why we made it free](../why-we-built-stilltabs.md).
 
-## When paying for SocialLite makes sense
+## Other differences
 
-SocialLite covers TikTok, Snapchat and LinkedIn, works on Android, iPad and Mac, locks the official apps and has a Sleep Mode schedule. StillTabs does none of those. If you mainly use Instagram and YouTube on iPhone, StillTabs does the job for free.
+SocialLite also lists TikTok, Snapchat and LinkedIn, runs on Android, iPad and Mac, locks the official apps and has a Sleep Mode schedule. StillTabs covers Instagram and YouTube, with Facebook, X and Reddit in beta, on iPhone, and doesn't lock other apps. For Instagram and YouTube on iPhone, StillTabs does the job for free.
 
 ## What people tell us about StillTabs
 
@@ -131,7 +131,7 @@ StillTabs is free with no in-app purchases. It shows Instagram, YouTube, Faceboo
 
 ### Who wrote this page?
 
-The makers of StillTabs. Every fact about SocialLite comes from its [pricing page](https://sociallite.app/pricing/), [terms](https://sociallite.app/terms/), [FAQ](https://sociallite.app/faq/) and [App Store page](https://apps.apple.com/us/app/id6757661674), checked 5 December 2026. If something changed, tell us and we will fix it.
+The makers of StillTabs. Every fact about SocialLite comes from its pricing page, terms, FAQ, refund policy and US App Store page, checked 12 December 2026 and listed under Sources. If something changed, tell us and we will fix it.
 
 ## Related
 
@@ -143,18 +143,18 @@ The makers of StillTabs. Every fact about SocialLite comes from its [pricing pag
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
-1. SocialLite US App Store reviews, most recent first (Apple's review feed): https://itunes.apple.com/us/rss/customerreviews/id=6757661674/sortby=mostrecent/json
+1. SocialLite US App Store reviews, most recent first (Apple's review feed)
 2. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 3. StillTabs privacy policy: https://stilltabs.com/privacy
-4. SocialLite pricing page (reference prices, trial): https://sociallite.app/pricing/
-5. SocialLite terms (subscription required, renewal, account): https://sociallite.app/terms/
-6. SocialLite FAQ (free tier, trial, beta platforms, Post Mode): https://sociallite.app/faq/
-7. SocialLite refund policy: https://sociallite.app/refundpolicy/
-8. SocialLite on the App Store (in-app purchases, privacy label): https://apps.apple.com/us/app/id6757661674
-9. SocialLite App Store lookup data (price, version, minimum iOS): https://itunes.apple.com/lookup?id=6757661674&country=us
-10. SocialLite, "Is SocialLite legit?": https://sociallite.app/is-sociallite-legit/
+4. SocialLite pricing page (reference prices, trial)
+5. SocialLite terms (subscription required, renewal, account)
+6. SocialLite FAQ (free tier, trial, beta platforms, Post Mode)
+7. SocialLite refund policy
+8. SocialLite on the App Store (in-app purchases, privacy label)
+9. SocialLite App Store lookup data (price, version, minimum iOS)
+10. SocialLite, "Is SocialLite legit?"
 11. Apple Support: Cancel a subscription from Apple: https://support.apple.com/en-us/118428
 
 ---

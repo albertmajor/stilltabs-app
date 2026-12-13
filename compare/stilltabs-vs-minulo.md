@@ -1,8 +1,8 @@
-# StillTabs vs minulo: which Reels blocker should you use?
+# StillTabs vs minulo: two Reels blockers compared
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
-**StillTabs and minulo work the same way: both open Instagram, YouTube and other networks inside their own app with Reels and Shorts removed, and both keep your DMs. The difference is the price and what comes with it: StillTabs is completely free with no in-app purchases, while minulo's Sleep mode, Work mode, Hard Mode, daily limit and blocks longer than two hours need Pro at $9.99 a month or $39.99 a year.** Pick StillTabs if you want everything free with analytics off by default; pick minulo if you need TikTok or Snapchat, or want the official apps locked with Screen Time.
+**StillTabs and minulo work the same way: both open Instagram, YouTube and other networks inside their own app with Reels and Shorts removed, and both keep your DMs. The difference is the price and what comes with it: StillTabs is completely free with no in-app purchases, while minulo's Sleep mode, Work mode, Hard Mode, daily limit and blocks longer than two hours need Pro at $9.99 a month or $39.99 a year.** StillTabs also keeps analytics off until you turn them on. minulo covers more networks, including TikTok and Snapchat, and locks the official apps with Screen Time.
 
 ## Side by side
 
@@ -43,19 +43,27 @@
 
 - **Several accounts, free.** Up to five accounts per platform; minulo's second account needs Pro.
 
-- **You choose the Instagram feed (coming in 1.3.2, days away).** StillTabs 1.3.2, now with Apple for review, adds a Home | Latest switcher: Latest is Instagram's Following feed, only people you follow, newest first, and StillTabs remembers it.
+## Differences
 
-## Where minulo is better
+- **Networks.** minulo lists 10, including TikTok, Threads, Snapchat, Pinterest and LinkedIn. StillTabs covers Instagram and YouTube, with Facebook, X and Reddit in beta.
 
-- **More networks.** TikTok, Threads, Snapchat, Pinterest and LinkedIn are covered; StillTabs has none of those.
+- **The official apps.** minulo locks them with Screen Time (Family Controls). StillTabs asks for no Screen Time access; its Home Screen icons open StillTabs instead.
 
-- **It can lock the official apps** with Screen Time, if you want a hard barrier.
+- **Scheduled modes and limits.** minulo's Sleep, Work and Hard Mode and its daily limit are part of Pro. StillTabs has no schedules or limits; it removes the feeds instead.
 
-- **Scheduled modes and limits**, if you're willing to pay for Pro.
+- **Languages and devices.** minulo is in 13 languages, with Android, a Mac app and browser extensions. StillTabs is an iPhone app in English.
 
-- **13 languages, a Mac app and browser extensions.** StillTabs is English and iPhone only for now.
+- **Ratings.** minulo has 20 US ratings averaging 4.5 since its September 2026 launch; StillTabs has 3 in the US, 31 across 16 country stores.
 
-- **More ratings so far** (20 in the US), and frequent updates since its September 2026 launch.
+## What StillTabs doesn't do (yet)
+
+- It is iPhone only, in English: no Android app, and the desktop browser extension isn't out yet.
+
+- It doesn't cover TikTok, Snapchat or Threads.
+
+- It doesn't lock the official apps itself. iPhone's own Screen Time can lock the official Instagram app, and StillTabs keeps working, so your messages stay reachable.
+
+- A choice between Instagram's Home and Latest (Following) feed is planned for a future update.
 
 ## What neither can do
 
@@ -91,7 +99,7 @@ Both keep DMs. StillTabs' Blackout mode, free, leaves only search, profiles and 
 
 ### Does StillTabs support TikTok like minulo?
 
-No. StillTabs covers Instagram and YouTube, with Facebook, X and Reddit in beta. If you need TikTok or Snapchat, minulo covers them.
+No. StillTabs covers Instagram and YouTube, with Facebook, X and Reddit in beta. It doesn't support TikTok, Snapchat or Threads.
 
 ### Which one collects less data?
 
@@ -99,7 +107,7 @@ Both labels say "Data Not Linked to You". StillTabs' analytics are off until you
 
 ### Who wrote this comparison?
 
-The makers of StillTabs. Every fact about minulo links to its App Store page, privacy policy or website, checked 5 December 2026. If something changed, tell us and we will fix it.
+The makers of StillTabs. Every fact about minulo comes from its App Store page, privacy policy or website, checked 5 December 2026. If something changed, tell us and we will fix it.
 
 ## Related
 
@@ -110,13 +118,13 @@ The makers of StillTabs. Every fact about minulo links to its App Store page, pr
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy
-3. minulo on the App Store: https://apps.apple.com/us/app/id6809352229
-4. minulo privacy policy: https://minulo.app/privacy.html
-5. minulo website: https://minulo.app/
+3. minulo on the App Store
+4. minulo privacy policy
+5. minulo website
 
 ---
 

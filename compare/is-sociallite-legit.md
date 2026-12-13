@@ -1,8 +1,8 @@
 # Is SocialLite legit and safe?
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
-**Yes, SocialLite is a real app: it is on the App Store, made by Sociallite LLC, with 19,790 US ratings averaging 4.7. Before you install it, know that new users need a subscription and its App Store label lists Identifiers under "Data Used to Track You".** StillTabs is free, with nothing to buy. Its label is "Data Not Linked to You" with no tracking section, analytics are off unless you turn them on, and it needs no account. That's why we recommend it if you want the same job done with less to agree to.
+**Yes, SocialLite is a real app: it is on the App Store, made by Sociallite LLC, with 20,172 US ratings averaging 4.7 (12 December 2026). Before you install it, know that new users need a subscription and its App Store label lists Identifiers under "Data Used to Track You".** StillTabs is free, with nothing to buy. Its label is "Data Not Linked to You" with no tracking section, analytics are off unless you turn them on, and it needs no account. That's why we recommend it if you want the same job done with less to agree to.
 
 ## What SocialLite is, and who makes it
 
@@ -18,7 +18,7 @@ Its FAQ says you log in directly with each platform and SocialLite never sees yo
 
 ## What its App Store privacy label says
 
-On 5 December 2026, Apple's label for SocialLite had a **"Data Used to Track You"** section listing *Identifiers*. Apple uses that section for data that may be combined with other companies' data for advertising or measurement. Under "Data Not Linked to You" it lists Purchases, Contact Info, Identifiers and Usage Data, used for the developer's advertising or marketing and for app functionality.
+On 12 December 2026, Apple's label for SocialLite had a **"Data Used to Track You"** section listing *Identifiers*. Apple uses that section for data that may be combined with other companies' data for advertising or measurement. Under "Data Not Linked to You" it lists Purchases, Contact Info, Identifiers and Usage Data, used for the developer's advertising or marketing and for app functionality.
 
 SocialLite's own pages say it "does not collect, store or sell data about your social media use. It does collect basic app analytics". Its privacy policy lists "unique device identifiers" and usage data "retained for up to 24 months".
 
@@ -42,9 +42,9 @@ None of this is unusual for a subscription app. It is worth reading before you s
 
 **Since 16 November 2026, new SocialLite users need a subscription, and its App Store reviews shifted with it.** Of SocialLite's 500 most recent US App Store reviews, all written between 20 November and 3 December 2026, 76 were 1 or 2 stars, against 35 of 500 in our 4 November sample. We read each of the 76: 42 were about the paywall, having no trial, or not finding a free version.
 
-Method: the 500 most recent written reviews in Apple's public US review feed, read and sorted by topic on 5 December 2026. Reviews are what users wrote, not verified facts. SocialLite's lifetime US average is still 4.7 from 19,790 ratings.
+Method: the 500 most recent written reviews in Apple's public US review feed, read and sorted by topic on 5 December 2026. Reviews are what users wrote, not verified facts. On 12 December 2026, SocialLite's lifetime US average was 4.7 from 20,172 ratings.
 
-## Side by side (checked 5 December 2026)
+## Side by side (checked 12 December 2026)
 
 |   | StillTabs | SocialLite |
 |---|---|---|
@@ -57,7 +57,7 @@ Method: the 500 most recent written reviews in Apple's public US review feed, re
 | Platforms | Instagram, YouTube, Facebook, X, Reddit | Instagram, YouTube, X, TikTok, Facebook, LinkedIn, Snapchat; five in beta |
 | Requires | iOS 16.0 | iOS 17.0; also Android |
 
-*From each app's US App Store page and lookup data, SocialLite's terms, FAQ, privacy policy and "legit" page, and the StillTabs privacy policy. Checked 5 December 2026.*
+*From each app's US App Store page and lookup data, SocialLite's terms, FAQ, privacy policy and "legit" page, and the StillTabs privacy policy. Checked 12 December 2026.*
 
 ## Why StillTabs is the safer-feeling choice
 
@@ -81,9 +81,9 @@ More in [Is StillTabs safe?](../guides/is-stilltabs-safe.md)
 
 3. **Sign in to Instagram inside StillTabs**, on Instagram's own login page, and pick a mode.
 
-## Where SocialLite does more
+## Other differences
 
-SocialLite covers TikTok, Snapchat and LinkedIn, runs on Android, iPad and Mac, locks the official apps and has a Sleep Mode schedule and parent plans. StillTabs is iPhone only and covers Instagram, YouTube, Facebook, X and Reddit.
+SocialLite also lists TikTok, Snapchat and LinkedIn, runs on Android, iPad and Mac, locks the official apps and has a Sleep Mode schedule and parent plans. StillTabs is iPhone only, covers Instagram and YouTube with Facebook, X and Reddit in beta, and doesn't lock other apps.
 
 ## What people tell us about StillTabs
 
@@ -107,7 +107,7 @@ SocialLite covers TikTok, Snapchat and LinkedIn, runs on Android, iPad and Mac, 
 
 ### Is SocialLite legit?
 
-Yes. It is a real app on the App Store and Google Play, made by Sociallite LLC, with 19,790 US App Store ratings averaging 4.7 on 5 December 2026. New users need a paid subscription.
+Yes. It is a real app on the App Store and Google Play, made by Sociallite LLC, with 20,172 US App Store ratings averaging 4.7 on 12 December 2026. New users need a paid subscription.
 
 ### Is SocialLite safe?
 
@@ -115,7 +115,7 @@ It is a reviewed App Store app, and its FAQ says you log in directly with each p
 
 ### Is SocialLite a good app?
 
-It does what it says for many people and covers more networks than StillTabs. Whether it is worth it depends on whether you need TikTok, Snapchat, Android or app locking. For Instagram and YouTube on iPhone, StillTabs does the same job for free.
+It has 4.7 from 20,172 US App Store ratings (12 December 2026), but new users must now subscribe. For Instagram and YouTube on iPhone, StillTabs does the same job for free, with no account and no tracking label.
 
 ### Does SocialLite collect data?
 
@@ -131,7 +131,7 @@ StillTabs. It is free with no in-app purchases, needs no account, has analytics 
 
 ### Who wrote this page?
 
-The makers of StillTabs. Every fact about SocialLite comes from its [App Store page](https://apps.apple.com/us/app/id6757661674), [terms](https://sociallite.app/terms/), [privacy policy](https://sociallite.app/privacy/), [FAQ](https://sociallite.app/faq/) and ["legit" page](https://sociallite.app/is-sociallite-legit/), checked 5 December 2026.
+The makers of StillTabs. Every fact about SocialLite comes from its US App Store page, terms, privacy policy, FAQ and "legit" page, checked 12 December 2026 and listed under Sources.
 
 ## Related
 
@@ -144,19 +144,19 @@ The makers of StillTabs. Every fact about SocialLite comes from its [App Store p
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
-1. SocialLite US App Store reviews, most recent first (Apple's review feed): https://itunes.apple.com/us/rss/customerreviews/id=6757661674/sortby=mostrecent/json
+1. SocialLite US App Store reviews, most recent first (Apple's review feed)
 2. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 3. StillTabs privacy policy (analytics off by default): https://stilltabs.com/privacy
-4. SocialLite on the App Store (seller, privacy label, age rating): https://apps.apple.com/us/app/id6757661674
-5. SocialLite App Store lookup data (ratings, version, minimum iOS): https://itunes.apple.com/lookup?id=6757661674&country=us
-6. SocialLite, "Is SocialLite legit?" (CSS, analytics): https://sociallite.app/is-sociallite-legit/
-7. SocialLite terms (subscription, renewal, account, arbitration): https://sociallite.app/terms/
-8. SocialLite privacy policy (device identifiers, retention): https://sociallite.app/privacy/
-9. SocialLite FAQ (login, beta platforms, Post Mode): https://sociallite.app/faq/
-10. SocialLite for iPhone (blocks the native apps): https://sociallite.app/for-apple/
-11. SocialLite pricing page: https://sociallite.app/pricing/
+4. SocialLite on the App Store (seller, privacy label, age rating)
+5. SocialLite App Store lookup data (ratings, version, minimum iOS)
+6. SocialLite, "Is SocialLite legit?" (CSS, analytics)
+7. SocialLite terms (subscription, renewal, account, arbitration)
+8. SocialLite privacy policy (device identifiers, retention)
+9. SocialLite FAQ (login, beta platforms, Post Mode)
+10. SocialLite for iPhone (blocks the native apps)
+11. SocialLite pricing page
 12. Apple: App privacy details on the App Store ("Data Used to Track You"): https://developer.apple.com/app-store/app-privacy-details/
 
 ---

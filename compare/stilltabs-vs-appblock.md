@@ -54,10 +54,10 @@ Review counts: the most recent written reviews in Apple's public US review feed 
 Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
-2. AppBlock on the App Store: https://apps.apple.com/us/app/id1515753232
-3. AppBlock help: blocking Reels or Shorts on iPhone: https://appblock.app/can-appblock-block-instagram-reels-youtube-shorts-or-snapchat-stories-on-iphone/
-4. AppBlock terms (App Store): https://appblock.app/terms-of-use-app-store/
-5. AppBlock privacy policy (App Store): https://appblock.app/privacy-policy-app-store/
+2. AppBlock on the App Store
+3. AppBlock help: blocking Reels or Shorts on iPhone
+4. AppBlock terms (App Store)
+5. AppBlock privacy policy (App Store)
 
 ---
 

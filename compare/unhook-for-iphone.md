@@ -1,6 +1,6 @@
 # Is there an Unhook for iPhone?
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **Unhook has no iPhone app; it's a desktop browser extension. StillTabs is the free iPhone app that does the same job:** YouTube without Shorts, autoplaying previews and the endless homepage, plus Instagram without Reels, Facebook without the Reels tab (beta), and X without "For you".
 
@@ -16,7 +16,7 @@ And it doesn't stop at YouTube: the same modes apply to Instagram, Facebook, X a
 
 ## What about the desktop?
 
-On a computer, Unhook is a good choice for YouTube. A StillTabs browser extension for Chrome, Brave, Arc and Edge is coming; [join the mailing list](https://stilltabs.com/#email-join) to hear when it's out.
+StillTabs is an iPhone app for now. A StillTabs browser extension for Chrome, Brave, Arc and Edge is coming but isn't out yet; [join the mailing list](https://stilltabs.com/#email-join) to hear when it is.
 
 ## What people tell us about StillTabs
 
@@ -43,10 +43,10 @@ On a computer, Unhook is a good choice for YouTube. A StillTabs browser extensio
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
-2. Unhook in the Chrome Web Store: https://chromewebstore.google.com/detail/khncfooichmfjbepaaaebmommgaepoid
+2. Unhook in the Chrome Web Store
 
 ---
 

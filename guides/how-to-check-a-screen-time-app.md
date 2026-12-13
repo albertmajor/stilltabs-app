@@ -72,14 +72,14 @@ Facts about other apps come from their App Store listings, help pages and websit
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy
-3. SocialLite on the App Store (in-app purchases, privacy label): https://apps.apple.com/us/app/id6757661674
-4. SocialLite terms (renewal, refunds): https://sociallite.app/terms/
-5. Opal on the App Store: https://apps.apple.com/us/app/id1497465230
-6. Opal terms, privacy and refund page: https://opalapp.com/terms
-7. Stillfeed on the App Store: https://apps.apple.com/us/app/id6792934511
-8. Stillfeed terms: https://stillfeed.pro/terms/
-9. Stillfeed privacy policy: https://stillfeed.pro/privacy/
-10. Freedom terms: https://freedom.to/terms
+3. SocialLite on the App Store (in-app purchases, privacy label)
+4. SocialLite terms (renewal, refunds)
+5. Opal on the App Store
+6. Opal terms, privacy and refund page
+7. Stillfeed on the App Store
+8. Stillfeed terms
+9. Stillfeed privacy policy
+10. Freedom terms
 
 ---
 

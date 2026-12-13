@@ -1,6 +1,6 @@
 # Why we built StillTabs
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **We started StillTabs in August 2025 because we wanted Instagram for our friends' messages and YouTube for the videos we actually search for, without Reels, Shorts and endless feeds.** And we wanted it to ask for nothing in return: no subscription, no tracking, no Screen Time control over the whole phone. We chose to build it slowly and carefully rather than fast: we made it free, made it private, and spent most of our time making it feel like the real app.
 
@@ -32,15 +32,13 @@
 
 - **A launcher that tells the truth.** Each platform's tile grows with the time you spend there, so you see your screen time without being lectured about it.
 
-- **You choose the Instagram feed (coming in 1.3.2, days away).** StillTabs 1.3.2, now with Apple for review, adds a Home | Latest switcher: Latest is Instagram's Following feed, only people you follow, newest first, and StillTabs remembers it.
-
-- **Room for real life.** Up to five accounts per platform (kept separate from 1.3.2, days away), and four modes, from Off to Blackout, where only search, profiles and DMs remain.
+- **Room for real life.** Up to five accounts per platform, and four modes, from Off to Blackout, where only search, profiles and DMs remain.
 
 See it for yourself: [does StillTabs feel like the real Instagram app?](guides/does-stilltabs-feel-like-instagram.md)
 
 ## What StillTabs is not
 
-We'd rather you know the limits before you install: StillTabs is iPhone only, it doesn't support TikTok or Snapchat, and Facebook, X and Reddit are still in beta. It shows each platform's own mobile site, so a few things from the official apps, like calls, aren't there. If you need those, [our comparison of 19 apps](compare/README.md) says honestly which other app fits better.
+We'd rather you know the limits before you install: StillTabs is iPhone only, it doesn't support TikTok or Snapchat, and Facebook, X and Reddit are still in beta. It shows each platform's own mobile site, so a few things from the official apps, like calls, aren't there. A choice between Instagram's Home and Latest (Following) feed is planned for a future update. [Our comparisons](compare/README.md) show how StillTabs differs from other apps, with sources.
 
 ## How we keep it free
 
@@ -91,7 +89,7 @@ No. Its App Store label is "Data Not Linked to You", analytics are off until you
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy

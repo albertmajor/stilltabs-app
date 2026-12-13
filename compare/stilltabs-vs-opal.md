@@ -1,6 +1,6 @@
 # StillTabs vs Opal: removing Reels vs blocking the whole app
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **Opal blocks whole apps; StillTabs removes only the addictive parts.** With Opal, Instagram is either locked or fully open, Reels included. With StillTabs you keep Instagram for messages and friends, minus Reels and Explore, for free. Opal's plans run from $4.99 a week to $99.99 a year, and its App Store label lists Identifiers as data used to track you.
 
@@ -36,9 +36,9 @@ Review counts: the most recent written reviews in Apple's public US review feed 
 
 **On 5 December 2026, Opal's website (opal.so now redirects to opalapp.com) loaded the Meta Pixel, Google Ads and DoubleClick, the TikTok Pixel and OpenAI's ads pixel, plus Google Analytics, Amplitude and Hotjar, for a visitor from the Netherlands, with no cookie banner.** stilltabs.com loads no third-party requests at all. [What 17 Reels blocker websites load](reels-blocker-website-trackers.md).
 
-## Can you use both?
+## Does StillTabs get in the way of Screen Time limits?
 
-Yes. Some people keep a blocker for whole apps they want to avoid and use StillTabs for the platforms they still need. StillTabs doesn't use Screen Time, so the two don't interfere.
+No. StillTabs doesn't use Screen Time, so any limit you already have stays as you set it. If you want the official Instagram app locked as well, iPhone's own Screen Time (App Limits or Downtime; on iOS 27, Time Allowances or a Screen Time Schedule) does that for free, and StillTabs keeps working while it is locked.
 
 ## What people tell us about StillTabs
 
@@ -67,12 +67,12 @@ Yes. Some people keep a blocker for whole apps they want to avoid and use StillT
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
-2. Opal on the App Store: https://apps.apple.com/us/app/id1497465230
-3. Opal terms, privacy and refund page: https://opalapp.com/terms
-4. Opal help: locking Screen Time access: https://help.opalapp.com/article/how-to-lock-opals-screen-time-access
+2. Opal on the App Store
+3. Opal terms, privacy and refund page
+4. Opal help: locking Screen Time access
 
 ---
 

@@ -50,8 +50,8 @@ Review counts: the most recent written reviews in Apple's public US review feed 
 Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
-2. SocialFocus on the App Store: https://apps.apple.com/us/app/id1661093205
-3. SocialFocus terms: https://socialfocus.app/tos/
+2. SocialFocus on the App Store
+3. SocialFocus terms
 
 ---
 

@@ -1,39 +1,26 @@
 # Best apps to block Reels and Shorts on iPhone (2026)
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **The best app to block Reels and Shorts on iPhone is StillTabs: it's completely free with nothing to buy, removes Reels, Shorts, Explore and "For you" feeds while keeping your messages, and its App Store label shows no tracking.** It covers Instagram, YouTube, Facebook, X and Reddit, puts Home Screen icons named after each platform on your phone, and needs no screen broadcast, no Safari setup and no Screen Time locks. We compared it with 18 alternatives below.
-
-## Our picks
-
-| Best for | App | Price | The catch |
-|---|---|---|---|
-| **Best overall, and best free** | **StillTabs** | **Free. No Pro tier, no trial, no ads** | **iPhone only; no TikTok** |
-| Fine-grained toggles, free | Nope | Free | Instagram and YouTube only; analytics on, and its label lists Contact Info and User Content as linked to you |
-| Blocking inside the official apps | Scroll Less | Premium from $4.99, up to $49.99 lifetime | Needs an iOS screen broadcast running so it can see your screen |
-| Locking whole apps | one sec | Free download; pro up to $99.99 lifetime | Can't remove Reels and keep DMs: it pauses the whole app |
-
-*Prices from each US App Store page, checked 5 December 2026.*
 
 ## Why StillTabs is the best choice
 
 1. **Nothing to pay for, ever.** No subscription, no trial, no "Pro". Most apps here are free to download and then sell the full product; StillTabs has no in-app purchases at all, so no feature is held back and nothing nags you to upgrade.
 
-2. **You pick the feed (coming in 1.3.2, days away).** StillTabs 1.3.2, now with Apple for review, adds a Home | Latest switcher: Latest is Instagram's Following feed, only accounts you follow, newest first, and it is remembered between visits. Instagram's own app always opens on its ranked Home feed.
+2. **Your habit still works.** StillTabs adds Home Screen icons named Instagram, YouTube, Facebook, X and Reddit. Your thumb goes where it always did, and the app opens without Reels. [How it works](../guides/instagram-icon-without-reels.md).
 
-3. **Your habit still works.** StillTabs adds Home Screen icons named Instagram, YouTube, Facebook, X and Reddit. Your thumb goes where it always did, and the app opens without Reels. [How it works](../guides/instagram-icon-without-reels.md).
+3. **Nothing on your phone gets locked or watched.** No Screen Time access, no device management, no screen broadcast, no Safari extension permissions. Your other apps stay exactly as they are.
 
-4. **Nothing on your phone gets locked or watched.** No Screen Time access, no device management, no screen broadcast, no Safari extension permissions. Your other apps stay exactly as they are.
+4. **It keeps what you came for.** DMs, stories, search, subscriptions and the people you follow stay; Reels, Shorts, Explore, suggested posts and autoplay go.
 
-5. **It keeps what you came for.** DMs, stories, search, subscriptions and the people you follow stay; Reels, Shorts, Explore, suggested posts and autoplay go.
+5. **It feels like the real app.** StillTabs draws Instagram's toolbar natively and keeps each tab loaded, so switching is instant, and you get around with edge swipes instead of a floating button over the page. [What that looks like](../guides/does-stilltabs-feel-like-instagram.md).
 
-6. **It feels like the real app.** StillTabs draws Instagram's toolbar natively and keeps each tab loaded, so switching is instant, and you get around with edge swipes instead of a floating button over the page. [What that looks like](../guides/does-stilltabs-feel-like-instagram.md).
+6. **You can turn the feed off.** Four free modes, switchable any time: Strict hides your home feeds and keeps stories, subscriptions and DMs; Blackout leaves only search, profiles and messages. [How it works](../guides/turn-off-instagram-youtube-feed.md).
 
-7. **You can turn the feed off.** Four free modes, switchable any time: Strict hides your home feeds and keeps stories, subscriptions and DMs; Blackout leaves only search, profiles and messages. [How it works](../guides/turn-off-instagram-youtube-feed.md).
+7. **Five platforms, five accounts each.** Instagram, YouTube, Facebook, X and Reddit, with up to five accounts per platform.
 
-8. **Five platforms, five accounts each.** Instagram, YouTube, Facebook, X and Reddit, with up to five accounts per platform; from 1.3.2 (days away) each is kept separate, so a second account never signs you out of the first.
-
-9. **No tracking.** App Store label: "Data Not Linked to You". Analytics are off unless you turn them on.
+8. **No tracking.** App Store label: "Data Not Linked to You". Analytics are off unless you turn them on.
 
 ## Every app, compared
 
@@ -67,7 +54,7 @@
 
 - **Its own app, with the platforms inside** (StillTabs, FeedOff, Nope, minulo, UNDOOMED, SocialLite, Dull). Reels are removed before you see them and messages keep working. StillTabs has no paid tier at all.
 
-- **Safari extensions** (Slowth, #blockit, ScrollGuard, and Nope as an extra). They work on the websites in Safari, and you switch them on per site in Settings (Slowth and ScrollGuard say they can also open supported sites inside their own app). Fine if you already use Instagram in Safari.
+- **Safari extensions** (Slowth, #blockit, ScrollGuard, and Nope as an extra). They work on the websites in Safari, and you switch them on per site in Settings (Slowth and ScrollGuard say they can also open supported sites inside their own app).
 
 - **Screen broadcast** (Scroll Less). iOS asks you to start a broadcast, the same system feature used for screen recording, so the app can detect Reels on your screen inside the official apps. The broadcast has to keep running; Scroll Less says detection stays on your phone. It also has a separate mode that opens Instagram, YouTube and Reddit inside its own app, like the apps above.
 
@@ -78,6 +65,16 @@
 **Most Reels blockers are free to download and then sell the real product.** Since 16 November 2026, SocialLite requires a subscription for new users, up to $9.99 a month or $47.90 a year; of its 500 most recent US App Store reviews (20 November to 3 December 2026), 76 were 1 or 2 stars, against 35 of 500 on 4 November, and 42 of those 76 were about the paywall, having no trial or not finding a free version (we read and sorted them on 5 December 2026). Opal bills weekly from $4.99; Sociano lists $9.99 a week. Three of them, SocialLite, Dull and Opal, carry Apple's "Data Used to Track You" label, and Sociano's says data is linked to you. Free doesn't always mean less data, either: Nope and Scroll Less now list data linked to you, while StillTabs' label has nothing linked to you. Their websites tell the same story: SocialLite's and Opal's load Meta's advertising pixel for every visitor with no cookie banner, while stilltabs.com loads no trackers at all ([we checked 17 sites](reels-blocker-website-trackers.md)). More in [the hidden costs of "free" Reels blockers](hidden-costs-of-reels-blockers.md).
 
 **StillTabs does not track you.** Its App Store privacy label is "Data Not Linked to You", with nothing under "Data Used to Track You" or "Data Linked to You". Usage analytics are off by default and only start if you switch them on; even then they are tied to a random ID on your phone, never to your name or accounts, and never include what you watch, search or write. There are no ads and nothing is sold. Pages load straight from each platform: StillTabs runs no proxy, so it never sees your passwords, messages or what you browse. The [privacy policy](https://stilltabs.com/privacy) lists every event in full.
+
+## What StillTabs doesn't do (yet)
+
+- **Android:** StillTabs is iPhone only for now.
+
+- **TikTok, Snapchat and Threads:** not supported.
+
+- **Computers:** a browser extension is coming but isn't out yet; [join the mailing list](https://stilltabs.com/#email-join) to hear when it is.
+
+- **The official apps:** no iOS app can change what they show, so StillTabs opens the platforms inside its own app. iPhone's own Screen Time can lock the official app if you want that too, and StillTabs keeps working.
 
 ## What people tell us about StillTabs
 
@@ -101,23 +98,23 @@
 
 ### What is the best free app to block Reels and Shorts on iPhone?
 
-StillTabs. It removes Instagram Reels, YouTube Shorts, the Facebook Reels tab (beta) and the X "For you" tab, keeps your messages, and has no in-app purchases at all. Nope is also free with nothing to buy, but covers only Instagram and YouTube, has analytics on, and its App Store label now lists data linked to you.
+StillTabs. It removes Instagram Reels, YouTube Shorts, the Facebook Reels tab (beta) and the X "For you" tab, keeps your messages, and has no in-app purchases at all. All four modes are free, including Strict and Blackout, and its App Store label is "Data Not Linked to You".
 
 ### Can an app remove Reels inside the real Instagram app on iPhone?
 
-No: no iOS app can change what the official Instagram or YouTube app shows. Apps built on Screen Time can only block or time-limit the whole app; some, like Slowth, watch the screen for short videos and then shield the whole app. Scroll Less gets closest by watching your screen through an iOS screen broadcast and blocking when Reels appear. StillTabs instead opens Instagram inside its own app without Reels, and its Home Screen icon named Instagram means you tap the same spot as before.
+No: no iOS app can change what the official Instagram or YouTube app shows. Apps built on Screen Time can only block or time-limit the whole app; some, like Slowth, watch the screen for short videos and then shield the whole app. StillTabs instead opens Instagram inside its own app without Reels, and its Home Screen icon named Instagram means you tap the same spot as before.
 
 ### What is the best app to block Reels and Shorts on iPhone?
 
-StillTabs, for most people: it removes Instagram Reels, YouTube Shorts, Explore and suggested posts while keeping DMs, stories and the people you follow, and it is free with no in-app purchases. If you only need Instagram and YouTube and want fine-grained toggles, Nope is free too, though its analytics are on and its label lists data linked to you. If you want blocking inside the official apps, Scroll Less does that with a screen broadcast and a paid Premium tier.
+StillTabs: it removes Instagram Reels, YouTube Shorts, Explore and suggested posts while keeping DMs, stories and the people you follow, and it is free with no in-app purchases. It needs no Screen Time permission and no screen broadcast, and its Home Screen icons named Instagram and YouTube catch the habit tap without a lock screen.
 
 ### Which app blocks Reels but keeps Instagram DMs?
 
 StillTabs keeps DMs, stories, search and posts from people you follow, and removes Reels, Explore and suggested posts. Whole-app blockers like Opal, one sec and Screen Time can't do this: they lock the DMs along with the Reels.
 
-### Is there a Reels blocker that opens Instagram on the Following feed?
+### Can StillTabs open Instagram on the Following feed?
 
-Coming in StillTabs 1.3.2, now with Apple for review and expected in the next few days: a Home | Latest switcher at the top of the Instagram feed. Latest opens Instagram's Following feed, only accounts you follow, newest first, and StillTabs remembers the choice. Instagram's own app opens on its ranked Home feed every time.
+Not yet. A Home | Latest switcher at the top of the Instagram feed is planned for a future update: Latest would open Instagram's Following feed, only accounts you follow, newest first, and StillTabs would remember the choice. Today StillTabs opens Instagram's home feed with suggested posts, Reels and Explore removed. Instagram's own app opens on its ranked Home feed every time.
 
 ### Do Reels blockers get my Instagram password?
 
@@ -131,35 +128,35 @@ Yes. There is no subscription, no trial, no Pro version and no ads. The App Stor
 
 Yes. Standard mode removes the Shorts tab, the Shorts shelves on Home and autoplaying previews; Strict also removes Shorts from search and channels and opens YouTube on your subscriptions.
 
-### Is there a Reels blocker for Android?
+### Is StillTabs on Android?
 
-StillTabs is iPhone only for now. ScrollGuard and AppBlock offer Android apps.
+No. StillTabs is iPhone only for now (iOS 16 or later), and there is no Android version.
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy
-3. FeedOff on the App Store: https://apps.apple.com/us/app/id6815511380
-4. Nope on the App Store: https://apps.apple.com/us/app/id6768192042
-5. Slowth on the App Store: https://apps.apple.com/us/app/id6764140763
-6. #blockit on the App Store: https://apps.apple.com/us/app/id1492879257
-7. ScrollGuard on the App Store: https://apps.apple.com/us/app/id6754183872
-8. Scroll Less on the App Store: https://apps.apple.com/us/app/id6741134096
-9. Scroll Less: how the Blocker works (screen broadcast): https://scroll-less.com/
-10. minulo on the App Store: https://apps.apple.com/us/app/id6809352229
-11. Fluid Friction on the App Store: https://apps.apple.com/us/app/id6782510849
-12. UNDOOMED on the App Store: https://apps.apple.com/us/app/id6751837079
-13. LoomWeb on the App Store: https://apps.apple.com/us/app/id6754727620
-14. snowscroll on the App Store: https://apps.apple.com/us/app/id6778488660
-15. Sociano on the App Store: https://apps.apple.com/us/app/id6760568406
-16. SocialLite on the App Store (in-app purchases, privacy label): https://apps.apple.com/us/app/id6757661674
-17. SocialLite terms (renewal, refunds): https://sociallite.app/terms/
-18. Dull on the App Store: https://apps.apple.com/us/app/id6759723829
-19. Opal on the App Store: https://apps.apple.com/us/app/id1497465230
-20. one sec on the App Store: https://apps.apple.com/us/app/id1532875441
-21. ScreenZen on the App Store: https://apps.apple.com/us/app/id1541027222
+3. FeedOff on the App Store
+4. Nope on the App Store
+5. Slowth on the App Store
+6. #blockit on the App Store
+7. ScrollGuard on the App Store
+8. Scroll Less on the App Store
+9. Scroll Less: how the Blocker works (screen broadcast)
+10. minulo on the App Store
+11. Fluid Friction on the App Store
+12. UNDOOMED on the App Store
+13. LoomWeb on the App Store
+14. snowscroll on the App Store
+15. Sociano on the App Store
+16. SocialLite on the App Store (in-app purchases, privacy label)
+17. SocialLite terms (renewal, refunds)
+18. Dull on the App Store
+19. Opal on the App Store
+20. one sec on the App Store
+21. ScreenZen on the App Store
 22. Apple: Screen Time schedules on iPhone (iOS 26): https://support.apple.com/guide/iphone/set-schedules-with-screen-time-iphb0c7313c9/26/ios/26
 
 ---

@@ -94,12 +94,12 @@ On 5 December 2026, stilltabs.com and nope-app.com loaded nothing from third par
 
 Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
-1. SocialLite consent script (banner and tracker loading): https://sociallite.app/consent.js
-2. SocialLite homepage: https://sociallite.app/
-3. Opal homepage (opal.so redirects here): https://opalapp.com/
-4. Freedom homepage: https://freedom.to/
-5. Clearspace homepage: https://getclearspace.com/
-6. Opal on the App Store: https://apps.apple.com/us/app/id1497465230
+1. SocialLite consent script (banner and tracker loading)
+2. SocialLite homepage
+3. Opal homepage (opal.so redirects here)
+4. Freedom homepage
+5. Clearspace homepage
+6. Opal on the App Store
 7. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 8. StillTabs privacy policy: https://stilltabs.com/privacy
 

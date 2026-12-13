@@ -50,11 +50,11 @@
 Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
-2. Brick: https://getbrick.com/
-3. Brick on the App Store: https://apps.apple.com/us/app/id6448794069
-4. Brick: Emergency Unbricks: https://getbrick.com/pages/emergency-unbricks
-5. Brick terms of service: https://getbrick.com/policies/terms-of-service
-6. Brick privacy policy: https://getbrick.com/pages/privacy-policy
+2. Brick
+3. Brick on the App Store
+4. Brick: Emergency Unbricks
+5. Brick terms of service
+6. Brick privacy policy
 
 ---
 

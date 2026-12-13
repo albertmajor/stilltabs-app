@@ -1,6 +1,6 @@
 # StillTabs vs Scroll Less: blocking Reels inside the Instagram app, or around it
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **Scroll Less blocks Reels and Shorts inside the official Instagram and YouTube apps by running an iOS screen broadcast; StillTabs is a free Scroll Less alternative that shows Instagram and YouTube in its own app with Reels, Shorts, Explore and suggested posts removed, and needs no broadcast.** In the official apps Scroll Less works like an app blocker: the Reels and Shorts tabs stay where they are, and when it spots one on your screen it covers the app with a block screen. In StillTabs they are not there to open. StillTabs is free with nothing to buy and nothing running in the background; Scroll Less sells Premium from $4.99 to $49.99, and its in-app blocking only works while a screen broadcast keeps running.
 
@@ -76,19 +76,21 @@ On 23 November 2026 Scroll Less published its own comparison, "StillTabs Alterna
 
 - **It feels like the app.** StillTabs draws Instagram's toolbar natively, keeps tabs loaded and supports edge swipes, with up to five accounts per platform. [What that looks like](../guides/does-stilltabs-feel-like-instagram.md).
 
-## When Scroll Less is the one to pick
+## What StillTabs doesn't do (yet)
 
-One case: you want to stay in the official Instagram and YouTube apps, and you accept a screen broadcast that has to keep running and a block screen that covers the whole app when a Reel comes up. StillTabs doesn't work inside the official apps. It shows Instagram and YouTube inside its own app, so a few features of the official apps may not be there.
+- It doesn't work inside the official Instagram and YouTube apps. It shows them inside its own app, so a few features of the official apps may not be there.
+
+- It doesn't lock the official apps itself. iPhone's own Screen Time can lock the official Instagram app, and StillTabs keeps working, so your messages stay reachable.
+
+- It is iPhone only: no Android app, and the desktop browser extension isn't out yet.
+
+- It doesn't cover TikTok, Snapchat or Threads.
 
 ## Can you block Reels inside the Instagram app on iPhone?
 
 Only partly. Instagram has no switch to turn Reels off, and iOS doesn't let one app change another. Scroll Less gets around this by watching your screen through a broadcast and blocking Reels when it spots them, which only works while the broadcast is running.
 
-StillTabs takes a different route: you can keep the official app installed but open Instagram through StillTabs instead, using a Home Screen icon named Instagram. [How the icon works](../guides/instagram-icon-without-reels.md). For every option, including free ones, see [how to block Reels and Shorts on iPhone](../guides/block-reels-and-shorts-iphone.md).
-
-## Other free options
-
-StillTabs isn't the only free choice. FeedOff and Nope are also free to download with no in-app purchases listed on their US App Store pages, and each works differently. Our [comparison hub](README.md) covers them, and [the hidden costs of Reels blockers](hidden-costs-of-reels-blockers.md) lists what paid apps charge.
+StillTabs takes a different route: you can keep the official app installed but open Instagram through StillTabs instead, using a Home Screen icon named Instagram. [How the icon works](../guides/instagram-icon-without-reels.md). More on [how to block Reels and Shorts on iPhone](../guides/block-reels-and-shorts-iphone.md).
 
 ## What people tell us about StillTabs
 
@@ -112,7 +114,7 @@ StillTabs isn't the only free choice. FeedOff and Nope are also free to download
 
 ### What is a good Scroll Less alternative?
 
-If you want something completely free with no screen broadcast, StillTabs shows Instagram and YouTube without Reels, Shorts, Explore or suggested posts and keeps your DMs. FeedOff and Nope are also free, with no in-app purchases listed. Scroll Less works inside the official apps, but only while its screen broadcast runs, and it sells Premium.
+If you want something completely free with no screen broadcast, StillTabs shows Instagram and YouTube without Reels, Shorts, Explore or suggested posts and keeps your DMs. Scroll Less works inside the official apps, but only while its screen broadcast runs, and it sells Premium.
 
 ### Is Scroll Less free?
 
@@ -144,12 +146,12 @@ StillTabs. Its App Store label has nothing under "Data Linked to You", and its a
 
 ### Who wrote this comparison?
 
-The makers of StillTabs. Every fact about Scroll Less comes from [its US App Store page](https://apps.apple.com/us/app/id6741134096), [the App Store lookup data](https://itunes.apple.com/lookup?id=6741134096&country=us) and [scroll-less.com](https://scroll-less.com/), checked 5 December 2026. If something changed, tell us and we will fix it.
+The makers of StillTabs. Every fact about Scroll Less comes from its US App Store page, the App Store lookup data and scroll-less.com, checked 5 December 2026. If something changed, tell us and we will fix it.
 
 ## Related
 
 - [The free Scroll Less alternative: StillTabs](scroll-less-alternative.md)
-- [StillTabs alternatives: when another app fits better](stilltabs-alternatives.md)
+- [Looking for a StillTabs alternative? What it does and doesn't do](stilltabs-alternatives.md)
 - [Best apps to block Reels and Shorts on iPhone (2026)](README.md)
 - [How to block Reels and Shorts on iPhone (free, and you keep your DMs)](../guides/block-reels-and-shorts-iphone.md)
 - [An Instagram icon on your Home Screen that opens without Reels](../guides/instagram-icon-without-reels.md)
@@ -157,17 +159,17 @@ The makers of StillTabs. Every fact about Scroll Less comes from [its US App Sto
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy
-3. Scroll Less on the US App Store (in-app purchases, privacy label, iOS minimum, version history): https://apps.apple.com/us/app/id6741134096
-4. Scroll Less US App Store reviews, most recent first: https://itunes.apple.com/us/rss/customerreviews/id=6741134096/sortBy=mostRecent/json
-5. Scroll Less App Store lookup (price, ratings, version): https://itunes.apple.com/lookup?id=6741134096&country=us
-6. Scroll Less website (how the Blocker works, privacy, FAQ): https://scroll-less.com/
-7. Scroll Less blog: blocking Reels inside the Instagram and YouTube apps: https://scroll-less.com/blog/block-reels-shorts-inside-instagram-youtube-iphone
-8. Scroll Less blog: "StillTabs Alternative for iPhone" (23 November 2026): https://scroll-less.com/blog/stilltabs-alternative-iphone/
-9. Scroll Less privacy policy (updated 18 November 2026): https://scroll-less.com/privacy/
+3. Scroll Less on the US App Store (in-app purchases, privacy label, iOS minimum, version history)
+4. Scroll Less US App Store reviews, most recent first (App Store review feed, read 5 December 2026)
+5. Scroll Less App Store lookup (price, ratings, version)
+6. Scroll Less website (how the Blocker works, privacy, FAQ)
+7. Scroll Less blog: blocking Reels inside the Instagram and YouTube apps
+8. Scroll Less blog: "StillTabs Alternative for iPhone" (23 November 2026)
+9. Scroll Less privacy policy (updated 18 November 2026)
 
 ---
 

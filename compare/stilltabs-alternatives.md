@@ -1,50 +1,50 @@
-# StillTabs alternatives: when another app fits better
+# Looking for a StillTabs alternative? What it does and doesn't do
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
-**StillTabs is a free iPhone app that shows Instagram and YouTube with Reels, Shorts, Explore and suggested posts taken out. If you need something it doesn't do, the closest alternatives are FeedOff and Nope (both free), minulo (TikTok and Snapchat), SocialLite (Android), Scroll Less (a block screen inside the official apps) and Opal or one sec (time limits and pauses).** We make StillTabs, so this page says where each of them fits better and what it costs. None of the others is free in full except FeedOff and Nope.
+**Most people who look for a StillTabs alternative want something StillTabs already does for free: Instagram and YouTube on iPhone without Reels, Shorts, Explore or suggested posts, with DMs, stories and search kept, and no subscription, in-app purchases or account.** Its real limits are short: it is iPhone only, it doesn't cover TikTok, Snapchat or Threads, it has no time limits, and it doesn't change the official apps. This page lists what it covers and what it doesn't, so you can check before you switch.
 
-## Pick by what you need
+## What StillTabs covers
 
-| You need | Look at | Price | What to know |
-|---|---|---|---|
-| Android | SocialLite | Subscription required for new users: $6.99 to $9.99 a month, $19.99 to $47.90 a year | StillTabs is iPhone only. SocialLite's App Store label lists Identifiers as data used to track you |
-| TikTok or Snapchat | minulo | DMs-only setting free; Pro $9.99 a month or $39.99 a year | Works the way StillTabs does, in its own app. Sleep mode, Work mode and the daily limit need Pro |
-| Fine-grained toggles, or a Safari, Chrome or Firefox extension | Nope | Free, no in-app purchases listed | Opens Instagram and YouTube in its own web view, with a Safari extension too. Its App Store label lists Contact Info and User Content as linked to you, and its analytics are on |
-| LinkedIn, or locking the real apps | FeedOff | Free, no in-app purchases listed | Covers more networks than StillTabs and can block the official apps with Screen Time |
-| Blocking inside the official Instagram and YouTube apps | Scroll Less | Free download; Premium from $4.99 to $49.99 | Needs an iOS screen broadcast running. The Reels tab stays, and a block screen covers the app when a Reel is detected. Its App Store label now lists your email address as data linked to you |
-| Time limits on whole apps | Opal, or iPhone Screen Time | Opal: $4.99 a week to $99.99 a year. Screen Time: built in | These lock the whole app, messages included. They don't remove Reels |
-| A pause before you open an app | one sec | Pro $6.99 a month, $19.99 a year or $99.99 lifetime | Helps with opening Instagram on autopilot. Once you are in, Reels are all there |
+- **Everything is free.** No subscription, no trial, no in-app purchases, no ads and no account. All four modes are free: Off, Standard, Strict (home feeds off) and Blackout (only search, profiles and DMs).
 
-*Prices from each app's US App Store page. Checked 5 December 2026.*
+- **Instagram and YouTube without the endless parts.** Reels, Shorts, Explore, suggested posts, "For you" feeds and autoplay are removed. DMs, stories, search and posts from people you follow stay. Facebook, X and Reddit are in beta.
 
-## What StillTabs doesn't do
+- **The habit tap.** Home Screen icons named Instagram, YouTube and so on open StillTabs, so your thumb goes where it always did. No Screen Time permission. [How the icons work](../guides/instagram-icon-without-reels.md).
 
-- **No Android app.** iPhone only, iOS 16 or later.
+- **Up to five accounts per platform.** [How multiple accounts work](../guides/multiple-accounts-without-reels.md).
 
-- **No TikTok or Snapchat.** Instagram and YouTube are fully supported; Facebook, X and Reddit are in beta.
+- **Privacy.** The App Store label says "Data Not Linked to You", analytics are off until you turn them on, and pages load straight from each platform, with no StillTabs server in between. [Is StillTabs safe?](../guides/is-stilltabs-safe.md)
 
-- **It doesn't work inside the official apps.** Instagram and YouTube open inside StillTabs. No iOS app can change what the official Instagram or YouTube apps show, so every app that claims to work "inside Instagram" is either watching your screen through a broadcast or locking the app with Screen Time. Apps built on Screen Time can only block or time-limit the whole app; some, like Slowth, watch the screen for short videos and then shield the whole app.
+- **It feels like the app.** Instagram's toolbar is drawn natively, tabs stay loaded and edge swipes get you around. [What that looks like](../guides/does-stilltabs-feel-like-instagram.md).
 
-- **No time limits or schedules.** StillTabs removes the parts built to keep you scrolling. It doesn't count your minutes or lock you out.
+## What StillTabs doesn't do (yet)
 
-- **A few features of the official apps are missing,** because StillTabs shows each platform's own web version. Posting Reels, for example, is easier in the official app, which stays on your phone untouched.
+- **No Android app.** StillTabs is iPhone only, iOS 16 or later.
 
-## What StillTabs does that most alternatives charge for
+- **No desktop version yet.** The StillTabs browser extension isn't out yet.
 
-- **Everything is free.** No subscription, no trial, no in-app purchases, no ads. That includes the strictest mode, Blackout, which leaves only search, profiles and DMs.
+- **No TikTok, Snapchat or Threads.** Instagram and YouTube are fully supported; Facebook, X and Reddit are in beta.
 
-- **You choose the Instagram feed (coming in 1.3.2, days away).** StillTabs 1.3.2, now with Apple for review, adds a Home | Latest switcher: Latest is Instagram's Following feed, only people you follow, newest first, and StillTabs remembers it.
+- **It doesn't work inside the official apps.** No iOS app can change what another app shows, so Instagram and YouTube open inside StillTabs. The official apps stay on your phone, untouched.
 
-- **Reels and Shorts are taken out, not covered.** There is no Reels tab to tap and no block screen to run into.
+- **No time limits, schedules or usage stats.** StillTabs removes the parts built to keep you scrolling instead of counting your minutes.
 
-- **No permissions over your phone.** No screen broadcast, no Screen Time access, no device management. Your other apps are never locked or changed.
+- **A few features of the official apps are missing,** such as calls, because StillTabs shows each platform's own mobile site.
 
-- **No account and no tracking.** Analytics are off unless you turn them on. [Is StillTabs safe?](../guides/is-stilltabs-safe.md)
+- **A Home | Latest feed choice for Instagram** (Latest is the Following feed, newest first) is planned for a future update.
 
-## Pages other apps have written about StillTabs
+## If you keep opening the official app
 
-Some apps on this list publish their own "StillTabs alternative" pages. When you read one, check three things: whether it mentions that StillTabs is free, whether it lists its own prices, and whether its authors say they have used StillTabs. Our side of each comparison, with sources, is in the [comparison hub](README.md), for example [StillTabs vs Scroll Less](stilltabs-vs-scroll-less.md), [StillTabs vs minulo](stilltabs-vs-minulo.md) and [StillTabs vs SocialLite](stilltabs-vs-sociallite.md).
+StillTabs doesn't lock the official Instagram or YouTube app itself. Two things help:
+
+- **Swap the icon.** Put StillTabs' Instagram icon where the official one was, so the habit tap lands in StillTabs. [How](../guides/instagram-icon-without-reels.md).
+
+- **Lock the official app with Screen Time, if you want a hard stop.** iPhone's own Screen Time is free and can limit or block the official Instagram app with schedules and time allowances (Apple's iPhone User Guide, checked December 2026). StillTabs keeps working while it is locked, so your messages stay reachable.
+
+## Before you install any other blocker
+
+If you still look elsewhere, check three things on its App Store page: the in-app purchase list (a weekly price is a red flag), the App Privacy label, and which permissions it asks for, such as Screen Time access, a screen broadcast or device management. [9 checks before you trust a Reels blocker](../guides/how-to-check-a-screen-time-app.md). Some apps also publish their own "StillTabs alternative" pages; check whether they say StillTabs is free and whether their authors have used it. Our side of each comparison, with sources, is in the [comparison hub](README.md).
 
 ## What people tell us about StillTabs
 
@@ -66,41 +66,45 @@ Some apps on this list publish their own "StillTabs alternative" pages. When you
 
 ## Common questions
 
-### What is the best alternative to StillTabs?
-
-It depends on what you are missing. For Android, SocialLite. For TikTok or Snapchat, minulo. For a free Safari, Chrome or Firefox extension, Nope. For more networks and locking the real apps, FeedOff, which is also free. For a block screen inside the official apps, Scroll Less. For time limits, Opal or iPhone Screen Time.
-
 ### Is there a free alternative to StillTabs?
 
-FeedOff and Nope are free to download with no in-app purchases listed on their US App Store pages. StillTabs itself is free with no in-app purchases, so nothing on this list costs less.
-
-### Is there a StillTabs alternative that works inside the real Instagram app?
-
-Not by removing Reels: iOS doesn't let one app change another. Scroll Less watches your screen through an iOS screen broadcast and covers Instagram with a block screen when it detects a Reel. Apps built on Screen Time lock the whole app instead.
+StillTabs itself is free, with no subscription, trial, in-app purchases or account, and all four modes included, so switching won't save you money. Check first whether StillTabs already does what you need.
 
 ### Is there a StillTabs for Android?
 
-Not yet. StillTabs is iPhone only. SocialLite has an Android app; it is a subscription.
+Not yet. StillTabs is iPhone only, iOS 16 or later.
 
-### Why would the makers of StillTabs list alternatives?
+### Does StillTabs work with TikTok or Snapchat?
 
-Because StillTabs doesn't fit everyone, and people searching for an alternative deserve a straight answer about what each app does and costs. Where StillTabs fits, it is free.
+No. StillTabs covers Instagram and YouTube, with Facebook, X and Reddit in beta. It doesn't support TikTok, Snapchat or Threads.
+
+### Can StillTabs block Reels inside the official Instagram app?
+
+No, and no iOS app can change what another app shows. StillTabs opens Instagram inside its own app with Reels removed, and a Home Screen icon named Instagram opens it. If you also want the official app locked, iPhone's own Screen Time can do that while StillTabs keeps working.
+
+### Is there a StillTabs for my computer?
+
+Not yet. The StillTabs browser extension isn't out yet; StillTabs is an iPhone app.
+
+### Who wrote this page?
+
+The makers of StillTabs. Facts about StillTabs come from its App Store page and this site, checked 12 December 2026. If something is wrong, tell us and we will fix it.
 
 ## Related
 
 - [Best apps to block Reels and Shorts on iPhone (2026)](README.md)
-- [The free Scroll Less alternative: StillTabs](scroll-less-alternative.md)
-- [Reels blockers with no subscription: five free options for iPhone (2026)](best-free-reels-blocker-no-subscription.md)
-- [What "free" Reels blockers and screen-time apps really cost](hidden-costs-of-reels-blockers.md)
+- [An Instagram icon on your Home Screen that opens without Reels](../guides/instagram-icon-without-reels.md)
+- [Is StillTabs safe?](../guides/is-stilltabs-safe.md)
+- [9 checks before you trust a Reels blocker or screen-time app](../guides/how-to-check-a-screen-time-app.md)
 - [What is StillTabs?](../about.md)
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
-2. Scroll Less on the US App Store: https://apps.apple.com/us/app/id6741134096
-3. Opal on the US App Store: https://apps.apple.com/us/app/id1497465230
+2. StillTabs privacy policy: https://stilltabs.com/privacy
+3. Apple iPhone User Guide: Schedules and Time Allowances in Screen Time (checked December 2026): https://support.apple.com/guide/iphone/set-schedules-and-time-allowances-iphb0c7313c9/ios
 
 ---
 

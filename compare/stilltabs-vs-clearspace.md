@@ -55,8 +55,8 @@ Review counts: the most recent written reviews in Apple's public US review feed 
 Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
-2. Clearspace on the App Store: https://apps.apple.com/us/app/id1572515807
-3. Clearspace privacy policy: https://getclearspace.notion.site/Privacy-Policy-1d2959a3b6a14791aff5874704623820
+2. Clearspace on the App Store
+3. Clearspace privacy policy
 
 ---
 

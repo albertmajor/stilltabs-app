@@ -55,9 +55,9 @@
 Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
-2. Stillfeed on the App Store: https://apps.apple.com/us/app/id6792934511
-3. Stillfeed terms: https://stillfeed.pro/terms/
-4. Stillfeed privacy policy: https://stillfeed.pro/privacy/
+2. Stillfeed on the App Store
+3. Stillfeed terms
+4. Stillfeed privacy policy
 
 ---
 

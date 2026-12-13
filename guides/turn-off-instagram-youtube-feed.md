@@ -1,12 +1,12 @@
 # How to turn off your Instagram and YouTube feed on iPhone (and keep your DMs)
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **Neither Instagram nor YouTube lets you turn off the home feed, but StillTabs, a free iPhone app, can: its Strict mode hides the Instagram home feed and opens YouTube on your subscriptions, and its Blackout mode leaves only search, profiles and your DMs.** You still reach anything you go looking for. What goes is the endless list chosen for you. Both modes are free, and you can switch back any time.
 
 ## What Instagram and YouTube let you do
 
-- **Instagram** has no setting to turn off the home feed. You can tap Instagram at the top left and pick Following or Favorites for a chronological feed of people you follow, but the app opens on the regular Home feed again next time. Coming in StillTabs 1.3.2 (now with Apple, expected in the next few days): a Latest option that opens the Following feed and remembers it. [More on the Following feed](instagram-following-feed.md).
+- **Instagram** has no setting to turn off the home feed. You can tap Instagram at the top left and pick Following or Favorites for a chronological feed of people you follow, but the app opens on the regular Home feed again next time. A StillTabs option that opens the Following feed and remembers it is planned for a future update. [More on the Following feed](instagram-following-feed.md).
 
 - **YouTube** has no setting either. YouTube says that with watch history turned off and no recent history, recommendations on the homepage are removed, but your history stops being saved too. [More on subscriptions only](youtube-subscriptions-only.md).
 
@@ -42,7 +42,7 @@ Settings → Blocking Mode lists exactly what each mode removes on each platform
 
 |   | Standard | Strict | Blackout |
 |---|---|---|---|
-| Instagram home feed | People you follow, no suggested posts (coming in 1.3.2, days away: Home or Latest, your choice) | Hidden (stories stay) | Hidden, with stories |
+| Instagram home feed | People you follow, no suggested posts | Hidden (stories stay) | Hidden, with stories |
 | Instagram Explore | Grid hidden | Grid hidden | Hidden |
 | Reels | Tab and Reels scrolling gone | Gone everywhere | Gone everywhere |
 | YouTube home | Kept, without Shorts | Opens on subscriptions | Hidden; opens on search |
@@ -53,15 +53,23 @@ Settings → Blocking Mode lists exactly what each mode removes on each platform
 
 *What each StillTabs mode does, from the app's own mode list (version 1.3.1).*
 
-## Other apps that hide the feed
+## Why StillTabs for this
 
-- **FeedOff** has a toggle for each part it hides, and an optional "hide the whole feed" on Instagram. [StillTabs vs FeedOff](../compare/stilltabs-vs-feedoff.md).
+- **One tap, every platform.** Changing the mode changes Instagram, YouTube and X together.
 
-- **minulo** can hide every Instagram tab except DMs, free. [StillTabs vs minulo](../compare/stilltabs-vs-minulo.md).
+- **The strictest mode is free.** Strict and Blackout cost nothing, like Off and Standard. There is no subscription and no in-app purchase.
 
-- **Nope**, a free app with its own web view and a Safari extension, can hide the YouTube Home feed on youtube.com so it opens on Subscriptions. Its App Store label lists data linked to you, and its analytics are on. [StillTabs vs Nope](../compare/stilltabs-vs-nope.md).
+- **You can step back.** On a day you want your feed, switch to Standard and switch back later.
 
-Where StillTabs differs: one tap changes Instagram, YouTube and X together, the strictest mode is free, and you can step back to Standard on a day you want your feed. All the options are in [our comparison of 19 apps](../compare/README.md).
+- **No permissions.** No Screen Time access and no screen broadcast. Analytics stay off unless you turn them on.
+
+## What StillTabs doesn't do (yet)
+
+- **It doesn't change the official apps.** The feed is turned off inside StillTabs. Its Home Screen icons named Instagram and YouTube open StillTabs, so the habit tap lands there; iPhone's own Screen Time can lock the official apps if you want that too.
+
+- **iPhone only**, iOS 16 or later. No Android version, and the desktop browser extension isn't out yet.
+
+- **No TikTok, Snapchat or Threads.**
 
 ## What people tell us about StillTabs
 
@@ -113,15 +121,12 @@ Yes. All four StillTabs modes are free. StillTabs has no subscription and no in-
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
 1. StillTabs on the App Store: https://apps.apple.com/us/app/id6761367777
 2. Instagram: Favorites and Following feeds: https://about.instagram.com/blog/announcements/favorites-and-following
 3. YouTube Help: watch history and Home recommendations: https://support.google.com/youtube/answer/95725?hl=en&co=GENIE.Platform%3DiOS
 4. X Help: about your timeline: https://help.x.com/en/using-x/x-timeline
-5. FeedOff on the App Store: https://apps.apple.com/us/app/id6815511380
-6. minulo on the App Store: https://apps.apple.com/us/app/id6809352229
-7. Nope on the App Store: https://apps.apple.com/us/app/id6768192042
 
 ---
 

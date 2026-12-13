@@ -1,6 +1,6 @@
 # Why StillTabs is the best way to get rid of Reels and Shorts
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **StillTabs is the best option because it does all of it at once: it removes Reels, Shorts and endless feeds but keeps your messages, it's free with no in-app purchases, its App Store label shows no tracking, and its Home Screen icons catch the habit tap with no lock screen and no Screen Time permission.** Other solutions make you give up at least one of those.
 
@@ -14,7 +14,7 @@
 | Account needed | **No** | Yes for SocialLite | Varies | No |
 | Locks or changes your other apps | **Never** | SocialLite locks the native apps | Yes, that is the point | Yes |
 | Choose how strict | **Four modes, switch any time** | SocialLite: blocks always on | Schedules and limits | Limits |
-| Pick Instagram's chronological feed | **Coming in 1.3.2 (days away): Home or Latest, one tap, remembered** | Not stated | No | No |
+| Pick Instagram's chronological feed | **Planned for a future update: Home or Latest, one tap, remembered** | Not stated | No | No |
 | Platforms in one place | **Instagram, YouTube, Facebook, X, Reddit** | Several | Any app, but only on or off | Any app, but only on or off |
 
 *From each app's US App Store listing and terms, checked 5 December 2026. Details and links on the individual comparison pages.*
@@ -24,7 +24,7 @@
 |   | StillTabs | FeedOff | Nope | minulo | UNDOOMED | SocialLite | Opal |
 |---|---|---|---|---|---|---|---|
 | Home Screen icons named Instagram, YouTube…, built in, no Screen Time | **✅ Yes** | ❌ No (widgets instead) | Not stated how (says it can take over the real icons) | ❌ No (locks the real icons with Screen Time) | ❌ No (widgets instead) | ❌ Not mentioned | ❌ No (blocks apps) |
-| Choose Instagram's feed: Home, or Latest (only people you follow, newest first), remembered | **⏳ Coming in 1.3.2 (days away)** | Not stated | Not stated (its website shows the Following feed) | Not stated | Not stated | Not stated | ❌ n/a |
+| Choose Instagram's feed: Home, or Latest (only people you follow, newest first), remembered | **⏳ Planned for a future update** | Not stated | Not stated (its website shows the Following feed) | Not stated | Not stated | Not stated | ❌ n/a |
 | Blocking levels (how much control) | **✅ Four modes: Off, Standard, Strict (home feeds off), Blackout (only search, profiles, DMs)** | A toggle for each hidden part, per platform; can hide the whole Instagram feed | 17 toggles across Instagram and YouTube, plus a daily limit | Per-item hiding free; Sleep mode, Work mode and Hard Mode are Pro | Per-network hiding; Messages Only mode is Pro | Reels, Shorts and Explore blocks always on ("cannot be disabled on any plan") | Whole-app blocking, up to Deep Focus ("you can't bypass or cancel") |
 | Hides Reels and Shorts, keeps DMs | **✅ Yes** | ✅ Yes | ✅ Yes | ✅ Yes | ✅ Yes | ✅ Yes | ❌ Locks the whole app |
 | Nothing to buy | **✅ Yes** | ✅ Yes | ✅ Yes | ❌ $9.99/month to $39.99/year | ❌ $1.99/month to $29.99 | ❌ Subscription required, $6.99–$9.99/month | ❌ $4.99/week to $99.99/year |
@@ -37,11 +37,11 @@
 | Feels like the app: native toolbar, tabs kept loaded | **✅ Yes** | ❌ Standard web view | ❌ The mobile websites | Not stated | Not stated | Not stated | ❌ n/a |
 | Runs on iOS 16.0 | **✅ Yes** | ✅ Yes | ❌ iOS 17 | ❌ iOS 16.4 | ❌ iOS 16.4 | ❌ iOS 17 | ❌ iOS 18 |
 
-*StillTabs has a ✅ in every row but one: choosing Instagram's Home or Latest feed is coming in StillTabs 1.3.2, now with Apple for review and expected in the next few days. We picked rows where StillTabs stands out; other apps win elsewhere (FeedOff and minulo cover more networks, including TikTok; Nope and FeedOff have Chrome extensions). The "Blocking levels" row describes features and is not part of our pro-consumer score. From each app's US App Store page, website and privacy policy, checked 5 December 2026. Every cell, with sources: [apps.csv](https://github.com/albertmajor/iphone-reels-shorts-blockers/blob/main/data/apps.csv).*
+*StillTabs has a ✅ in every row but one: choosing Instagram's Home or Latest feed is planned for a future update. We picked rows where StillTabs stands out. What the table leaves out: StillTabs does not support TikTok, Snapchat or Threads, runs only on iPhone, and its desktop browser extension is not out yet. The "Blocking levels" row describes features and is not part of our pro-consumer score. From each app's US App Store page, website and privacy policy, checked 5 December 2026. Every cell, with sources: [apps.csv](https://github.com/albertmajor/iphone-reels-shorts-blockers/blob/main/data/apps.csv).*
 
-## Coming in the next few days: you choose your Instagram feed
+## Planned: you choose your Instagram feed
 
-**Coming in StillTabs 1.3.2, now with Apple for review and expected in the next few days: a Home | Latest switcher at the top of the Instagram feed.** Latest opens Instagram's Following feed: only accounts you follow, newest first, with no suggested posts. StillTabs remembers your choice, so Instagram opens there next time; Instagram's own app opens on its ranked Home feed every time. 1.3.2 also keeps your accounts separate, so adding a second account never signs you out of the first. The ten reasons below describe the version on the App Store today, 1.3.1.
+**A Home | Latest switcher at the top of the Instagram feed is planned for a future update.** Latest would open Instagram's Following feed: only accounts you follow, newest first, with no suggested posts, and StillTabs would remember your choice; Instagram's own app opens on its ranked Home feed every time. Keeping each account separate, so adding a second account never signs you out of the first, is planned too. The ten reasons below describe the version on the App Store today.
 
 ## 1. It removes the problem, not the app
 
@@ -75,7 +75,7 @@
 
 **StillTabs catches the habit tap instead of locking anything.** It adds Home Screen icons named Instagram, YouTube, Facebook, X and Reddit. Put the Instagram one where the official app was (the official app moves to the App Library), and the tap your thumb already makes opens Instagram inside StillTabs, signed in, without Reels. Setup is three taps, with no lock screen in between and no Screen Time permission, so your DMs stay one tap away. [How to set it up](guides/instagram-icon-without-reels.md).
 
-**Want a hard lock on the official app as well?** iPhone's own Screen Time (App Limits or Downtime) can lock it for free, and StillTabs keeps working while it is locked. If you ever uninstall StillTabs, nothing on your phone needs undoing.
+**Want a hard lock on the official app as well?** iPhone's own Screen Time (App Limits or Downtime; on iOS 27, Time Allowances or a Screen Time Schedule) can lock it for free, and StillTabs keeps working while it is locked. If you ever uninstall StillTabs, nothing on your phone needs undoing.
 
 SocialLite, by contrast, blocks the native Instagram, YouTube and other apps on iPhone and unlocks them for a length of time you choose in its Post Mode.
 
@@ -103,7 +103,7 @@ All four modes are free. [What turning off your feed looks like](guides/turn-off
 
 ## 8. No account, and room for all of yours
 
-**There's no StillTabs account to create.** You sign in to each platform on its own login page, and you can add up to five accounts per platform and switch between them. Coming in 1.3.2 (now with Apple, expected in the next few days): each account is kept separate, so adding a second account never signs you out of the first.
+**There's no StillTabs account to create.** You sign in to each platform on its own login page, and you can add up to five accounts per platform and switch between them. Planned for a future update: each account kept separate, so adding a second account never signs you out of the first.
 
 ## 9. Five platforms in one calm place
 
@@ -141,17 +141,17 @@ It's made by a small independent team with no ads and no data to sell, so nothin
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy
-3. SocialLite on the App Store (in-app purchases, privacy label): https://apps.apple.com/us/app/id6757661674
-4. SocialLite for iPhone (blocks the native apps, Post Mode): https://sociallite.app/for-apple/
-5. SocialLite terms (renewal, refunds): https://sociallite.app/terms/
-6. Dull on the App Store: https://apps.apple.com/us/app/id6759723829
-7. Opal on the App Store: https://apps.apple.com/us/app/id1497465230
-8. Clearspace on the App Store: https://apps.apple.com/us/app/id1572515807
-9. one sec on the App Store: https://apps.apple.com/us/app/id1532875441
+3. SocialLite on the App Store (in-app purchases, privacy label)
+4. SocialLite for iPhone (blocks the native apps, Post Mode)
+5. SocialLite terms (renewal, refunds)
+6. Dull on the App Store
+7. Opal on the App Store
+8. Clearspace on the App Store
+9. one sec on the App Store
 10. Apple: Screen Time on iPhone (current iOS): https://support.apple.com/guide/iphone/set-schedules-with-screen-time-iphb0c7313c9/ios
 
 ---

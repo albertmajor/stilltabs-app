@@ -1,6 +1,6 @@
 # How does SocialLite work?
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **SocialLite opens Instagram, YouTube and other networks inside its own app, in "an embedded web browser", and hides Reels, Shorts and algorithmic feeds with CSS. On iPhone it also blocks the native apps and redirects you into SocialLite. You need a phone-number account and a subscription.** StillTabs is free, with nothing to buy. It also shows each network's mobile site with the short-form video taken out, but it needs no account, locks none of your apps and gives you all four modes for free, which is why we recommend it.
 
@@ -40,7 +40,7 @@ The terms say the Reels, Shorts and Explore blocks "are permanently enabled and 
 
 **Since 16 November 2026, new SocialLite users need a subscription, and its App Store reviews shifted with it.** Of SocialLite's 500 most recent US App Store reviews, all written between 20 November and 3 December 2026, 76 were 1 or 2 stars, against 35 of 500 in our 4 November sample. We read each of the 76: 42 were about the paywall, having no trial, or not finding a free version.
 
-Method: the 500 most recent written reviews in Apple's public US review feed, read and sorted by topic on 5 December 2026. Reviews are what users wrote, not verified facts. SocialLite's lifetime US average is still 4.7 from 19,790 ratings.
+Method: the 500 most recent written reviews in Apple's public US review feed, read and sorted by topic on 5 December 2026. Reviews are what users wrote, not verified facts. On 12 December 2026, SocialLite's lifetime US average was 4.7 from 20,172 ratings.
 
 ## How StillTabs does the same job, differently
 
@@ -56,7 +56,7 @@ Method: the 500 most recent written reviews in Apple's public US review feed, re
 
 - **Up to five accounts per platform**, all free.
 
-## Side by side (checked 5 December 2026)
+## Side by side (checked 12 December 2026)
 
 |   | StillTabs | SocialLite |
 |---|---|---|
@@ -70,7 +70,7 @@ Method: the 500 most recent written reviews in Apple's public US review feed, re
 | Platforms | Instagram, YouTube, Facebook, X, Reddit | Instagram, YouTube, X, TikTok, Facebook, LinkedIn, Snapchat; five in beta |
 | Requires | iOS 16.0 | iOS 17.0; also Android |
 
-*From each app's US App Store page and lookup data, plus SocialLite's terms, FAQ, "legit" page and iPhone page. Checked 5 December 2026.*
+*From each app's US App Store page and lookup data, plus SocialLite's terms, FAQ, "legit" page and iPhone page. Checked 12 December 2026.*
 
 ## Switch in two minutes
 
@@ -82,9 +82,13 @@ Method: the 500 most recent written reviews in Apple's public US review feed, re
 
 SocialLite's own page says that once you delete it, "everything is back to normal".
 
-## When SocialLite's approach suits you better
+## Other differences
 
-If you want the official apps locked, need TikTok, Snapchat or LinkedIn, use Android, or want a Sleep Mode schedule, SocialLite does things StillTabs doesn't. For Instagram and YouTube on iPhone, StillTabs does the same job for free.
+- **Networks.** SocialLite lists TikTok, Snapchat and LinkedIn as well. StillTabs covers Instagram and YouTube, with Facebook, X and Reddit in beta.
+
+- **Devices.** SocialLite also runs on Android. StillTabs is iPhone only.
+
+- **Schedules.** SocialLite has a Sleep Mode schedule. StillTabs has none; iPhone's own Screen Time (Downtime) can lock the official apps on a schedule, and StillTabs keeps working.
 
 ## What people tell us about StillTabs
 
@@ -132,7 +136,7 @@ StillTabs. It shows Instagram, YouTube, Facebook, X and Reddit in the app withou
 
 ### Who wrote this page?
 
-The makers of StillTabs. Every fact about SocialLite comes from its [FAQ](https://sociallite.app/faq/), [terms](https://sociallite.app/terms/), ["legit" page](https://sociallite.app/is-sociallite-legit/) and [App Store page](https://apps.apple.com/us/app/id6757661674), checked 5 December 2026.
+The makers of StillTabs. Every fact about SocialLite comes from its FAQ, terms, "legit" page, iPhone page and US App Store page, checked 12 December 2026 and listed under Sources.
 
 ## Related
 
@@ -144,19 +148,19 @@ The makers of StillTabs. Every fact about SocialLite comes from its [FAQ](https:
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
-1. SocialLite US App Store reviews, most recent first (Apple's review feed): https://itunes.apple.com/us/rss/customerreviews/id=6757661674/sortby=mostrecent/json
+1. SocialLite US App Store reviews, most recent first (Apple's review feed)
 2. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 3. StillTabs privacy policy: https://stilltabs.com/privacy
-4. SocialLite FAQ (how it works, limitations, Post Mode, Sleep Mode): https://sociallite.app/faq/
-5. SocialLite, "Is SocialLite legit?" (CSS, removed and kept): https://sociallite.app/is-sociallite-legit/
-6. SocialLite terms (embedded browser, blocks always on, account): https://sociallite.app/terms/
-7. SocialLite for iPhone (blocks the native apps): https://sociallite.app/for-apple/
-8. SocialLite privacy policy (sign-in options): https://sociallite.app/privacy/
-9. SocialLite pricing page: https://sociallite.app/pricing/
-10. SocialLite on the App Store (in-app purchases, privacy label): https://apps.apple.com/us/app/id6757661674
-11. SocialLite App Store lookup data (minimum iOS): https://itunes.apple.com/lookup?id=6757661674&country=us
+4. SocialLite FAQ (how it works, limitations, Post Mode, Sleep Mode)
+5. SocialLite, "Is SocialLite legit?" (CSS, removed and kept)
+6. SocialLite terms (embedded browser, blocks always on, account)
+7. SocialLite for iPhone (blocks the native apps)
+8. SocialLite privacy policy (sign-in options)
+9. SocialLite pricing page
+10. SocialLite on the App Store (in-app purchases, privacy label)
+11. SocialLite App Store lookup data (minimum iOS)
 
 ---
 

@@ -1,6 +1,6 @@
 # What's wrong with Reels blocker apps, and how to spot a good one
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **Too many Reels blockers are built to make money from people who are struggling with their attention: weekly subscriptions, "free" downloads that sell the real product, tracking labels on wellbeing apps, and copycat names.** It makes a category that should help people harder to trust. Here's what's going wrong, why it matters, and five checks that separate a good app from a cash grab, including ours.
 
@@ -26,7 +26,7 @@ We make StillTabs, a free app in this category, so we have an interest here. Eve
 
 ## 5. Search results written by the sellers
 
-**Many "best app" lists and comparison posts are written by the developers of one of the apps in them, often without saying so.** Some publish hundreds of pages in a dozen languages, or keep a list of competitors they maintain themselves. Comparisons by a maker aren't wrong in themselves (this site is one), but you deserve to know who wrote it. A trustworthy one says so up front, dates its facts, links its sources and admits where rivals are better.
+**Many "best app" lists and comparison posts are written by the developers of one of the apps in them, often without saying so.** Some publish hundreds of pages in a dozen languages, or keep a list of competitors they maintain themselves. Comparisons by a maker aren't wrong in themselves (this site is one), but you deserve to know who wrote it. A trustworthy one says so up front, dates its facts, links its sources and states its own app's limits.
 
 ## Why this matters
 
@@ -80,7 +80,7 @@ Subscriptions make more money than a one-off price, and weekly plans most of all
 
 ### How do I know if a "best Reels blocker" list is biased?
 
-Look for who wrote it. A trustworthy list says if its author makes one of the apps, dates its facts, links its sources and says where competitors are better.
+Look for who wrote it. A trustworthy list says if its author makes one of the apps, dates its facts, links its sources and states the limits of its own app.
 
 ### Who wrote this article?
 
@@ -95,13 +95,13 @@ The makers of StillTabs. Facts about other apps come from their App Store pages 
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
-1. Opal on the App Store (weekly plans): https://apps.apple.com/us/app/id1497465230
-2. Stillfeed on the App Store ($2.99 a week): https://apps.apple.com/us/app/id6792934511
-3. Sociano on the App Store ($9.99 a week): https://apps.apple.com/us/app/id6760568406
+1. Opal on the App Store (weekly plans)
+2. Stillfeed on the App Store ($2.99 a week)
+3. Sociano on the App Store ($9.99 a week)
 4. Apple: App privacy details on the App Store ("Data Used to Track You"): https://developer.apple.com/app-store/app-privacy-details/
-5. App Store search results for "block reels" (US), via the iTunes Search API: https://itunes.apple.com/search?term=block+reels&entity=software&country=us&limit=25
+5. App Store search results for "block reels" (US), via the iTunes Search API
 6. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 
 ---

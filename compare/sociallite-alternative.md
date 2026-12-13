@@ -1,6 +1,6 @@
 # The free SocialLite alternative: StillTabs
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **The closest free alternative to SocialLite is StillTabs.** Both show Instagram, YouTube and other platforms without Reels and Shorts. StillTabs is free with no in-app purchases, has no "Data Used to Track You" App Store label, and handles the habit tap without a lock: its Home Screen icon named Instagram opens Instagram inside StillTabs. Since 16 November 2026, new SocialLite users need a subscription (its terms), up to $9.99 a month or $47.90 a year, and its label lists Identifiers as data used to track you.
 
@@ -65,15 +65,15 @@ On iPhone, SocialLite "blocks the original Instagram, YouTube, TikTok, and other
 
 **StillTabs catches the habit tap instead of locking anything.** It adds Home Screen icons named Instagram, YouTube, Facebook, X and Reddit. Put the Instagram one where the official app was (the official app moves to the App Library), and the tap your thumb already makes opens Instagram inside StillTabs, signed in, without Reels. Setup is three taps, with no lock screen in between and no Screen Time permission, so your DMs stay one tap away. [How to set it up](../guides/instagram-icon-without-reels.md).
 
-**Want a hard lock on the official app as well?** iPhone's own Screen Time (App Limits or Downtime) can lock it for free, and StillTabs keeps working while it is locked. If you ever uninstall StillTabs, nothing on your phone needs undoing.
+**Want a hard lock on the official app as well?** iPhone's own Screen Time (App Limits or Downtime; on iOS 27, Time Allowances or a Screen Time Schedule) can lock it for free, and StillTabs keeps working while it is locked. If you ever uninstall StillTabs, nothing on your phone needs undoing.
 
 ## How it feels to use
-
-**Coming in StillTabs 1.3.2, now with Apple for review and expected in the next few days: you choose your Instagram feed.** A Home | Latest switcher sits at the top of the feed; Latest opens Instagram's Following feed, only people you follow, newest first, and StillTabs remembers it.
 
 **StillTabs is built to feel like the Instagram app, not like a website in a frame.** It draws Instagram's bottom toolbar natively, in Instagram's own style, and keeps Home, Search, messages and your profile each loaded in the background, so switching tabs is instant instead of a page reload. The feed runs full-screen under the top bar, as it does in the app.
 
 **Getting around is a gesture, not a button.** In SocialLite, a floating button sits over the page and takes you back to its home screen (from our own use of the app, November 2026). StillTabs has nothing floating over the content: swipe in from the lower-left edge to go back to the launcher, or pull right from the left edge to go back a page.
+
+Planned for a future update: a Home | Latest switcher at the top of the feed, where Latest opens Instagram's Following feed, only people you follow, newest first, and is remembered.
 
 ## You choose how strict it is
 
@@ -89,9 +89,15 @@ SocialLite's terms say its Reels, Shorts and Explore blocks are permanently on. 
 
 All four modes are free. [What turning off your feed looks like](../guides/turn-off-instagram-youtube-feed.md).
 
-## When SocialLite may suit you better
+## What StillTabs doesn't do (yet)
 
-If you use **Android**, or need **TikTok or Snapchat**, StillTabs doesn't cover those yet. For Instagram, YouTube and Facebook on iPhone, StillTabs does the same job for free.
+- **Android:** StillTabs is iPhone only for now (iOS 16 or later).
+
+- **TikTok, Snapchat, Threads, LinkedIn and Pinterest:** not supported. StillTabs covers Instagram and YouTube, with Facebook, X and Reddit in beta.
+
+- **Locking the official apps:** StillTabs never locks other apps itself. iPhone's own Screen Time can lock the official app for free, and StillTabs keeps working.
+
+For Instagram and YouTube on iPhone, StillTabs removes Reels and Shorts for free, with nothing to subscribe to.
 
 ## What people tell us about StillTabs
 
@@ -125,19 +131,19 @@ If you use **Android**, or need **TikTok or Snapchat**, StillTabs doesn't cover 
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy
-3. SocialLite on the App Store (in-app purchases, privacy label): https://apps.apple.com/us/app/id6757661674
-4. SocialLite terms (renewal, refunds): https://sociallite.app/terms/
-5. SocialLite privacy policy: https://sociallite.app/privacy/
-6. SocialLite FAQ (platforms in beta, native app): https://sociallite.app/faq/
-7. SocialLite for iPhone (blocks the native apps, Post Mode): https://sociallite.app/for-apple/
-8. SocialLite, "Is SocialLite legit?": https://sociallite.app/is-sociallite-legit/
-9. SocialLite, privacy and data page: https://sociallite.app/privacy-and-data/
-10. SocialLite, "Does SocialLite collect data?": https://sociallite.app/does-sociallite-collect-data/
-11. SocialLite App Store reviews: https://apps.apple.com/us/app/sociallite-block-reels-shorts/id6757661674?see-all=reviews
+3. SocialLite on the App Store (in-app purchases, privacy label)
+4. SocialLite terms (renewal, refunds)
+5. SocialLite privacy policy
+6. SocialLite FAQ (platforms in beta, native app)
+7. SocialLite for iPhone (blocks the native apps, Post Mode)
+8. SocialLite, "Is SocialLite legit?"
+9. SocialLite, privacy and data page
+10. SocialLite, "Does SocialLite collect data?"
+11. SocialLite App Store reviews
 
 ---
 

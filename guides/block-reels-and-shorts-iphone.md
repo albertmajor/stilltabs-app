@@ -1,6 +1,6 @@
 # How to block Reels and Shorts on iPhone (free, and you keep your DMs)
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **To block Reels and Shorts on iPhone for free, install StillTabs and open Instagram, YouTube or Facebook from it.** Standard mode removes Reels, Shorts, Explore and autoplay inside each platform and keeps your DMs, search and the people you follow. No subscription, no account, no tracking.
 
@@ -16,17 +16,19 @@
 
 5. **Add the widget** to your Home Screen if you like, so StillTabs is what you reach for instead of the native apps.
 
-## Other ways to block Reels on iPhone
+## How the other methods differ
 
-- **Nope** opens Instagram and YouTube in its own web view and includes a Safari extension; it is free, with analytics on. **ScrollGuard** is a Safari extension with a Pro plan.
+**No iOS app can change what the official Instagram or YouTube apps show**, so every Reels blocker works around that in one of four ways. StillTabs needs none of the trade-offs below:
 
-- **Scroll Less** blocks inside the official apps by watching your screen through an iOS screen broadcast. Premium from $4.99.
+- **Safari extensions** only work on the websites in Safari, switched on per site in Settings.
 
-- **minulo and Fluid Friction** open the platforms in their own app, like StillTabs, with paid plans for extra features.
+- **Screen broadcast blockers** need an iOS screen broadcast, the system feature used for screen recording, running so they can see your screen.
 
-- **Opal, one sec, ScreenZen and Screen Time** limit whole apps, so your DMs get locked along with the Reels.
+- **Whole-app blockers and Screen Time** limit the whole app, so your DMs get locked along with the Reels.
 
-All 19, with prices and privacy labels: [best apps to block Reels and Shorts on iPhone](../compare/README.md).
+- **Other apps that open the platforms inside themselves** work like StillTabs, but most sell a subscription or keep features for a paid tier. StillTabs has no in-app purchases at all.
+
+Prices and privacy labels of 19 apps, checked 5 December 2026: [best apps to block Reels and Shorts on iPhone](../compare/README.md).
 
 ## Why not just block the apps?
 
@@ -88,7 +90,7 @@ No. Screen Time limits whole apps and websites. Blocking Instagram with it also 
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy

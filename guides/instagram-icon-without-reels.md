@@ -64,9 +64,9 @@ Whole-app blockers such as Opal and one sec work on the original app: they lock 
 Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
-2. SocialLite for iPhone (blocks the native apps, Post Mode): https://sociallite.app/for-apple/
-3. Opal on the App Store: https://apps.apple.com/us/app/id1497465230
-4. one sec on the App Store: https://apps.apple.com/us/app/id1532875441
+2. SocialLite for iPhone (blocks the native apps, Post Mode)
+3. Opal on the App Store
+4. one sec on the App Store
 
 ---
 

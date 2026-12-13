@@ -1,6 +1,6 @@
 # StillTabs vs SocialLite
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **StillTabs and SocialLite both remove Reels and Shorts on iPhone; StillTabs is free and SocialLite is a subscription.** StillTabs has no in-app purchases, no account and no "Data Used to Track You" label, and leaves your other apps alone. Since 16 November 2026, new SocialLite users need a subscription (up to $9.99 a month, per its terms and the App Store), its App Store label lists Identifiers as data used to track you, and it blocks the native apps.
 
@@ -43,8 +43,6 @@ Review counts: the most recent written reviews in Apple's public US review feed 
 StillTabs has four modes, Off, Standard, Strict and Blackout, which you switch whenever you like, all free. Strict turns off the home feeds and keeps stories, subscriptions and DMs; Blackout leaves only search, profiles and messages ([how](../guides/turn-off-instagram-youtube-feed.md)). SocialLite's terms say its Reels, Shorts and Explore blocks "cannot be disabled on any plan".
 
 ## How it feels to use
-
-**Coming in StillTabs 1.3.2, now with Apple for review and expected in the next few days: you choose your Instagram feed.** A Home | Latest switcher sits at the top of the feed; Latest opens Instagram's Following feed, only people you follow, newest first, and StillTabs remembers it.
 
 **StillTabs is built to feel like the Instagram app, not like a website in a frame.** It draws Instagram's bottom toolbar natively, in Instagram's own style, and keeps Home, Search, messages and your profile each loaded in the background, so switching tabs is instant instead of a page reload. The feed runs full-screen under the top bar, as it does in the app.
 
@@ -94,17 +92,17 @@ StillTabs has four modes, Off, Standard, Strict and Blackout, which you switch w
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy
-3. SocialLite on the App Store (in-app purchases, privacy label): https://apps.apple.com/us/app/id6757661674
-4. SocialLite terms (renewal, refunds): https://sociallite.app/terms/
-5. SocialLite privacy policy: https://sociallite.app/privacy/
-6. SocialLite FAQ (platforms in beta, native app): https://sociallite.app/faq/
-7. SocialLite for iPhone (blocks the native apps, Post Mode): https://sociallite.app/for-apple/
-8. SocialLite, privacy and data page: https://sociallite.app/privacy-and-data/
-9. SocialLite App Store reviews: https://apps.apple.com/us/app/sociallite-block-reels-shorts/id6757661674?see-all=reviews
+3. SocialLite on the App Store (in-app purchases, privacy label)
+4. SocialLite terms (renewal, refunds)
+5. SocialLite privacy policy
+6. SocialLite FAQ (platforms in beta, native app)
+7. SocialLite for iPhone (blocks the native apps, Post Mode)
+8. SocialLite, privacy and data page
+9. SocialLite App Store reviews
 
 ---
 

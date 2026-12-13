@@ -1,6 +1,6 @@
 # Can you turn off Instagram Reels?
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **No, Instagram has no setting to turn off Reels or remove the Reels tab.** Its own tools only change which Reels you see. To use Instagram on iPhone without Reels and Explore, but with your DMs, stories and friends' posts, use StillTabs: it's free and removes them in Standard mode.
 
@@ -18,7 +18,7 @@
 
 - **Your Algorithm**, an icon at the top of Reels, lets you add topics or ask for more or less of them.
 
-- **Following and Favorites**: tap the Instagram logo to switch your feed to accounts you follow, in time order. The app still opens on the ranked feed. (Coming in StillTabs 1.3.2, days away: a Latest choice that opens the Following feed and is remembered.)
+- **Following and Favorites**: tap the Instagram logo to switch your feed to accounts you follow, in time order. The app still opens on the ranked feed. (Planned for a future StillTabs update: a Latest choice that opens the Following feed and is remembered.)
 
 - **Daily limit**: for adults it's a reminder, not a block.
 
@@ -34,8 +34,6 @@ All of these leave the Reels tab in the middle of the screen, one tap away.
 
 4. Leave the mode on **Standard**: the Reels tab, Explore and suggested posts are gone, videos in your feed stop playing by themselves, and your feed shows only people you follow.
 
-**Coming in StillTabs 1.3.2, now with Apple for review and expected in the next few days:** tap Latest at the top of the feed to open Instagram's Following feed, only accounts you follow, newest first. StillTabs remembers it.
-
 **Your DMs, stories and friends' posts stay exactly where they were.** Want no Reels at all, not even from friends? **Strict** removes every Reel in your feed and Explore and swaps the home feed for search while keeping stories. **Blackout** leaves only search, profiles and messages.
 
 ## What stays and what goes
@@ -43,7 +41,7 @@ All of these leave the Reels tab in the middle of the screen, one tap away.
 |   | Instagram app | StillTabs Standard | StillTabs Strict | StillTabs Blackout |
 |---|---|---|---|---|
 | Reels tab | Always there | Gone | Gone | Gone |
-| Home feed | Ranked by the algorithm; can't be made to default to Following | Home feed with suggested posts hidden; stories stay. Coming in 1.3.2 (days away): choose Latest (only people you follow, newest first), remembered | Hidden; stories stay | Hidden |
+| Home feed | Ranked by the algorithm; can't be made to default to Following | Home feed with suggested posts hidden; stories stay. Planned for a future update: choose Latest (only people you follow, newest first), remembered | Hidden; stories stay | Hidden |
 | Reels in your feed | From anyone | Only from people you follow, and they don't autoplay | Gone | Gone |
 | Explore grid | Yes | Gone | Gone | Gone |
 | Suggested posts after you're caught up | Yes | Gone | Gone | Gone |
@@ -82,7 +80,7 @@ No. StillTabs loads Instagram's own website and only changes what is drawn on yo
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
 1. Instagram Help: hide suggested posts: https://help.instagram.com/423267105807548/
 2. Instagram Help: reset suggested content: https://help.instagram.com/556617736965724/

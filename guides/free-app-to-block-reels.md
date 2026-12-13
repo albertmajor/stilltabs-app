@@ -66,7 +66,7 @@ Yes. StillTabs removes the Shorts tab, Shorts shelves and autoplaying previews f
 
 ### Are Reels blockers really free?
 
-Few are. Most are free to download and then sell a subscription: SocialLite now requires a subscription for new users (up to $9.99 a month), Opal bills from $4.99 a week. StillTabs and Nope have no in-app purchases at all.
+Few are. Most are free to download and then sell a subscription: SocialLite now requires a subscription for new users (up to $9.99 a month), Opal bills from $4.99 a week. StillTabs has no in-app purchases at all, and every mode is free.
 
 ### Does a free Reels blocker see my messages?
 
@@ -84,11 +84,11 @@ StillTabs does not. Pages load straight from Instagram on your phone, there is n
 Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
-2. SocialLite on the App Store (in-app purchases, privacy label): https://apps.apple.com/us/app/id6757661674
-3. Dull terms: https://getdull.app/terms
-4. Opal on the App Store: https://apps.apple.com/us/app/id1497465230
-5. Stillfeed on the App Store: https://apps.apple.com/us/app/id6792934511
-6. minulo on the App Store: https://apps.apple.com/us/app/id6809352229
+2. SocialLite on the App Store (in-app purchases, privacy label)
+3. Dull terms
+4. Opal on the App Store
+5. Stillfeed on the App Store
+6. minulo on the App Store
 7. Apple: Screen Time schedules on iPhone (iOS 26): https://support.apple.com/guide/iphone/set-schedules-with-screen-time-iphb0c7313c9/26/ios/26
 
 ---

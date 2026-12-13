@@ -1,6 +1,6 @@
 # Is SocialLite free? Not for new users any more
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
 **No, not for new users. SocialLite is free to download, but its terms (updated 16 November 2026) say "A subscription is required for new signups; there is no universal free tier or separate Pro upgrade."** Its website gives $9.99 a month or $29.99 a year as reference prices, and the US App Store lists plans from $6.99 to $9.99 a month and $19.99 to $47.90 a year. People who already had free access keep it. **StillTabs is free, with nothing to buy**: no subscription, no trial and no in-app purchases. It removes Reels, Shorts and Explore from Instagram and YouTube on iPhone, every mode is included, it needs no account and its App Store label has no tracking section, which is why we recommend it.
 
@@ -18,7 +18,7 @@ The terms list seven platforms: Instagram, YouTube, X, TikTok, Facebook, LinkedI
 
 **Since 16 November 2026, new SocialLite users need a subscription, and its App Store reviews shifted with it.** Of SocialLite's 500 most recent US App Store reviews, all written between 20 November and 3 December 2026, 76 were 1 or 2 stars, against 35 of 500 in our 4 November sample. We read each of the 76: 42 were about the paywall, having no trial, or not finding a free version.
 
-Method: the 500 most recent written reviews in Apple's public US review feed, read and sorted by topic on 5 December 2026. Reviews are what users wrote, not verified facts. SocialLite's lifetime US average is still 4.7 from 19,790 ratings.
+Method: the 500 most recent written reviews in Apple's public US review feed, read and sorted by topic on 5 December 2026. Reviews are what users wrote, not verified facts. On 12 December 2026, SocialLite's lifetime US average was 4.7 from 20,172 ratings.
 
 ## How to get SocialLite for free
 
@@ -32,15 +32,15 @@ If you want to pay nothing, use a free app instead. **StillTabs is free with not
 
 ## SocialLite's in-app purchases on the US App Store
 
-The US App Store page shows these ten in-app purchases (Apple shows at most ten), in this order:
-
-- SocialLite Yearly: $29.99
+On 12 December 2026 the US App Store page showed these ten in-app purchases (Apple shows at most ten), in this order:
 
 - SocialLite Annual: $19.99
 
-- SocialLite Monthly: $9.99
+- SocialLite Yearly: $29.99
 
 - SocialLite Pro Monthly: $9.99
+
+- SocialLite Monthly: $9.99
 
 - SocialLite Pro Yearly: $19.99
 
@@ -65,16 +65,16 @@ From the terms: subscriptions renew automatically unless you cancel, and cancell
 | Price | **Free. No subscription, no in-app purchases** | Subscription required for new users: $6.99 to $9.99 a month or $19.99 to $47.90 a year on the US App Store |
 | Removes Reels and Shorts for free | **Yes** | No, not for new users |
 | Change what is blocked | Four modes, all free: Off, Standard, Strict, Blackout | Reels, Shorts and Explore blocks "cannot be disabled on any plan" |
-| Several accounts | Up to 5 per platform, free (kept separate from 1.3.2, days away) | Up to 10 Instagram accounts for subscribers |
+| Several accounts | Up to 5 per platform, free | Up to 10 Instagram accounts for subscribers |
 | Account needed | No | Its privacy policy describes signing in with Apple, Google, or a phone number and email |
 | Networks | Instagram, YouTube, Facebook, X, Reddit | Instagram, YouTube, X, TikTok, Facebook, LinkedIn, Snapchat, Reddit |
 | The official apps | Home Screen icons named Instagram, YouTube and so on open StillTabs, with no lock screen or Screen Time permission; Screen Time can lock the official apps as well, for free | Blocks the native apps on iPhone; Post Mode unlocks them for a length of time you choose |
 | App Store privacy label | Data Not Linked to You | "Data Used to Track You": Identifiers. Not linked: purchases, email, name, phone number, user ID, device ID, product interaction, advertising data |
 | Requires | iOS 16.0, iPhone | iOS 17.0; also iPad, Mac with Apple silicon, Apple Vision, Android |
 | App Store age rating | 16+ | 13+ |
-| US App Store ratings | 5.0 from 3 ratings (31 in 16 country stores) | 4.7 from 19,790 ratings |
+| US App Store ratings | 5.0 from 3 ratings (31 in 16 country stores) | 4.7 from 20,172 ratings |
 
-*From each app's US App Store page and the iTunes lookup data, plus SocialLite's terms, FAQ, privacy policy and iPhone page. Checked 5 December 2026.*
+*From each app's US App Store page and the iTunes lookup data, plus SocialLite's terms, FAQ, privacy policy and iPhone page. Checked 12 December 2026.*
 
 ## Switch in two minutes
 
@@ -96,33 +96,23 @@ The App Store description says the only data used is opt-in, "to see which ads y
 
 StillTabs' label is "Data Not Linked to You", with no tracking section. Analytics stay off unless you turn them on, and stilltabs.com loads no third-party trackers. More in [Is StillTabs safe?](../guides/is-stilltabs-safe.md)
 
-## Free alternatives to SocialLite
+## The free alternative: StillTabs
 
-- **StillTabs** (free, no in-app purchases). Shows Instagram and YouTube inside the app without Reels, Shorts, Explore, suggested posts, "For you" feeds or autoplay. DMs, stories, search, subscriptions and posts from people you follow stay. All four modes are free, including Blackout, which leaves only search, profiles and DMs. Facebook, X and Reddit are in beta. It needs no account and no Screen Time permission. [More on StillTabs as a SocialLite alternative](sociallite-alternative.md).
+**StillTabs is free, with no subscription, no in-app purchases, no trial and no account.** It shows Instagram and YouTube inside the app without Reels, Shorts, Explore, suggested posts, "For you" feeds or autoplay. DMs, stories, search, subscriptions and posts from people you follow stay. All four modes are free, including Blackout, which leaves only search, profiles and DMs. Facebook, X and Reddit are in beta. It needs no Screen Time permission, and Home Screen icons named Instagram and YouTube open StillTabs, so the habit tap lands there. [More on StillTabs as a SocialLite alternative](sociallite-alternative.md).
 
-- **FeedOff** (free, no in-app purchases). A browser for Instagram, YouTube, X, Reddit, LinkedIn and Facebook with Reels, Shorts, Explore, For You and suggested posts hidden. Each hide is a toggle. It can also block the real apps on a schedule using Apple's Screen Time. Its privacy label is "Data Not Collected".
+## Other differences
 
-- **Nope** (free, no in-app purchases). Opens Instagram and YouTube in its own web view and also includes a Safari extension, hiding Reels, Shorts, Explore and more with 17 toggles. No account. Its label lists Contact Info and User Content as data linked to you, and its privacy policy says the iPhone app sends usage statistics to PostHog.
+- **Networks.** SocialLite lists TikTok, Snapchat and LinkedIn as well. StillTabs covers Instagram and YouTube, with Facebook, X and Reddit in beta.
 
-None of these covers TikTok or Snapchat inside the app. For more options, see [free apps that block Reels](../guides/free-app-to-block-reels.md).
+- **The official apps.** SocialLite blocks the native apps on iPhone, with a Post Mode that unlocks them for a length of time you choose. StillTabs doesn't lock them; its Home Screen icons catch the habit tap, and iPhone's own Screen Time can lock the official apps for free if you want that too.
 
-## Where SocialLite is better
+- **Schedules and parents.** SocialLite has a Sleep Mode schedule and a Parent plan. StillTabs has neither.
 
-- **More networks.** TikTok, Snapchat and LinkedIn are included. StillTabs has none of those.
-
-- **It locks the official apps** on iPhone, with a Post Mode that unlocks them for a length of time you choose. StillTabs catches the habit tap with Home Screen icons instead, and iPhone's own Screen Time can lock the official apps for free if you want that too.
-
-- **Sleep Mode and parental controls.** SocialLite has a Sleep Mode schedule and a Parent plan to manage a child's settings. StillTabs has neither.
-
-- **Android, iPad and Mac.** StillTabs is iPhone only.
-
-- **Many ratings.** 4.7 from 19,790 US ratings, and nine languages.
+- **Devices.** SocialLite also runs on Android, iPad and Mac. StillTabs is iPhone only.
 
 ## Is a SocialLite subscription worth it?
 
-It depends on what you need. A subscription makes sense if you want TikTok, Snapchat or LinkedIn, want the official apps locked, need Android, or want a Sleep Mode schedule.
-
-If you mainly use Instagram and YouTube, a free app may be enough: StillTabs removes Reels, Shorts and Explore with nothing to buy. Read [the hidden costs of Reels blockers](hidden-costs-of-reels-blockers.md) or the full [StillTabs vs SocialLite comparison](stilltabs-vs-sociallite.md).
+That depends on what you use it for. If you mainly use Instagram and YouTube on iPhone, StillTabs removes Reels, Shorts and Explore with nothing to buy. Read [the hidden costs of Reels blockers](hidden-costs-of-reels-blockers.md) or the full [StillTabs vs SocialLite comparison](stilltabs-vs-sociallite.md).
 
 ## What people tell us about StillTabs
 
@@ -174,11 +164,11 @@ SocialLite's terms point to its refund policy. Subscriptions bought through the 
 
 ### What is a free alternative to SocialLite?
 
-StillTabs, FeedOff and Nope are free with no in-app purchases. StillTabs and FeedOff show Instagram and YouTube in their own app without Reels and Shorts; Nope opens them in its own web view or works in Safari.
+StillTabs. It is free with no subscription or in-app purchases, shows Instagram and YouTube in its own app without Reels and Shorts, keeps your DMs and needs no account.
 
 ### Who wrote this comparison?
 
-The makers of StillTabs. Every fact about SocialLite, FeedOff and Nope comes from their [App Store pages](https://apps.apple.com/us/app/id6757661674), SocialLite's [terms](https://sociallite.app/terms/), [FAQ](https://sociallite.app/faq/) and [privacy policy](https://sociallite.app/privacy/), checked 5 December 2026. If something changed, tell us and we will fix it.
+The makers of StillTabs. Every fact about SocialLite comes from its US App Store page, terms, FAQ, pricing page and privacy policy, checked 12 December 2026 and listed under Sources. The review count comes from a sample read on 5 December 2026. If something changed, tell us and we will fix it.
 
 ## Related
 
@@ -191,24 +181,21 @@ The makers of StillTabs. Every fact about SocialLite, FeedOff and Nope comes fro
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
-1. SocialLite US App Store reviews, most recent first (Apple's review feed): https://itunes.apple.com/us/rss/customerreviews/id=6757661674/sortby=mostrecent/json
+1. SocialLite US App Store reviews, most recent first (Apple's review feed)
 2. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 3. StillTabs privacy policy: https://stilltabs.com/privacy
-4. SocialLite on the App Store (in-app purchases, privacy label, age rating): https://apps.apple.com/us/app/id6757661674
-5. SocialLite App Store lookup data (ratings, version, price): https://itunes.apple.com/lookup?id=6757661674&country=us
-6. SocialLite terms (subscription required, renewal, refunds): https://sociallite.app/terms/
-7. SocialLite pricing page: https://sociallite.app/pricing/
-8. SocialLite refund policy: https://sociallite.app/refundpolicy/
-9. SocialLite FAQ (trial, accounts, beta platforms): https://sociallite.app/faq/
-10. SocialLite privacy policy: https://sociallite.app/privacy/
-11. SocialLite for iPhone (native app blocking, Post Mode): https://sociallite.app/for-apple/
-12. SocialLite website: https://sociallite.app/
+4. SocialLite on the App Store (in-app purchases, privacy label, age rating)
+5. SocialLite App Store lookup data (ratings, version, price)
+6. SocialLite terms (subscription required, renewal, refunds)
+7. SocialLite pricing page
+8. SocialLite refund policy
+9. SocialLite FAQ (trial, accounts, beta platforms)
+10. SocialLite privacy policy
+11. SocialLite for iPhone (native app blocking, Post Mode)
+12. SocialLite website
 13. Apple Support: Cancel a subscription from Apple: https://support.apple.com/en-us/118428
-14. FeedOff on the App Store: https://apps.apple.com/us/app/id6815511380
-15. Nope on the App Store: https://apps.apple.com/us/app/id6768192042
-16. Nope privacy policy: https://nope-app.com/privacy
 
 ---
 

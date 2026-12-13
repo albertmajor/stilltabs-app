@@ -1,8 +1,8 @@
-# StillTabs vs UNDOOMED: which Reels blocker should you use?
+# StillTabs vs UNDOOMED: two Reels blockers compared
 
-*Updated 5 December 2026*
+*Updated 12 December 2026*
 
-**UNDOOMED is free to download and its free tier applies core filters (Reels, Shorts, Explore and similar) on seven networks, but Messages Only mode, Hide Stories, its 52 advanced filters and more than one account per network need a paid plan ($1.99 to $2.99 a month, or $29.99 for lifetime Pro); StillTabs has no paid plan at all.** Both open each network inside their own app and keep your DMs. Pick StillTabs if you want every mode free and up to five accounts per platform; pick UNDOOMED if you need Threads or LinkedIn, time limits, Android or a PIN lock.
+**UNDOOMED is free to download and its free tier applies core filters (Reels, Shorts, Explore and similar) on seven networks, but Messages Only mode, Hide Stories, its 52 advanced filters and more than one account per network need a paid plan ($1.99 to $2.99 a month, or $29.99 for lifetime Pro); StillTabs has no paid plan at all.** Both open each network inside their own app and keep your DMs. In StillTabs every mode, including a DMs-only mode, and up to five accounts per platform are free.
 
 ## Side by side
 
@@ -13,8 +13,7 @@
 | Keeps DMs | Yes | Yes |
 | DMs-only view | Blackout mode, free (leaves only search, profiles and DMs) | Messages Only mode for Instagram and LinkedIn, Pro only |
 | Strictness | Four modes, all free: Off, Standard, Strict, Blackout | Core filters free; 52 advanced filters (such as Hide Stories, Hide Sponsored Posts) need Pro |
-| Accounts per network | Up to 5, free (kept separate from 1.3.2, days away) | 1 free, 2 with Plus, 5 with Pro |
-| Instagram feed | **Coming in 1.3.2 (days away): Home, or Latest (Following, newest first), your choice, remembered** | Not stated for Instagram |
+| Accounts per network | Up to 5, free | 1 free, 2 with Plus, 5 with Pro |
 | Time limits and PIN lock | Not a feature: StillTabs removes the feeds instead of timing you | Hourly or daily limits and a 4-digit Parent Lock, free |
 | Usage stats | None | 7-day overview free; 24-hour, 7-day and 30-day graphs, hourly and per-network breakdowns and Clarity score trends with Plus |
 | Networks | Instagram, YouTube; Facebook, X, Reddit in beta | Instagram, Threads, Reddit, Facebook, X, YouTube, LinkedIn |
@@ -42,8 +41,6 @@ StillTabs has no paid tier. Its four modes and up to five accounts per platform 
 
 - **A DMs-only mode for free.** StillTabs' Blackout mode leaves only search, profiles and messages, and Strict turns off the home feeds while stories stay ([how](../guides/turn-off-instagram-youtube-feed.md)). [How to use Instagram only for messages](../guides/instagram-dms-only-app.md).
 
-- **You choose the Instagram feed (coming in 1.3.2, days away).** StillTabs 1.3.2, now with Apple for review, adds a Home | Latest switcher: Latest is Instagram's Following feed, only people you follow, newest first, and StillTabs remembers it.
-
 - **Five accounts at no cost.** StillTabs lets you sign in to up to five accounts per platform. UNDOOMED allows one free, five with Pro. [Multiple accounts without Reels](../guides/multiple-accounts-without-reels.md).
 
 - **Your old habit still works.** StillTabs sets up Home Screen icons named Instagram, YouTube and so on that open StillTabs, so your thumb goes where it always did. No Screen Time permission. [How the icons work](../guides/instagram-icon-without-reels.md).
@@ -52,17 +49,17 @@ StillTabs has no paid tier. Its four modes and up to five accounts per platform 
 
 - **A slightly older iOS works.** StillTabs needs iOS 16.0; UNDOOMED needs 16.4.
 
-## Where UNDOOMED is better
+## Differences
 
-- **More networks.** UNDOOMED covers Threads and LinkedIn, which StillTabs doesn't, and treats Facebook, X and Reddit as full networks rather than beta.
+- **Networks.** UNDOOMED lists Instagram, Threads, Reddit, Facebook, X, YouTube and LinkedIn. StillTabs covers Instagram and YouTube, with Facebook, X and Reddit in beta.
 
-- **Time limits and a PIN lock, free.** If you want a daily cap, or a parent wants settings protected, UNDOOMED has both in its free tier. StillTabs has neither.
+- **Time limits and PIN lock.** UNDOOMED's free tier has hourly or daily limits and a 4-digit Parent Lock. StillTabs has neither: it removes the feeds instead of timing you.
 
-- **Usage numbers.** UNDOOMED shows how much you scroll, with a 7-day overview free and longer graphs with Plus. StillTabs shows no stats.
+- **Usage numbers.** UNDOOMED shows a 7-day overview free and longer graphs with Plus. StillTabs shows no stats.
 
-- **Android, iPad and 20 languages.** StillTabs is iPhone only and in English for now.
+- **Devices and languages.** UNDOOMED runs on iPhone, iPad and Android in 20 languages. StillTabs is an iPhone app in English.
 
-- **A track record.** UNDOOMED has been on the App Store since October 2025, has 112 US ratings averaging 4.4 and was last updated on 3 December 2026 (version 1.5.5).
+- **History.** UNDOOMED has been on the App Store since October 2025, with 112 US ratings averaging 4.4; its latest update was version 1.5.5 on 3 December 2026. StillTabs' latest is 1.3.1, from 14 November 2026.
 
 ## What they have in common
 
@@ -70,15 +67,15 @@ Both apps show each network's mobile website inside their own app and filter wha
 
 Neither covers TikTok or Snapchat. UNDOOMED lists both but marks them unavailable, saying their web versions expose too little to filter usefully; StillTabs doesn't support them either.
 
-## Which one should you pick?
+## What StillTabs doesn't do (yet)
 
-- **You mainly use Instagram and YouTube and want it all free:** StillTabs.
+- It is iPhone only, in English: no iPad or Android app, and the desktop browser extension isn't out yet.
 
-- **You want Instagram for DMs only without paying:** StillTabs' Blackout mode.
+- It doesn't cover TikTok, Snapchat, Threads or LinkedIn.
 
-- **You need Threads, LinkedIn, Android, time limits or a parental PIN:** UNDOOMED.
+- It has no time limits, PIN lock or usage stats.
 
-- **You're not sure:** both are free to try. Install one, use it for a week, then decide.
+- A choice between Instagram's Home and Latest (Following) feed is planned for a future update.
 
 ## What people tell us about StillTabs
 
@@ -114,7 +111,7 @@ Both keep DMs. StillTabs' Blackout mode, which leaves only search, profiles and 
 
 ### Does StillTabs support Threads and LinkedIn like UNDOOMED?
 
-No. StillTabs covers Instagram and YouTube, with Facebook, X and Reddit in beta. If you need Threads or LinkedIn, UNDOOMED covers them. Neither app supports TikTok or Snapchat.
+No. StillTabs covers Instagram and YouTube, with Facebook, X and Reddit in beta. Neither app supports TikTok or Snapchat.
 
 ### Do UNDOOMED and StillTabs collect data?
 
@@ -122,7 +119,7 @@ Both App Store labels say "Data Not Linked to You", and both keep analytics off 
 
 ### Who wrote this comparison?
 
-The makers of StillTabs. Every fact about UNDOOMED comes from its [US App Store page](https://apps.apple.com/us/app/id6751837079), the [App Store lookup](https://itunes.apple.com/lookup?id=6751837079&country=us), its [pricing page](https://undoomed.app/pricing) and [privacy policy](https://undoomed.app/privacy), checked 5 December 2026. If something has changed, tell us and we will fix it.
+The makers of StillTabs. Every fact about UNDOOMED comes from its US App Store page, the App Store lookup, its pricing page and privacy policy, checked 5 December 2026. If something has changed, tell us and we will fix it.
 
 ## Related
 
@@ -133,15 +130,15 @@ The makers of StillTabs. Every fact about UNDOOMED comes from its [US App Store 
 
 ## Sources
 
-Facts about other apps come from their App Store listings, help pages and websites, checked 5 December 2026.
+Facts about other apps come from their App Store listings, help pages and websites, checked 12 December 2026.
 
 1. StillTabs on the US App Store: https://apps.apple.com/us/app/id6761367777
 2. StillTabs website: https://stilltabs.com/
-3. UNDOOMED on the US App Store (in-app purchases, privacy label, iOS minimum): https://apps.apple.com/us/app/id6751837079
-4. UNDOOMED App Store lookup (ratings, version, price): https://itunes.apple.com/lookup?id=6751837079&country=us
-5. UNDOOMED website: https://undoomed.app/
-6. UNDOOMED pricing and plans: https://undoomed.app/pricing
-7. UNDOOMED privacy policy: https://undoomed.app/privacy
+3. UNDOOMED on the US App Store (in-app purchases, privacy label, iOS minimum)
+4. UNDOOMED App Store lookup (ratings, version, price)
+5. UNDOOMED website
+6. UNDOOMED pricing and plans
+7. UNDOOMED privacy policy
 
 ---
 

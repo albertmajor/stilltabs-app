@@ -68,9 +68,9 @@ Facts about other apps come from their App Store listings, help pages and websit
 
 1. StillTabs on the App Store (price, privacy label): https://apps.apple.com/us/app/stilltabs-block-reels-shorts/id6761367777
 2. StillTabs privacy policy: https://stilltabs.com/privacy
-3. SocialLite on the App Store (in-app purchases, privacy label): https://apps.apple.com/us/app/id6757661674
-4. Opal on the App Store: https://apps.apple.com/us/app/id1497465230
-5. SHIFT pricing: https://shiftyourphone.com/pricing/
+3. SocialLite on the App Store (in-app purchases, privacy label)
+4. Opal on the App Store
+5. SHIFT pricing
 
 ---
 
